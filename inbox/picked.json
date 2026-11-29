@@ -1,29 +1,5 @@
 {
- "generated_at": "2026-11-28T03:54:41+00:00",
- "count": 1,
- "items": [
-  {
-   "id": "7c1c543526fe",
-   "source": "hackaday",
-   "title": "Another Split Flap Display You Can Print Yourself",
-   "url": "https://hackaday.com/2026/11/26/another-split-flap-display-you-can-print-yourself",
-   "published": "2026-11-26",
-   "summary": "Split flap displays were once widely popular in everything from airport terminal displays to alarm clocks. Now they’re a little bit out of vogue in the mainstream, but that doesn’t …read more",
-   "meta": {
-    "query": "sensor"
-   },
-   "targeted": true,
-   "score": 78,
-   "why": "",
-   "obj_hits": [],
-   "per_hits": [
-    "self"
-   ],
-   "modern_hits": [],
-   "hits": [
-    "self"
-   ],
-   "title_signal": true
-  }
- ]
+ "generated_at": "2026-11-29T03:03:11+00:00",
+ "count": 0,
+ "items": []
 }
