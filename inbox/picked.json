@@ -1,5 +1,32 @@
 {
- "generated_at": "2026-11-29T03:03:11+00:00",
- "count": 0,
- "items": []
+ "generated_at": "2026-11-30T03:27:21+00:00",
+ "count": 1,
+ "items": [
+  {
+   "id": "c5ce8aa72624",
+   "source": "hackaday",
+   "title": "Solar Light Shows Why Replacing NiMH with Li-Ion is Dangerous",
+   "url": "https://hackaday.com/2026/11/02/solar-light-shows-why-replacing-nimh-with-li-ion-is-dangerous",
+   "published": "2026-11-02",
+   "summary": "Recently [DiodeGoneWild] got his paws on a purportedly IP44-rated outdoor solar light with PIR motion sensor that also contains an 18650 Li-ion cell. Since it’s being sold in Czechia in …read more",
+   "meta": {
+    "query": "sensor"
+   },
+   "targeted": true,
+   "score": 87,
+   "why": "",
+   "obj_hits": [
+    "sensor"
+   ],
+   "per_hits": [],
+   "modern_hits": [
+    "sensor"
+   ],
+   "hits": [
+    "sensor",
+    "sensor"
+   ],
+   "title_signal": false
+  }
+ ]
 }

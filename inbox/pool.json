@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T03:02:16+00:00",
+ "updated_at": "2026-11-30T03:26:26+00:00",
  "count": 150,
  "items": [
   {
@@ -254,35 +254,6 @@
     "sensor",
     "build",
     "sensor"
-   ],
-   "title_signal": true
-  },
-  {
-   "id": "657c8d5cc2dc",
-   "source": "hackaday",
-   "title": "Novelty Camera To USB Camera",
-   "url": "https://hackaday.com/2026/10/30/novelty-camera-to-usb-camera",
-   "published": "2026-10-30",
-   "summary": "The Godox C100 is a cheap camera that’s best described as a toy, its party trick being a large clear viewfinder with a head-up-display light meter. It’s by no means …read more",
-   "meta": {
-    "query": "sensor"
-   },
-   "targeted": true,
-   "score": 91,
-   "why": "",
-   "obj_hits": [
-    "camera"
-   ],
-   "per_hits": [
-    "cheap"
-   ],
-   "modern_hits": [
-    "camera"
-   ],
-   "hits": [
-    "camera",
-    "cheap",
-    "camera"
    ],
    "title_signal": true
   },
@@ -652,6 +623,32 @@
    "title_signal": false
   },
   {
+   "id": "2aaa7d3b0145",
+   "source": "wikipedia",
+   "title": "自然科学",
+   "url": "https://zh.wikipedia.org/wiki/%E8%87%AA%E7%84%B6%E7%A7%91%E5%AD%A6",
+   "published": "",
+   "summary": "自然科学或经验科学是科学的一个分支，关注对自然现象的描述、理解和预测，基于来自观察和实验的经验证据。 同行评审和研究发现的可重复性等机制，被用来确保科学进展的有效性。 自然科学可分为两大分支：生命科学和物理科学。生命科学也被称为生物学。物理科学细分为物理学、天文学、地球科学和化学。自然科学的这些分支还可进一步划分为更专业的分支，也称为领域。作为经验科学，自然科学使用来自形式科学的工具，如数学和逻辑学，将关于自然的信息转化为可解释为清晰的“自然定律”陈述的测量结果。 现代自然科学取代了更为经典的自然哲学方法。伽利略·伽利莱、约翰内斯·开普勒、勒内·笛卡尔、弗朗西斯·培根和艾萨克·牛顿曾就研究自然时采用更偏数学化的方法相对于更偏实验性的方法有何益处展开辩论。尽管如此，哲学的视角、猜想以及常被忽视的预设，在自然科学中仍是必要的。 系统性的数据收集，包括发现科学，取代了自然史。自然史出现于16世纪",
+   "meta": {
+    "site": "zh.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 86,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [
+    "实验",
+    "测量"
+   ],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [
+    "实验",
+    "测量"
+   ],
+   "title_signal": false
+  },
+  {
    "id": "1e800ac3d6c6",
    "source": "wikipedia",
    "title": "计算物理学",
@@ -704,32 +701,6 @@
    "title_signal": true
   },
   {
-   "id": "2aaa7d3b0145",
-   "source": "wikipedia",
-   "title": "自然科学",
-   "url": "https://zh.wikipedia.org/wiki/%E8%87%AA%E7%84%B6%E7%A7%91%E5%AD%A6",
-   "published": "",
-   "summary": "自然科学或经验科学是科学的一个分支，关注对自然现象的描述、理解和预测，基于来自观察和实验的经验证据。 同行评审和研究发现的可重复性等机制，被用来确保科学进展的有效性。 自然科学可分为两大分支：生命科学和物理科学。生命科学也被称为生物学。物理科学细分为物理学、天文学、地球科学和化学。自然科学的这些分支还可进一步划分为更专业的分支，也称为领域。作为经验科学，自然科学使用来自形式科学的工具，如数学和逻辑学，将关于自然的信息转化为可解释为清晰的“自然定律”陈述的测量结果。 现代自然科学取代了更为经典的自然哲学方法。伽利略·伽利莱、约翰内斯·开普勒、勒内·笛卡尔、弗朗西斯·培根和艾萨克·牛顿曾就研究自然时采用更偏数学化的方法相对于更偏实验性的方法有何益处展开辩论。尽管如此，哲学的视角、猜想以及常被忽视的预设，在自然科学中仍是必要的。 系统性的数据收集，包括发现科学，取代了自然史。自然史出现于16世纪",
-   "meta": {
-    "site": "zh.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 86,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [
-    "实验",
-    "测量"
-   ],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [
-    "实验",
-    "测量"
-   ],
-   "title_signal": false
-  },
-  {
    "id": "dbbec9f781a8",
    "source": "wikipedia",
    "title": "任宁格实验",
@@ -778,6 +749,29 @@
    "hits": [
     "ph ",
     "实验"
+   ],
+   "title_signal": false
+  },
+  {
+   "id": "7596ae38ca72",
+   "source": "hackaday",
+   "title": "How to Safely Add a Charge Port to Your Human",
+   "url": "https://hackaday.com/2026/11/29/how-to-safely-add-a-charge-port-to-your-human",
+   "published": "2026-11-29",
+   "summary": "Over the decades, the number of electronic devices that are being implanted in human bodies has rapidly increased. Along with the transition away from nuclear battery-powered pacemakers and similar devices, …read more",
+   "meta": {
+    "query": "sensor"
+   },
+   "targeted": true,
+   "score": 84,
+   "why": "",
+   "obj_hits": [
+    "plant"
+   ],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [
+    "plant"
    ],
    "title_signal": false
   },
@@ -1379,29 +1373,6 @@
    "modern_hits": [],
    "hits": [
     "self"
-   ],
-   "title_signal": true
-  },
-  {
-   "id": "304f0259b818",
-   "source": "hackaday",
-   "title": "VR Headset Ditches the Base Stations with DIY Tracking",
-   "url": "https://hackaday.com/2026/10/30/vr-headset-ditches-the-base-stations-with-diy-tracking",
-   "published": "2026-10-30",
-   "summary": "Those in the virtual reality scene might be interested in [Prohurtz]’s add-on for the Bigscreen Beyond VR headset. BSB-SLAM adds SLAM (Simultaneous Localization and Mapping) tracking to the headset by attaching …read more",
-   "meta": {
-    "query": "sensor"
-   },
-   "targeted": true,
-   "score": 78,
-   "why": "",
-   "obj_hits": [],
-   "per_hits": [
-    "diy"
-   ],
-   "modern_hits": [],
-   "hits": [
-    "diy"
    ],
    "title_signal": true
   },
@@ -2126,6 +2097,25 @@
    "title_signal": false
   },
   {
+   "id": "e72f86688f17",
+   "source": "hackaday",
+   "title": "Hackaday Links: November 29, 2026",
+   "url": "https://hackaday.com/2026/11/29/hackaday-links-november-29-2026",
+   "published": "2026-11-29",
+   "summary": "Back in 2022, NASA put the Double Asteroid Redirection Test (DART) spacecraft on a collision course with Dimorphos to determine if humanity had the ability to redirect the trajectory of …read more",
+   "meta": {
+    "query": "calibration"
+   },
+   "targeted": true,
+   "score": 74,
+   "why": "",
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
    "id": "90fb08915ec8",
    "source": "hackaday",
    "title": "Exploring the Nuts and Bolts of Pinball Machines",
@@ -2209,7 +2199,7 @@
    "published": "2026-11-24",
    "summary": "Going from a physical object to a 3D model on your computer would go so much faster than manual modelling if you could just hold the object up to said …read more",
    "meta": {
-    "query": "sensor"
+    "query": "DIY lab"
    },
    "targeted": true,
    "score": 74,
@@ -2789,26 +2779,6 @@
    "title_signal": false
   },
   {
-   "id": "cb182d8517f7",
-   "source": "wikipedia",
-   "title": "物理学词汇表",
-   "url": "https://zh.wikipedia.org/wiki/%E7%89%A9%E7%90%86%E5%AD%A6%E8%AF%8D%E6%B1%87%E8%A1%A8",
-   "published": "",
-   "summary": "本物理学词汇表列出了与物理学、其分支学科和相关领域（包括力学、材料科学、核物理学、粒子物理学和热力学）相关的术语和概念的定义。有关科学和技术相关领域的更具包容性的词汇表，请参阅化学词汇表、天文学辞汇、数学领域词汇表和工程学词汇表。 本词汇表按照汉语拼音字母排列。",
-   "meta": {
-    "site": "zh.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 66,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
    "id": "6215b15a1e45",
    "source": "wikipedia",
    "title": "中世紀科學史",
@@ -3197,6 +3167,26 @@
    "summary": "Nankai University is located in Tianjin, People's Republic of China. It was co-founded by prominent modern Chinese educators Yan Xiu and Zhang Boling, originating from the establishment of Nankai School in 1904. In 1919, the university division of Nankai School was formally established. On September 25, 1919, the university division of Nankai School held its first opening ceremony, marking the off",
    "meta": {
     "site": "en.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 66,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
+   "id": "cb182d8517f7",
+   "source": "wikipedia",
+   "title": "物理学词汇表",
+   "url": "https://zh.wikipedia.org/wiki/%E7%89%A9%E7%90%86%E5%AD%A6%E8%AF%8D%E6%B1%87%E8%A1%A8",
+   "published": "",
+   "summary": "本物理学词汇表列出了与物理学、其分支学科和相关领域（包括力学、材料科学、核物理学、粒子物理学和热力学）相关的术语和概念的定义。有关科学和技术相关领域的更具包容性的词汇表，请参阅化学词汇表、天文学辞汇、数学领域词汇表和工程学词汇表。 本词汇表按照汉语拼音字母排列。",
+   "meta": {
+    "site": "zh.wikipedia.org"
    },
    "targeted": true,
    "score": 66,

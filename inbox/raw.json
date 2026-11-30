@@ -1,17 +1,40 @@
 {
- "generated_at": "2026-11-29T03:02:16+00:00",
- "date": "2026-11-29",
+ "generated_at": "2026-11-30T03:26:26+00:00",
+ "date": "2026-11-30",
  "count": 2,
  "items": [
   {
-   "id": "90fb08915ec8",
+   "id": "7596ae38ca72",
    "source": "hackaday",
-   "title": "Exploring the Nuts and Bolts of Pinball Machines",
-   "url": "https://hackaday.com/2026/11/28/exploring-the-nuts-and-bolts-of-pinball-machines",
-   "published": "2026-11-28",
-   "summary": "If you predate the video game craze, you might remember annoying your parents by spending money on pinball machines. These days, you can play on a computer if you like. …read more",
+   "title": "How to Safely Add a Charge Port to Your Human",
+   "url": "https://hackaday.com/2026/11/29/how-to-safely-add-a-charge-port-to-your-human",
+   "published": "2026-11-29",
+   "summary": "Over the decades, the number of electronic devices that are being implanted in human bodies has rapidly increased. Along with the transition away from nuclear battery-powered pacemakers and similar devices, …read more",
    "meta": {
-    "query": "DIY lab"
+    "query": "sensor"
+   },
+   "targeted": true,
+   "score": 84,
+   "why": "",
+   "obj_hits": [
+    "plant"
+   ],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [
+    "plant"
+   ],
+   "title_signal": false
+  },
+  {
+   "id": "e72f86688f17",
+   "source": "hackaday",
+   "title": "Hackaday Links: November 29, 2026",
+   "url": "https://hackaday.com/2026/11/29/hackaday-links-november-29-2026",
+   "published": "2026-11-29",
+   "summary": "Back in 2022, NASA put the Double Asteroid Redirection Test (DART) spacecraft on a collision course with Dimorphos to determine if humanity had the ability to redirect the trajectory of …read more",
+   "meta": {
+    "query": "calibration"
    },
    "targeted": true,
    "score": 74,
@@ -21,35 +44,6 @@
    "modern_hits": [],
    "hits": [],
    "title_signal": false
-  },
-  {
-   "id": "b08951a35036",
-   "source": "hn",
-   "title": "Show HN: unLAB.run – homelab in a tab using unkernel",
-   "url": "https://unlab.run/",
-   "published": "2026-11-28",
-   "summary": "To add to the fun with unkernel.dev ( https://news.ycombinator.com/item?id=50674218 ), here's a project I've been building this week https://unlab.run . Run an entire network of linux machines with a virtualized switch right in your browser tab. Open source at https://github.com/gregbell/unlab , contributions welcome!",
-   "meta": {
-    "points": 16,
-    "comments": 1
-   },
-   "targeted": false,
-   "score": 54,
-   "why": "",
-   "obj_hits": [],
-   "per_hits": [
-    "build",
-    "home"
-   ],
-   "modern_hits": [
-    "open source"
-   ],
-   "hits": [
-    "build",
-    "home",
-    "open source"
-   ],
-   "title_signal": true
   }
  ]
 }
