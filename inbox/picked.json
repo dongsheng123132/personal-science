@@ -1,25 +1,58 @@
 {
- "generated_at": "2026-12-01T10:55:23+00:00",
- "count": 1,
+ "generated_at": "2026-12-02T17:28:28+00:00",
+ "count": 2,
  "items": [
   {
-   "id": "d496d3e9e301",
+   "id": "bf0960aaaf35",
    "source": "hackaday",
-   "title": "Improving Non-Invasive EEGs by Turning Hair into Electrodes",
-   "url": "https://hackaday.com/2026/11/30/improving-non-invasive-eegs-by-turning-hair-into-electrodes",
-   "published": "2026-11-30",
-   "summary": "Measuring brain activity via electroencephalography (EEG) is very useful in medical and research settings, but in non-invasive EEG, the average human skull has an unfortunate insulator that prevents good electrical …read more",
+   "title": "A 3D Printed Microscope Stage For Accurate Motion",
+   "url": "https://hackaday.com/2026/12/01/a-3d-printed-microscope-stage-for-accurate-motion",
+   "published": "2026-12-01",
+   "summary": "Let’s say you’re looking at something through a microscope. You might want to move it to look at a different part of the sample, but it can be tough to …read more",
    "meta": {
-    "query": "sensor"
+    "query": "microscope"
    },
    "targeted": true,
-   "score": 74,
+   "score": 91,
    "why": "",
-   "obj_hits": [],
+   "obj_hits": [
+    "microscope"
+   ],
+   "per_hits": [
+    "3d print"
+   ],
+   "modern_hits": [
+    "3d print"
+   ],
+   "hits": [
+    "microscope",
+    "3d print",
+    "3d print"
+   ],
+   "title_signal": true
+  },
+  {
+   "id": "efd10931d11a",
+   "source": "hackaday",
+   "title": "Air Quality Monitor Runs For Months On Batteries",
+   "url": "https://hackaday.com/2026/12/01/air-quality-monitor-runs-for-months-on-batteries",
+   "published": "2026-12-01",
+   "summary": "Air quality can be poor without us even realizing it, particularly when it comes to things like CO2 levels that don’t create any detectable visual change. If you’re interested in …read more",
+   "meta": {
+    "query": "air quality"
+   },
+   "targeted": true,
+   "score": 84,
+   "why": "",
+   "obj_hits": [
+    "air quality"
+   ],
    "per_hits": [],
    "modern_hits": [],
-   "hits": [],
-   "title_signal": false
+   "hits": [
+    "air quality"
+   ],
+   "title_signal": true
   }
  ]
 }
