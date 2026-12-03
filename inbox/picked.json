@@ -1,56 +1,27 @@
 {
- "generated_at": "2026-12-02T17:28:28+00:00",
- "count": 2,
+ "generated_at": "2026-12-03T21:34:08+00:00",
+ "count": 1,
  "items": [
   {
-   "id": "bf0960aaaf35",
+   "id": "a89fcf888eb3",
    "source": "hackaday",
-   "title": "A 3D Printed Microscope Stage For Accurate Motion",
-   "url": "https://hackaday.com/2026/12/01/a-3d-printed-microscope-stage-for-accurate-motion",
-   "published": "2026-12-01",
-   "summary": "Let’s say you’re looking at something through a microscope. You might want to move it to look at a different part of the sample, but it can be tough to …read more",
+   "title": "Budget Synth Build Simplifies Sound Theory",
+   "url": "https://hackaday.com/2026/12/02/budget-synth-build-simplifies-sound-theory",
+   "published": "2026-12-02",
+   "summary": "Many a hacker has picked up a musical instrument, and the crossover between Music and Geekdom is well known. Still, a Peek or a Poke into music theory has the …read more",
    "meta": {
-    "query": "microscope"
+    "query": "sensor"
    },
    "targeted": true,
-   "score": 91,
+   "score": 78,
    "why": "",
-   "obj_hits": [
-    "microscope"
-   ],
+   "obj_hits": [],
    "per_hits": [
-    "3d print"
+    "build"
    ],
-   "modern_hits": [
-    "3d print"
-   ],
-   "hits": [
-    "microscope",
-    "3d print",
-    "3d print"
-   ],
-   "title_signal": true
-  },
-  {
-   "id": "efd10931d11a",
-   "source": "hackaday",
-   "title": "Air Quality Monitor Runs For Months On Batteries",
-   "url": "https://hackaday.com/2026/12/01/air-quality-monitor-runs-for-months-on-batteries",
-   "published": "2026-12-01",
-   "summary": "Air quality can be poor without us even realizing it, particularly when it comes to things like CO2 levels that don’t create any detectable visual change. If you’re interested in …read more",
-   "meta": {
-    "query": "air quality"
-   },
-   "targeted": true,
-   "score": 84,
-   "why": "",
-   "obj_hits": [
-    "air quality"
-   ],
-   "per_hits": [],
    "modern_hits": [],
    "hits": [
-    "air quality"
+    "build"
    ],
    "title_signal": true
   }

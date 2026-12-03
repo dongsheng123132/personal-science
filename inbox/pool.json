@@ -1,38 +1,7 @@
 {
- "updated_at": "2026-12-02T17:27:52+00:00",
+ "updated_at": "2026-12-03T21:33:13+00:00",
  "count": 150,
  "items": [
-  {
-   "id": "db9b777287a4",
-   "source": "hackaday",
-   "title": "Ask Hackaday: What Puts This Photo In The Pink?",
-   "url": "https://hackaday.com/2026/11/02/ask-hackaday-what-puts-this-photo-in-the-pink",
-   "published": "2026-11-02",
-   "summary": "It’s an exciting time to be a camera hacker, because we are at a moment when even cheap camera hardware is starting to have high resolution sensors, and the awesome …read more",
-   "meta": {
-    "query": "sensor"
-   },
-   "targeted": true,
-   "score": 100,
-   "why": "",
-   "obj_hits": [
-    "sensor",
-    "camera"
-   ],
-   "per_hits": [
-    "cheap"
-   ],
-   "modern_hits": [
-    "sensor",
-    "camera"
-   ],
-   "hits": [
-    "sensor",
-    "camera",
-    "cheap"
-   ],
-   "title_signal": false
-  },
   {
    "id": "7f435caa1a8d",
    "source": "classic",
@@ -514,32 +483,6 @@
    "title_signal": true
   },
   {
-   "id": "c5ce8aa72624",
-   "source": "hackaday",
-   "title": "Solar Light Shows Why Replacing NiMH with Li-Ion is Dangerous",
-   "url": "https://hackaday.com/2026/11/02/solar-light-shows-why-replacing-nimh-with-li-ion-is-dangerous",
-   "published": "2026-11-02",
-   "summary": "Recently [DiodeGoneWild] got his paws on a purportedly IP44-rated outdoor solar light with PIR motion sensor that also contains an 18650 Li-ion cell. Since it’s being sold in Czechia in …read more",
-   "meta": {
-    "query": "sensor"
-   },
-   "targeted": true,
-   "score": 87,
-   "why": "",
-   "obj_hits": [
-    "sensor"
-   ],
-   "per_hits": [],
-   "modern_hits": [
-    "sensor"
-   ],
-   "hits": [
-    "sensor",
-    "sensor"
-   ],
-   "title_signal": false
-  },
-  {
    "id": "8d1ca0c2056a",
    "source": "hackaday",
    "title": "MousePods Reverse Engineers Head Tracking Data From Stubborn AirPods",
@@ -626,12 +569,12 @@
    "title_signal": false
   },
   {
-   "id": "1e800ac3d6c6",
+   "id": "3db785c262e7",
    "source": "wikipedia",
-   "title": "计算物理学",
-   "url": "https://zh.wikipedia.org/wiki/%E8%AE%A1%E7%AE%97%E7%89%A9%E7%90%86%E5%AD%A6",
+   "title": "普林斯顿等离子体物理实验室",
+   "url": "https://zh.wikipedia.org/wiki/%E6%99%AE%E6%9E%97%E6%96%AF%E9%A1%BF%E7%AD%89%E7%A6%BB%E5%AD%90%E4%BD%93%E7%89%A9%E7%90%86%E5%AE%9E%E9%AA%8C%E5%AE%A4",
    "published": "",
-   "summary": "計算物理學（英語：Computational physics）是研究如何使用數值方法分析可以量化的物理学問題的学科。 历史上，计算物理学是计算机的第一项应用；目前计算物理学被视为计算科学的分支。 计算物理有时也被视为理论物理的分支学科或子问题，但也有人认为计算物理与理论物理与实验物理联系紧密，又相对独立，是物理学第三大分支。",
+   "summary": "普林斯顿等离子体物理实验室（Princeton Plasma Physics Laboratory，PPPL）是一个研究等离子体物理学与核聚变的美国能源部国家实验室。实验室主要的工作是研究聚变能作为能源的发展和应用。 普林斯顿等离子体物理实验室的建立源于一个控制热核反应的冷战最高机密计划——“马特洪计划（Project Matterhorn）”。1961年，在马特洪计划解密后，此计划相关的实验室被更名为普林斯顿等离子体物理实验室。 普林斯顿等离子体物理实验室实际上位于普林斯顿大学的 Forrestal 校园，与普林斯顿大学主校区有一定距离；但实验室仍然有一个位于普林斯顿的地址。",
    "meta": {
     "site": "zh.wikipedia.org"
    },
@@ -649,7 +592,7 @@
     "physics",
     "实验"
    ],
-   "title_signal": false
+   "title_signal": true
   },
   {
    "id": "2aaa7d3b0145",
@@ -678,12 +621,12 @@
    "title_signal": false
   },
   {
-   "id": "3db785c262e7",
+   "id": "1e800ac3d6c6",
    "source": "wikipedia",
-   "title": "普林斯顿等离子体物理实验室",
-   "url": "https://zh.wikipedia.org/wiki/%E6%99%AE%E6%9E%97%E6%96%AF%E9%A1%BF%E7%AD%89%E7%A6%BB%E5%AD%90%E4%BD%93%E7%89%A9%E7%90%86%E5%AE%9E%E9%AA%8C%E5%AE%A4",
+   "title": "计算物理学",
+   "url": "https://zh.wikipedia.org/wiki/%E8%AE%A1%E7%AE%97%E7%89%A9%E7%90%86%E5%AD%A6",
    "published": "",
-   "summary": "普林斯顿等离子体物理实验室（Princeton Plasma Physics Laboratory，PPPL）是一个研究等离子体物理学与核聚变的美国能源部国家实验室。实验室主要的工作是研究聚变能作为能源的发展和应用。 普林斯顿等离子体物理实验室的建立源于一个控制热核反应的冷战最高机密计划——“马特洪计划（Project Matterhorn）”。1961年，在马特洪计划解密后，此计划相关的实验室被更名为普林斯顿等离子体物理实验室。 普林斯顿等离子体物理实验室实际上位于普林斯顿大学的 Forrestal 校园，与普林斯顿大学主校区有一定距离；但实验室仍然有一个位于普林斯顿的地址。",
+   "summary": "計算物理學（英語：Computational physics）是研究如何使用數值方法分析可以量化的物理学問題的学科。 历史上，计算物理学是计算机的第一项应用；目前计算物理学被视为计算科学的分支。 计算物理有时也被视为理论物理的分支学科或子问题，但也有人认为计算物理与理论物理与实验物理联系紧密，又相对独立，是物理学第三大分支。",
    "meta": {
     "site": "zh.wikipedia.org"
    },
@@ -701,7 +644,7 @@
     "physics",
     "实验"
    ],
-   "title_signal": true
+   "title_signal": false
   },
   {
    "id": "dbbec9f781a8",
@@ -1433,6 +1376,29 @@
    "title_signal": false
   },
   {
+   "id": "a89fcf888eb3",
+   "source": "hackaday",
+   "title": "Budget Synth Build Simplifies Sound Theory",
+   "url": "https://hackaday.com/2026/12/02/budget-synth-build-simplifies-sound-theory",
+   "published": "2026-12-02",
+   "summary": "Many a hacker has picked up a musical instrument, and the crossover between Music and Geekdom is well known. Still, a Peek or a Poke into music theory has the …read more",
+   "meta": {
+    "query": "sensor"
+   },
+   "targeted": true,
+   "score": 78,
+   "why": "",
+   "obj_hits": [],
+   "per_hits": [
+    "build"
+   ],
+   "modern_hits": [],
+   "hits": [
+    "build"
+   ],
+   "title_signal": true
+  },
+  {
    "id": "7c1c543526fe",
    "source": "hackaday",
    "title": "Another Split Flap Display You Can Print Yourself",
@@ -1558,6 +1524,30 @@
    "url": "https://zh.wikipedia.org/wiki/%E7%89%9B%E9%A1%BF%E5%A4%A7%E7%82%AE",
    "published": "",
    "summary": "牛顿大炮（英語：Newton's cannonball）是物理学家艾萨克·牛顿阐述的一个思想实验。牛顿用这个实验来假设引力具有普适性，并且是行星运动的重要动力来源。这个实验出现在牛顿的著作《自然哲学的数学原理》中。",
+   "meta": {
+    "site": "zh.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 76,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [
+    "实验"
+   ],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [
+    "实验"
+   ],
+   "title_signal": false
+  },
+  {
+   "id": "6f8a9aad6f5e",
+   "source": "wikipedia",
+   "title": "缸中之脑",
+   "url": "https://zh.wikipedia.org/wiki/%E7%BC%B8%E4%B8%AD%E4%B9%8B%E8%84%91",
+   "published": "",
+   "summary": "缸中之脑（英語：Brain in a vat），又稱桶中之腦（brain in a jar），是知识论中的一个思想实验中的一個思物，這個概念由哲學家希拉里·普特南在《理性、真理和历史》（Reason, Truth, and History）一书中提出。",
    "meta": {
     "site": "zh.wikipedia.org"
    },
@@ -1860,30 +1850,6 @@
    "modern_hits": [],
    "hits": [
     "physics"
-   ],
-   "title_signal": false
-  },
-  {
-   "id": "6f8a9aad6f5e",
-   "source": "wikipedia",
-   "title": "缸中之脑",
-   "url": "https://zh.wikipedia.org/wiki/%E7%BC%B8%E4%B8%AD%E4%B9%8B%E8%84%91",
-   "published": "",
-   "summary": "缸中之脑（英語：Brain in a vat），又稱桶中之腦（brain in a jar），是知识论中的一个思想实验中的一個思物，這個概念由哲學家希拉里·普特南在《理性、真理和历史》（Reason, Truth, and History）一书中提出。",
-   "meta": {
-    "site": "zh.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 76,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [
-    "实验"
-   ],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [
-    "实验"
    ],
    "title_signal": false
   },
@@ -2197,6 +2163,25 @@
    "hits": [
     "geiger"
    ],
+   "title_signal": false
+  },
+  {
+   "id": "37398c0a2ff4",
+   "source": "hackaday",
+   "title": "MIDI Glove Makes Gestures Into Music",
+   "url": "https://hackaday.com/2026/12/02/midi-glove-makes-gestures-into-music",
+   "published": "2026-12-02",
+   "summary": "Musical instruments come in all shapes and sizes but [sneak-thief]’s Sneaky Gestures V2 has got to be one of the most unobtrusive, least imposing and– dare we say it?– sneakiest …read more",
+   "meta": {
+    "query": "sensor"
+   },
+   "targeted": true,
+   "score": 74,
+   "why": "",
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
    "title_signal": false
   },
   {
@@ -2817,52 +2802,32 @@
    "title_signal": false
   },
   {
+   "id": "9aa8dfe5a597",
+   "source": "wikipedia",
+   "title": "相对论",
+   "url": "https://zh.wikipedia.org/wiki/%E7%9B%B8%E5%AF%B9%E8%AE%BA",
+   "published": "",
+   "summary": "相對論（英語：Theory of relativity）是关于时空和引力的理论，主要由爱因斯坦创立，依其研究对象的不同可分为狭义相对论和广义相对论。相对论和量子力学的提出给物理学带来了革命性的变化，它们共同奠定了现代物理学的基础。相对论极大地改变了人类对宇宙和自然的“常识性”观念，提出了“同时的相对性”、“四维时空”、“弯曲时空”等全新的概念。不过近年来，人们对于物理理论的分类有了一种新的认识——以其理论是否是决定论的来划分经典与非经典的物理学，即“非古典的＝量子的”。在这个意义下，相对论仍然是一种经典的理论。 該理論取代了200年前主要由艾薩克·牛頓創立的力學理論，從而改變了20世紀的理論物理學和天文學，它引入的概念，包括時空、同時性之相對性、運動學、重力時間膨脹和勞侖茲收縮。在物理學領域，相對論改善了基本粒子的科學以及它們的基本相互作用，以及迎來核子時代。 另外，藉由相對論，物理宇宙學",
+   "meta": {
+    "site": "zh.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 66,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
    "id": "c9147afaa561",
    "source": "wikipedia",
    "title": "经典场论",
    "url": "https://zh.wikipedia.org/wiki/%E7%BB%8F%E5%85%B8%E5%9C%BA%E8%AE%BA",
    "published": "",
    "summary": "经典场论（英語：Classical Field Theory）是通過場方程式描述物理场和物质相互作用的物理理论。经典场论不考慮量子效應，對應地，包含量子效應的場理論稱為量子場論。大多數情況下，经典场论一词代指表述电磁力和重力這两类基本自然力的物理理论。 一个物理场可以视为在空间和时间的某一点赋予一个物理量（通常是以一种连续的方式）。例如，在气象预报中，某一天一个国家的风速可以用在空间的每一点赋予一个向量来表述該處風向及風速，在該空間中所有風的向量構成了一個向量場。這些向量亦將隨著當天風速及風向的變化而變化。 最早期的場理論，如分別研究重力場與電磁場的萬有引力定律以及麥克斯韋方程組都在相对论之前就给出了，它們在相对论之下作了相应的改动。因此，经典理论可以归类为非相对论性（non-relativistic）和相对论性（relativistic）的。",
-   "meta": {
-    "site": "zh.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 66,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
-   "id": "69f386e07db7",
-   "source": "wikipedia",
-   "title": "思想",
-   "url": "https://zh.wikipedia.org/wiki/%E6%80%9D%E6%83%B3",
-   "published": "",
-   "summary": "最通俗的定義中，思想是獨立於感官刺激而發生的認知過程，最典型的形式是判斷、推理、概念形成、問題解決和審議（deliberation）。但其他心智過程，如細思一個構想、記憶或想像，也經常包括在內。與感知不同，這些過程可以獨立於感覺器官在內部發生。但從最廣泛的意義上理解，任何心智事件都可以被理解為一種思維形式，包括知覺和無意識的心智過程。在稍微不同的意義上，“思想”一詞不是指心智過程本身，而是指由這些過程帶來的心智狀態或觀念系統。 已經提出了各種思維理論。它們旨在捕捉思維的特徵。柏拉圖主義者認為，思維在於辨別和檢查柏拉圖形式（英語：Platonic forms，參見理型論）及其相互關係。它涉及區分純粹的柏拉圖形式本身和在感官世界中發現的單純模仿的能力。根據亞里士多德主義，思考某事就是在一個人的頭腦中實例化思想對象的普遍本質。與柏拉圖主義相反，這些共相是從感官經驗中抽象化得到的，並且不被理解為存",
-   "meta": {
-    "site": "zh.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 66,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
-   "id": "cb182d8517f7",
-   "source": "wikipedia",
-   "title": "物理学词汇表",
-   "url": "https://zh.wikipedia.org/wiki/%E7%89%A9%E7%90%86%E5%AD%A6%E8%AF%8D%E6%B1%87%E8%A1%A8",
-   "published": "",
-   "summary": "本物理学词汇表列出了与物理学、其分支学科和相关领域（包括力学、材料科学、核物理学、粒子物理学和热力学）相关的术语和概念的定义。有关科学和技术相关领域的更具包容性的词汇表，请参阅化学词汇表、天文学辞汇、数学领域词汇表和工程学词汇表。 本词汇表按照汉语拼音字母排列。",
    "meta": {
     "site": "zh.wikipedia.org"
    },
@@ -3257,6 +3222,46 @@
    "title_signal": false
   },
   {
+   "id": "69f386e07db7",
+   "source": "wikipedia",
+   "title": "思想",
+   "url": "https://zh.wikipedia.org/wiki/%E6%80%9D%E6%83%B3",
+   "published": "",
+   "summary": "最通俗的定義中，思想是獨立於感官刺激而發生的認知過程，最典型的形式是判斷、推理、概念形成、問題解決和審議（deliberation）。但其他心智過程，如細思一個構想、記憶或想像，也經常包括在內。與感知不同，這些過程可以獨立於感覺器官在內部發生。但從最廣泛的意義上理解，任何心智事件都可以被理解為一種思維形式，包括知覺和無意識的心智過程。在稍微不同的意義上，“思想”一詞不是指心智過程本身，而是指由這些過程帶來的心智狀態或觀念系統。 已經提出了各種思維理論。它們旨在捕捉思維的特徵。柏拉圖主義者認為，思維在於辨別和檢查柏拉圖形式（英語：Platonic forms，參見理型論）及其相互關係。它涉及區分純粹的柏拉圖形式本身和在感官世界中發現的單純模仿的能力。根據亞里士多德主義，思考某事就是在一個人的頭腦中實例化思想對象的普遍本質。與柏拉圖主義相反，這些共相是從感官經驗中抽象化得到的，並且不被理解為存",
+   "meta": {
+    "site": "zh.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 66,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
+   "id": "cb182d8517f7",
+   "source": "wikipedia",
+   "title": "物理学词汇表",
+   "url": "https://zh.wikipedia.org/wiki/%E7%89%A9%E7%90%86%E5%AD%A6%E8%AF%8D%E6%B1%87%E8%A1%A8",
+   "published": "",
+   "summary": "本物理学词汇表列出了与物理学、其分支学科和相关领域（包括力学、材料科学、核物理学、粒子物理学和热力学）相关的术语和概念的定义。有关科学和技术相关领域的更具包容性的词汇表，请参阅化学词汇表、天文学辞汇、数学领域词汇表和工程学词汇表。 本词汇表按照汉语拼音字母排列。",
+   "meta": {
+    "site": "zh.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 66,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
    "id": "63623f9ad973",
    "source": "wikipedia",
    "title": "Barnum effect",
@@ -3483,26 +3488,6 @@
    "url": "https://en.wikipedia.org/wiki/Experiment",
    "published": "",
    "summary": "An experiment is a procedure carried out to support or refute a hypothesis, or determine the efficacy or likelihood of something previously untried. Experiments provide insight into cause-and-effect by demonstrating what outcome occurs when a particular factor is manipulated. Experiments vary greatly in goal and scale but always rely on repeatable procedure and logical analysis of the results. The",
-   "meta": {
-    "site": "en.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 66,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
-   "id": "444f60e72a87",
-   "source": "wikipedia",
-   "title": "History of science",
-   "url": "https://en.wikipedia.org/wiki/History_of_science",
-   "published": "",
-   "summary": "The history of science covers the development of science from ancient times to the present. It encompasses all three major branches of science: natural, social, and formal. Protoscience, early sciences, and natural philosophies such as alchemy and astrology that existed during the Bronze Age, Iron Age, classical antiquity and the Middle Ages, declined after the emergence of modern sciences during",
    "meta": {
     "site": "en.wikipedia.org"
    },
