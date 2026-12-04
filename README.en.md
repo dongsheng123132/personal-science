@@ -94,6 +94,7 @@ When that works, **the individual becomes the smallest unit of research.** Scien
 | [Planck's constant from LEDs](experiments/led-planck.md) | The turn-on voltage of colored LEDs hides a quantum constant | Multimeter, potentiometer, 5 LEDs | 1 hr | ¥30 | ★★★ |
 | [Oersted's compass and current](experiments/oersted-magnetism.md) | A wire with current swings a compass needle — electricity and magnetism are one | Battery, wire, compass | 30 min | ¥10 | ★☆☆ |
 | [Faraday's induction](experiments/faraday-induction.md) | A magnet in a coil makes electricity — the principle behind every power plant | Coil, magnet, multimeter | 40 min | ¥20 | ★★☆ |
+| [Hall Effect](experiments/hall-effect.md) | Use a cheap Hall sensor and a magnet to measure how magnetic field strength falls off with distance and verify it roughly follows a cubic law. | linear Hall sensor module, neodymium magnet, digital multimeter | 1 weekend | 约 ¥40–80 | 待核实 |
 
 ### Light & waves
 
