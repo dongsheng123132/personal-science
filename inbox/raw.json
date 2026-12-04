@@ -1,74 +1,29 @@
 {
- "generated_at": "2026-12-03T21:33:13+00:00",
- "date": "2026-12-03",
- "count": 3,
+ "generated_at": "2026-12-04T11:03:10+00:00",
+ "date": "2026-12-04",
+ "count": 1,
  "items": [
   {
-   "id": "a89fcf888eb3",
-   "source": "hackaday",
-   "title": "Budget Synth Build Simplifies Sound Theory",
-   "url": "https://hackaday.com/2026/12/02/budget-synth-build-simplifies-sound-theory",
-   "published": "2026-12-02",
-   "summary": "Many a hacker has picked up a musical instrument, and the crossover between Music and Geekdom is well known. Still, a Peek or a Poke into music theory has the …read more",
-   "meta": {
-    "query": "sensor"
-   },
-   "targeted": true,
-   "score": 78,
-   "why": "",
-   "obj_hits": [],
-   "per_hits": [
-    "build"
-   ],
-   "modern_hits": [],
-   "hits": [
-    "build"
-   ],
-   "title_signal": true
-  },
-  {
-   "id": "37398c0a2ff4",
-   "source": "hackaday",
-   "title": "MIDI Glove Makes Gestures Into Music",
-   "url": "https://hackaday.com/2026/12/02/midi-glove-makes-gestures-into-music",
-   "published": "2026-12-02",
-   "summary": "Musical instruments come in all shapes and sizes but [sneak-thief]’s Sneaky Gestures V2 has got to be one of the most unobtrusive, least imposing and– dare we say it?– sneakiest …read more",
-   "meta": {
-    "query": "sensor"
-   },
-   "targeted": true,
-   "score": 74,
-   "why": "",
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
-   "id": "b0b24cb18d2d",
+   "id": "31785bae1b69",
    "source": "hn",
-   "title": "RecoveryGateway ESP32 Homelab Toolkit",
-   "url": "https://mattboxx.github.io/RecoveryGateway",
-   "published": "2026-11-20",
+   "title": "Saving money moving homelab CI runners to AWS",
+   "url": "https://blog.mattsbit.co.uk/2026/12/04/hetzner-to-aws",
+   "published": "2026-12-04",
    "summary": "",
    "meta": {
-    "points": 2,
-    "comments": 3
+    "points": 4,
+    "comments": 0
    },
    "targeted": false,
-   "score": 61,
+   "score": 62,
    "why": "",
    "obj_hits": [],
    "per_hits": [
     "home"
    ],
-   "modern_hits": [
-    "esp32"
-   ],
+   "modern_hits": [],
    "hits": [
-    "home",
-    "esp32"
+    "home"
    ],
    "title_signal": true
   }

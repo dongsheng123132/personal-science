@@ -1,27 +1,46 @@
 {
- "generated_at": "2026-12-03T21:34:08+00:00",
- "count": 1,
+ "generated_at": "2026-12-04T11:04:09+00:00",
+ "count": 2,
  "items": [
   {
-   "id": "a89fcf888eb3",
+   "id": "de81b073e9a4",
    "source": "hackaday",
-   "title": "Budget Synth Build Simplifies Sound Theory",
-   "url": "https://hackaday.com/2026/12/02/budget-synth-build-simplifies-sound-theory",
-   "published": "2026-12-02",
-   "summary": "Many a hacker has picked up a musical instrument, and the crossover between Music and Geekdom is well known. Still, a Peek or a Poke into music theory has the …read more",
+   "title": "Water Monitoring With Edge AI",
+   "url": "https://hackaday.com/2026/12/01/water-monitoring-with-edge-ai",
+   "published": "2026-12-01",
+   "summary": "Water! If you’re drinking it, bathing in it, or putting it on your crops, you probably want to make sure it is of acceptable quality. WaterLens from [Thomas Vikström] is …read more",
    "meta": {
-    "query": "sensor"
+    "query": "water quality"
    },
    "targeted": true,
-   "score": 78,
+   "score": 74,
    "why": "",
    "obj_hits": [],
-   "per_hits": [
-    "build"
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
+   "id": "6638ce246903",
+   "source": "hackaday",
+   "title": "Weather Dashboard Shows Off Satellite Data",
+   "url": "https://hackaday.com/2026/12/01/weather-dashboard-shows-off-satellite-data",
+   "published": "2026-12-01",
+   "summary": "Once upon a time, if you wanted to check out some satellite maps and learn about the weather, you’d switch on cable TV. These days, though, you can get the …read more",
+   "meta": {
+    "query": "weather station"
+   },
+   "targeted": true,
+   "score": 84,
+   "why": "",
+   "obj_hits": [
+    "weather"
    ],
+   "per_hits": [],
    "modern_hits": [],
    "hits": [
-    "build"
+    "weather"
    ],
    "title_signal": true
   }
