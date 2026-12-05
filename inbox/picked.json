@@ -1,46 +1,32 @@
 {
- "generated_at": "2026-12-04T11:04:09+00:00",
- "count": 2,
+ "generated_at": "2026-12-05T03:39:28+00:00",
+ "count": 1,
  "items": [
   {
-   "id": "de81b073e9a4",
+   "id": "65818db3c25b",
    "source": "hackaday",
-   "title": "Water Monitoring With Edge AI",
-   "url": "https://hackaday.com/2026/12/01/water-monitoring-with-edge-ai",
-   "published": "2026-12-01",
-   "summary": "Water! If you’re drinking it, bathing in it, or putting it on your crops, you probably want to make sure it is of acceptable quality. WaterLens from [Thomas Vikström] is …read more",
+   "title": "Matrix LiDAR Sensor and 6 DoF IMU, on a Single PCB",
+   "url": "https://hackaday.com/2026/12/04/matrix-lidar-sensor-and-6-dof-imu-on-a-single-pcb",
+   "published": "2026-12-04",
+   "summary": "[Remi De Coster] has an interesting device that combines a LiDAR matrix sensor with a six-axis inertial measurement unit (IMU), integrating both into one low-cost board that presents as a …read more",
    "meta": {
-    "query": "water quality"
+    "query": "sensor"
    },
    "targeted": true,
-   "score": 74,
-   "why": "",
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
-   "id": "6638ce246903",
-   "source": "hackaday",
-   "title": "Weather Dashboard Shows Off Satellite Data",
-   "url": "https://hackaday.com/2026/12/01/weather-dashboard-shows-off-satellite-data",
-   "published": "2026-12-01",
-   "summary": "Once upon a time, if you wanted to check out some satellite maps and learn about the weather, you’d switch on cable TV. These days, though, you can get the …read more",
-   "meta": {
-    "query": "weather station"
-   },
-   "targeted": true,
-   "score": 84,
+   "score": 97,
    "why": "",
    "obj_hits": [
-    "weather"
+    "sensor",
+    "measurement"
    ],
    "per_hits": [],
-   "modern_hits": [],
+   "modern_hits": [
+    "sensor"
+   ],
    "hits": [
-    "weather"
+    "sensor",
+    "measurement",
+    "sensor"
    ],
    "title_signal": true
   }
