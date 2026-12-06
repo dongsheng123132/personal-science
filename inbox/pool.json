@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T03:38:33+00:00",
+ "updated_at": "2026-12-06T03:14:55+00:00",
  "count": 150,
  "items": [
   {
@@ -669,6 +669,29 @@
    "hits": [
     "ph ",
     "实验"
+   ],
+   "title_signal": false
+  },
+  {
+   "id": "23939b1e3143",
+   "source": "hackaday",
+   "title": "You Need Nitrous Oxide, But All You Have Is Urine",
+   "url": "https://hackaday.com/2026/12/05/you-need-nitrous-oxide-but-all-you-have-is-urine",
+   "published": "2026-12-05",
+   "summary": "The beautiful part about understanding chemistry is that not only will you have borderline magical skills in a post-apocalyptic era, but you’ll also be able to perform great party tricks …read more",
+   "meta": {
+    "query": "DIY lab"
+   },
+   "targeted": true,
+   "score": 84,
+   "why": "",
+   "obj_hits": [
+    "chemistry"
+   ],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [
+    "chemistry"
    ],
    "title_signal": false
   },
@@ -1806,12 +1829,12 @@
    "title_signal": false
   },
   {
-   "id": "f164898068b4",
+   "id": "757b5ba04fda",
    "source": "wikipedia",
-   "title": "Goldhaber experiment",
-   "url": "https://en.wikipedia.org/wiki/Goldhaber_experiment",
+   "title": "Standing wave",
+   "url": "https://en.wikipedia.org/wiki/Standing_wave",
    "published": "",
-   "summary": "The Goldhaber experiment, also known as the Goldhaber–Grodzins–Sunyar experiment, was a particle physics experiment conducted in 1957 at Brookhaven National Laboratory by Maurice Goldhaber, Lee Grodzins, and Andrew Sunyar. It was the first experiment to measure the helicity of the neutrino. The helicity or \"handedness\" of a particle is the projection of its spin along its direction of motion, with",
+   "summary": "In physics, a standing wave, also known as a stationary wave, is a wave that oscillates in time but whose peak amplitude profile does not move in space. The peak amplitude of the wave oscillations at any point in space is constant with respect to time, and the oscillations at different points throughout the wave are in phase. The locations at which the absolute value of the amplitude is minimum a",
    "meta": {
     "site": "en.wikipedia.org"
    },
@@ -1830,12 +1853,12 @@
    "title_signal": false
   },
   {
-   "id": "757b5ba04fda",
+   "id": "f164898068b4",
    "source": "wikipedia",
-   "title": "Standing wave",
-   "url": "https://en.wikipedia.org/wiki/Standing_wave",
+   "title": "Goldhaber experiment",
+   "url": "https://en.wikipedia.org/wiki/Goldhaber_experiment",
    "published": "",
-   "summary": "In physics, a standing wave, also known as a stationary wave, is a wave that oscillates in time but whose peak amplitude profile does not move in space. The peak amplitude of the wave oscillations at any point in space is constant with respect to time, and the oscillations at different points throughout the wave are in phase. The locations at which the absolute value of the amplitude is minimum a",
+   "summary": "The Goldhaber experiment, also known as the Goldhaber–Grodzins–Sunyar experiment, was a particle physics experiment conducted in 1957 at Brookhaven National Laboratory by Maurice Goldhaber, Lee Grodzins, and Andrew Sunyar. It was the first experiment to measure the helicity of the neutrino. The helicity or \"handedness\" of a particle is the projection of its spin along its direction of motion, with",
    "meta": {
     "site": "en.wikipedia.org"
    },
@@ -2166,6 +2189,25 @@
    "title_signal": false
   },
   {
+   "id": "358d0a125b93",
+   "source": "hackaday",
+   "title": "That’s Not My Forearm, It’s My Trackpad",
+   "url": "https://hackaday.com/2026/12/05/thats-not-my-forearm-its-my-trackpad",
+   "published": "2026-12-05",
+   "summary": "As personal technology progresses, so too must user interfaces evolve. EpiPad is an example of how unusual and interesting the early steps in experimental new directions can be. EpiPad is …read more",
+   "meta": {
+    "query": "sensor"
+   },
+   "targeted": true,
+   "score": 74,
+   "why": "",
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
    "id": "b65047fd1a8a",
    "source": "hackaday",
    "title": "Hackaday Podcast Episode 397: Polymaths, Packets, and Pocketwatches",
@@ -2280,25 +2322,6 @@
    "title_signal": false
   },
   {
-   "id": "90fb08915ec8",
-   "source": "hackaday",
-   "title": "Exploring the Nuts and Bolts of Pinball Machines",
-   "url": "https://hackaday.com/2026/11/28/exploring-the-nuts-and-bolts-of-pinball-machines",
-   "published": "2026-11-28",
-   "summary": "If you predate the video game craze, you might remember annoying your parents by spending money on pinball machines. These days, you can play on a computer if you like. …read more",
-   "meta": {
-    "query": "DIY lab"
-   },
-   "targeted": true,
-   "score": 74,
-   "why": "",
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
    "id": "431854a25add",
    "source": "hackaday",
    "title": "A Detailed Breakdown of the 2021 Texas Power Crisis",
@@ -2375,29 +2398,6 @@
    "title_signal": false
   },
   {
-   "id": "a8d0a71855f6",
-   "source": "hackaday",
-   "title": "Baochip-1x: A Mostly-Open, 22nm SoC for High Assurance Applications",
-   "url": "https://hackaday.com/2026/11/12/baochip-1x-a-mostly-open-22nm-soc-for-high-assurance-applications",
-   "published": "2026-11-12",
-   "summary": "For most people, just getting any old microcontroller or system on chip (SoC) from our favorite – or cheapest – vendor is more than good enough. But if you’re really …read more",
-   "meta": {
-    "query": "DIY lab"
-   },
-   "targeted": true,
-   "score": 74,
-   "why": "",
-   "obj_hits": [],
-   "per_hits": [
-    "cheap"
-   ],
-   "modern_hits": [],
-   "hits": [
-    "cheap"
-   ],
-   "title_signal": false
-  },
-  {
    "id": "0d1205281260",
    "source": "hackaday",
    "title": "Tiny Transmitters Track Monarch Butterflies",
@@ -2417,6 +2417,29 @@
    "modern_hits": [],
    "hits": [
     "made"
+   ],
+   "title_signal": false
+  },
+  {
+   "id": "a8d0a71855f6",
+   "source": "hackaday",
+   "title": "Baochip-1x: A Mostly-Open, 22nm SoC for High Assurance Applications",
+   "url": "https://hackaday.com/2026/11/12/baochip-1x-a-mostly-open-22nm-soc-for-high-assurance-applications",
+   "published": "2026-11-12",
+   "summary": "For most people, just getting any old microcontroller or system on chip (SoC) from our favorite – or cheapest – vendor is more than good enough. But if you’re really …read more",
+   "meta": {
+    "query": "DIY lab"
+   },
+   "targeted": true,
+   "score": 74,
+   "why": "",
+   "obj_hits": [],
+   "per_hits": [
+    "cheap"
+   ],
+   "modern_hits": [],
+   "hits": [
+    "cheap"
    ],
    "title_signal": false
   },
@@ -2460,6 +2483,25 @@
    "hits": [
     "esp32"
    ],
+   "title_signal": false
+  },
+  {
+   "id": "90fb08915ec8",
+   "source": "hackaday",
+   "title": "Exploring the Nuts and Bolts of Pinball Machines",
+   "url": "https://hackaday.com/2026/11/28/exploring-the-nuts-and-bolts-of-pinball-machines",
+   "published": "2026-11-28",
+   "summary": "If you predate the video game craze, you might remember annoying your parents by spending money on pinball machines. These days, you can play on a computer if you like. …read more",
+   "meta": {
+    "query": "DIY lab"
+   },
+   "targeted": true,
+   "score": 70,
+   "why": "",
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
    "title_signal": false
   },
   {
@@ -2885,12 +2927,12 @@
    "title_signal": false
   },
   {
-   "id": "e7af2a5ae059",
+   "id": "109ee3b55506",
    "source": "wikipedia",
-   "title": "威斯康星大学麦迪逊分校",
-   "url": "https://zh.wikipedia.org/wiki/%E5%A8%81%E6%96%AF%E5%BA%B7%E6%98%9F%E5%A4%A7%E5%AD%A6%E9%BA%A6%E8%BF%AA%E9%80%8A%E5%88%86%E6%A0%A1",
+   "title": "汪達幻視",
+   "url": "https://zh.wikipedia.org/wiki/%E6%B1%AA%E9%81%94%E5%B9%BB%E8%A6%96",
    "published": "",
-   "summary": "威斯康星大学麦迪逊分校（英語：University of Wisconsin–Madison, 简称UW–Madison，UW，或Madison）是一所位于美国威斯康星州麦迪逊市的公立赠地研究型大学，也是威斯康星大学系统的旗舰校区。学校成立于1848年，与威斯康星州成为美国联邦的一部分为同一年。校区占地约378公顷，坐落于门多塔湖畔；此外，大学还在校区以南约6.4公里处拥有并运营着一个占地约486公顷的植物园。 威斯康星大学是美国大学协会的创始成员，也是“公立常春藤”之一，被归类为R1级研究型大学。威斯康星大学是“威斯康星学派”的发源地。根据美国国家科学基金会的数据，2025年该校在全美大学科研经费支出中排名第七。 截至2026年10月 (2026-10)，麦迪逊师生共赢得过23次诺贝尔奖、学校共诞生了43位普利策奖得主、1位菲尔兹奖得主以及1位图灵奖得主。该校同时也培育了大量富布赖特学者",
+   "summary": "《旺达幻视》（英語：WandaVision，香港译《温黛与幻视》，台湾译《汪达幻视》）是一部美國超級英雄類型的網路劇集，改編自漫威漫畫的角色「緋紅女巫」汪達·麥西莫夫和幻視，由潔克·薛佛主創並擔當首席編劇，麥特·夏克曼執導影集。該電視劇是漫威影業開發製作的漫威電影宇宙的首部電視劇作品，與漫威電影宇宙系列電影處於同一架空世界和共同世界，於線上串流媒體平台Disney+首播。 伊莉莎白·歐森和保羅·彼特尼繼續分別飾演在漫威電影宇宙系列電影中的角色汪達·麥西莫夫和幻視。主演還包括黛博拉·喬·拉普、弗雷德·邁拉麥德、凱薩琳·哈恩、泰娜·帕麗斯、藍道爾·朴、凱特·丹寧絲和伊凡·彼得斯。2018年9月，漫威影業宣佈為華特迪士尼公司旗下的在線上串流平台Disney+開發數個電視劇，並以漫威電影宇宙中的「二級核心」人物為主角，比如「緋紅女巫」汪達·麥西莫夫和幻視，伊莉莎白·歐森和保羅·彼特尼有望回歸繼續出",
    "meta": {
     "site": "zh.wikipedia.org"
    },
@@ -3165,12 +3207,12 @@
    "title_signal": false
   },
   {
-   "id": "f5cd3cda2a7a",
+   "id": "e2f65195a4c9",
    "source": "wikipedia",
-   "title": "Experiment",
-   "url": "https://en.wikipedia.org/wiki/Experiment",
+   "title": "Army Academy of Armored Forces",
+   "url": "https://en.wikipedia.org/wiki/Army_Academy_of_Armored_Forces",
    "published": "",
-   "summary": "An experiment is a procedure carried out to support or refute a hypothesis, or determine the efficacy or likelihood of something previously untried. Experiments provide insight into cause-and-effect by demonstrating what outcome occurs when a particular factor is manipulated. Experiments vary greatly in goal and scale but always rely on repeatable procedure and logical analysis of the results. The",
+   "summary": "People's Liberation Army Army Academy of Armored Forces, usually called the Army Academy of Armored Forces (MOE 91006) is the primary academic training institution for officers and NCOs of the armored forces of the PLAGF. Its largest campus is located in Bengbu, and its NCO School is located in Changchun.",
    "meta": {
     "site": "en.wikipedia.org"
    },
@@ -3185,12 +3227,12 @@
    "title_signal": false
   },
   {
-   "id": "444f60e72a87",
+   "id": "16dfa34f1419",
    "source": "wikipedia",
-   "title": "History of science",
-   "url": "https://en.wikipedia.org/wiki/History_of_science",
+   "title": "Institute for the History of Natural Sciences",
+   "url": "https://en.wikipedia.org/wiki/Institute_for_the_History_of_Natural_Sciences",
    "published": "",
-   "summary": "The history of science covers the development of science from ancient times to the present. It encompasses all three major branches of science: natural, social, and formal. Protoscience, early sciences, and natural philosophies such as alchemy and astrology that existed during the Bronze Age, Iron Age, classical antiquity and the Middle Ages, declined after the emergence of modern sciences during",
+   "summary": "The Institute for the History of Natural Sciences (IHNS CAS; Chinese: 中国科学院自然科学史研究所; pinyin: Zhōngguó Kēxuéyuàn Zìrán Kēxuéshǐ Yánjiūsuǒ) is a leading research institution in China dedicated to the study of the history of science, technology, and medicine. It is affiliated with the Chinese Academy of Sciences (CAS).",
    "meta": {
     "site": "en.wikipedia.org"
    },
@@ -3205,12 +3247,12 @@
    "title_signal": false
   },
   {
-   "id": "31cafad597e7",
+   "id": "83ad8e00d21a",
    "source": "wikipedia",
-   "title": "List of experiments",
-   "url": "https://en.wikipedia.org/wiki/List_of_experiments",
+   "title": "Lee Sun Chau",
+   "url": "https://en.wikipedia.org/wiki/Lee_Sun_Chau",
    "published": "",
-   "summary": "The following is a list of historically important scientific experiments and observations demonstrating something of great scientific interest, typically in an elegant or clever manner.",
+   "summary": "Lee Sun Chau (周理信, i.e., 周六姑, 1890-1979) was one of the first female Chinese doctors of Western Medicine in China.",
    "meta": {
     "site": "en.wikipedia.org"
    },
@@ -3225,172 +3267,12 @@
    "title_signal": false
   },
   {
-   "id": "5661bb119eeb",
+   "id": "ef3dd7b47ba5",
    "source": "wikipedia",
-   "title": "Milgram experiment",
-   "url": "https://en.wikipedia.org/wiki/Milgram_experiment",
+   "title": "Mianyang",
+   "url": "https://en.wikipedia.org/wiki/Mianyang",
    "published": "",
-   "summary": "The Milgram experiment was a series of social psychology experiments that were conducted in the early 1960s by Yale University psychologist Stanley Milgram, who intended to measure the willingness of study participants to obey an authority figure who instructed them to perform acts conflicting with their personal conscience. Participants were led to believe that they were assisting in a fictitious",
-   "meta": {
-    "site": "en.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 66,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
-   "id": "464ab5e5b3b1",
-   "source": "wikipedia",
-   "title": "Thought experiment",
-   "url": "https://en.wikipedia.org/wiki/Thought_experiment",
-   "published": "",
-   "summary": "A thought experiment is an imaginary scenario that is meant to elucidate or test an argument or theory. It is often an experiment that would be hard, impossible, or unethical to actually perform. It can also be an abstract hypothetical that is meant to test our intuitions about morality or other fundamental questions of philosophy. Notable thought experiments include Schrödinger's cat and the veil",
-   "meta": {
-    "site": "en.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 66,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
-   "id": "9aa8dfe5a597",
-   "source": "wikipedia",
-   "title": "相对论",
-   "url": "https://zh.wikipedia.org/wiki/%E7%9B%B8%E5%AF%B9%E8%AE%BA",
-   "published": "",
-   "summary": "相對論（英語：Theory of relativity）是关于时空和引力的理论，主要由爱因斯坦创立，依其研究对象的不同可分为狭义相对论和广义相对论。相对论和量子力学的提出给物理学带来了革命性的变化，它们共同奠定了现代物理学的基础。相对论极大地改变了人类对宇宙和自然的“常识性”观念，提出了“同时的相对性”、“四维时空”、“弯曲时空”等全新的概念。不过近年来，人们对于物理理论的分类有了一种新的认识——以其理论是否是决定论的来划分经典与非经典的物理学，即“非古典的＝量子的”。在这个意义下，相对论仍然是一种经典的理论。 該理論取代了200年前主要由艾薩克·牛頓創立的力學理論，從而改變了20世紀的理論物理學和天文學，它引入的概念，包括時空、同時性之相對性、運動學、重力時間膨脹和勞侖茲收縮。在物理學領域，相對論改善了基本粒子的科學以及它們的基本相互作用，以及迎來核子時代。 另外，藉由相對論，物理宇宙學",
-   "meta": {
-    "site": "zh.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 66,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
-   "id": "cee5ba259b88",
-   "source": "wikipedia",
-   "title": "印第安電單車",
-   "url": "https://zh.wikipedia.org/wiki/%E5%8D%B0%E7%AC%AC%E5%AE%89%E9%9B%BB%E5%96%AE%E8%BB%8A",
-   "published": "",
-   "summary": "印地安電單車（英語：Indian Motorcycle）是美國的電單車品牌。它以生产大排量V型双气缸发动机的摩托车而闻名。印地安摩托车公司生产的著名摩托车型号有Scouts、Cheif、Chieftan和Roadmaster等。",
-   "meta": {
-    "site": "zh.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 66,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
-   "id": "e7951e4e685f",
-   "source": "wikipedia",
-   "title": "HIV/AIDS in China",
-   "url": "https://en.wikipedia.org/wiki/HIV/AIDS_in_China",
-   "published": "",
-   "summary": "HIV/AIDS in China can be traced to an initial outbreak of the human immunodeficiency virus (HIV) first recognized in 1989 among injecting drug users along China's southern border. Figures from the Chinese Center for Disease Control and Prevention, World Health Organization, and UNAIDS estimate that there were 1.25 million people living with HIV/AIDS in China at the end of 2018, with 135,000 new in",
-   "meta": {
-    "site": "en.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 66,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
-   "id": "109ee3b55506",
-   "source": "wikipedia",
-   "title": "汪達幻視",
-   "url": "https://zh.wikipedia.org/wiki/%E6%B1%AA%E9%81%94%E5%B9%BB%E8%A6%96",
-   "published": "",
-   "summary": "《旺达幻视》（英語：WandaVision，香港译《温黛与幻视》，台湾译《汪达幻视》）是一部美國超級英雄類型的網路劇集，改編自漫威漫畫的角色「緋紅女巫」汪達·麥西莫夫和幻視，由潔克·薛佛主創並擔當首席編劇，麥特·夏克曼執導影集。該電視劇是漫威影業開發製作的漫威電影宇宙的首部電視劇作品，與漫威電影宇宙系列電影處於同一架空世界和共同世界，於線上串流媒體平台Disney+首播。 伊莉莎白·歐森和保羅·彼特尼繼續分別飾演在漫威電影宇宙系列電影中的角色汪達·麥西莫夫和幻視。主演還包括黛博拉·喬·拉普、弗雷德·邁拉麥德、凱薩琳·哈恩、泰娜·帕麗斯、藍道爾·朴、凱特·丹寧絲和伊凡·彼得斯。2018年9月，漫威影業宣佈為華特迪士尼公司旗下的在線上串流平台Disney+開發數個電視劇，並以漫威電影宇宙中的「二級核心」人物為主角，比如「緋紅女巫」汪達·麥西莫夫和幻視，伊莉莎白·歐森和保羅·彼特尼有望回歸繼續出",
-   "meta": {
-    "site": "zh.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 66,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
-   "id": "42194c0fcf28",
-   "source": "wikipedia",
-   "title": "朝鲜战争",
-   "url": "https://zh.wikipedia.org/wiki/%E6%9C%9D%E9%B2%9C%E6%88%98%E4%BA%89",
-   "published": "",
-   "summary": "朝鲜战争是1950年至1953年期间朝鲜半岛发生的大規模戰爭，交戰雙方分別是朝鲜民主主义人民共和国與大韩民国。戰爭爆發後，16國組成的聯合國軍（以美軍為主力）出兵支持韓國，中华人民共和国以中国人民志愿军的名义出兵支持朝鲜，苏联则通过军事物资支援与空军支持出兵朝鲜，使战争升级为影响东亚地缘政治的区域性冲突，同时也令此战成为自中国的第二次国共内战后在冷战时期东西方阵营间的第二场代理人战争。 朝鮮人民軍在三八线发生冲突及南部发生濟州四·三事件后，於1950年6月25日跨越三八线南下与大韩民国国军作战，战争爆發。雙方隨後展開漫長的拉鋸戰，联合国军與中国人民志愿军先後參戰，最終戰線維持在三八線附近，於1953年7月27日在板门店签署《朝鲜停战协定》，並根据停战时实际控制线，建立朝韩非军事区作缓冲地带。朝鲜半岛南北双方仍有外交冲突和军事对峙，持续至今。 而美国于朝鲜战争期间部署第七舰队巡防台湾海峡，以",
-   "meta": {
-    "site": "zh.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 66,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
-   "id": "69f386e07db7",
-   "source": "wikipedia",
-   "title": "思想",
-   "url": "https://zh.wikipedia.org/wiki/%E6%80%9D%E6%83%B3",
-   "published": "",
-   "summary": "最通俗的定義中，思想是獨立於感官刺激而發生的認知過程，最典型的形式是判斷、推理、概念形成、問題解決和審議（deliberation）。但其他心智過程，如細思一個構想、記憶或想像，也經常包括在內。與感知不同，這些過程可以獨立於感覺器官在內部發生。但從最廣泛的意義上理解，任何心智事件都可以被理解為一種思維形式，包括知覺和無意識的心智過程。在稍微不同的意義上，“思想”一詞不是指心智過程本身，而是指由這些過程帶來的心智狀態或觀念系統。 已經提出了各種思維理論。它們旨在捕捉思維的特徵。柏拉圖主義者認為，思維在於辨別和檢查柏拉圖形式（英語：Platonic forms，參見理型論）及其相互關係。它涉及區分純粹的柏拉圖形式本身和在感官世界中發現的單純模仿的能力。根據亞里士多德主義，思考某事就是在一個人的頭腦中實例化思想對象的普遍本質。與柏拉圖主義相反，這些共相是從感官經驗中抽象化得到的，並且不被理解為存",
-   "meta": {
-    "site": "zh.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 66,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
-   "id": "63623f9ad973",
-   "source": "wikipedia",
-   "title": "Barnum effect",
-   "url": "https://en.wikipedia.org/wiki/Barnum_effect",
-   "published": "",
-   "summary": "The Barnum effect, also called the Forer effect or, less commonly, the Barnum–Forer effect, is a common psychological phenomenon whereby individuals give high accuracy ratings to descriptions of their personality that supposedly are tailored specifically to them, yet which are in fact vague and general enough to apply to a broad range of people. This effect can provide a partial explanation for th",
+   "summary": "Mianyang (simplified Chinese: 绵阳; traditional Chinese: 綿陽; pinyin: Miányáng; Wade–Giles: Mien²-yang²; Sichuanese romanization: Mien2-iang2; formerly known as Mienchow, Chinese: 綿州; pinyin: Mianzhou; Sichuanese romanization: Miencheo; lit. 'Mian Prefecture') is the second largest prefecture-level city of Sichuan province in Southwestern China. It borders Nanchong City to the east, Suining City to t",
    "meta": {
     "site": "en.wikipedia.org"
    },
@@ -3411,6 +3293,26 @@
    "url": "https://en.wikipedia.org/wiki/Door-in-the-face_technique",
    "published": "",
    "summary": "The door-in-the-face technique is a compliance method commonly studied in social psychology. The persuader attempts to convince the respondent to comply by making a large request that the respondent will most likely turn down, much like a metaphorical slamming of a door in the persuader's face. The respondent is then more likely to agree to a second, more reasonable request, than if that same requ",
+   "meta": {
+    "site": "en.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 66,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
+   "id": "be33b43c4097",
+   "source": "wikipedia",
+   "title": "Eliezer Yudkowsky",
+   "url": "https://en.wikipedia.org/wiki/Eliezer_Yudkowsky",
+   "published": "",
+   "summary": "Eliezer Shlomo Yudkowsky ( EL-ee-EH-zər yuud-KOW-skee; born September 11, 1979) is an American artificial intelligence researcher and writer on decision theory and ethics, known for popularizing ideas related to friendly artificial intelligence. He is the founder of and a research fellow at the Machine Intelligence Research Institute (MIRI), a private research nonprofit based in Berkeley, Californ",
    "meta": {
     "site": "en.wikipedia.org"
    },
@@ -3491,6 +3393,106 @@
    "url": "https://en.wikipedia.org/wiki/Blockhead_(thought_experiment)",
    "published": "",
    "summary": "Blockhead is a theoretical computer system invented as part of a thought experiment by philosopher Ned Block, which appeared in a paper titled \"Psychologism and Behaviorism\". Block did not personally name the computer in the paper, but in 1993 F. Jackson claimed that this name \"has become traditional\".",
+   "meta": {
+    "site": "en.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 66,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
+   "id": "8a1f8c315489",
+   "source": "wikipedia",
+   "title": "Demon (thought experiment)",
+   "url": "https://en.wikipedia.org/wiki/Demon_(thought_experiment)",
+   "published": "",
+   "summary": "In thought experiments, philosophers and scientists occasionally imagine entities with special abilities as a way to pose thought experiment or highlight apparent paradoxes. The word \"demon\" here does not necessarily connote a demon, a malevolent being. For instance, James Clerk Maxwell came up with his thought experiment of a \"finite being\" manipulating entropy microscopically to highlight the",
+   "meta": {
+    "site": "en.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 66,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
+   "id": "4341680b6209",
+   "source": "wikipedia",
+   "title": "Einstein's thought experiments",
+   "url": "https://en.wikipedia.org/wiki/Einstein%27s_thought_experiments",
+   "published": "",
+   "summary": "A hallmark of Albert Einstein's career was his use of visualized thought experiments (German: Gedankenexperiment) as a fundamental tool for understanding physical issues and for elucidating his concepts to others. Einstein's thought experiments took diverse forms. In his youth, he mentally chased beams of light. For special relativity, he employed moving trains and flashes of lightning to explain",
+   "meta": {
+    "site": "en.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 66,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
+   "id": "8439a4629609",
+   "source": "wikipedia",
+   "title": "Thought",
+   "url": "https://en.wikipedia.org/wiki/Thought",
+   "published": "",
+   "summary": "Thought, or thinking, is a cognitive process in which the mind considers, creates, or manipulates ideas, representations, or information. Core forms include judging, reasoning, concept formation, problem solving, and deliberation. Other processes, such as entertaining an idea, memory, or imagination, are also frequently considered types of thought. Thought may arise in response to perception, but",
+   "meta": {
+    "site": "en.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 66,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
+   "id": "464ab5e5b3b1",
+   "source": "wikipedia",
+   "title": "Thought experiment",
+   "url": "https://en.wikipedia.org/wiki/Thought_experiment",
+   "published": "",
+   "summary": "A thought experiment is an imaginary scenario that is meant to elucidate or test an argument or theory. It is often an experiment that would be hard, impossible, or unethical to actually perform. It can also be an abstract hypothetical that is meant to test our intuitions about morality or other fundamental questions of philosophy. Notable thought experiments include Schrödinger's cat and the veil",
+   "meta": {
+    "site": "en.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 66,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
+   "id": "78d0cbe81a17",
+   "source": "wikipedia",
+   "title": "Twin Earth thought experiment",
+   "url": "https://en.wikipedia.org/wiki/Twin_Earth_thought_experiment",
+   "published": "",
+   "summary": "Twin Earth is a thought experiment proposed by philosopher Hilary Putnam in his papers \"Meaning and Reference\" (1973) and \"The Meaning of 'Meaning'\" (1975). It is meant to serve as an illustration of his argument for semantic externalism, or the view that the meanings of words are not purely psychological. The Twin Earth thought experiment was one of three examples that Putnam offered in support o",
    "meta": {
     "site": "en.wikipedia.org"
    },
