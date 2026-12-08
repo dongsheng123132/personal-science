@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T03:30:14+00:00",
+ "updated_at": "2026-12-08T07:41:36+00:00",
  "count": 150,
  "items": [
   {
@@ -675,6 +675,29 @@
    "title_signal": false
   },
   {
+   "id": "8c0049d9ca85",
+   "source": "hackaday",
+   "title": "Single Atom Nuclear Magnetic Resonance With a Local Probe",
+   "url": "https://hackaday.com/2026/12/07/single-atom-nuclear-magnetic-resonance-with-a-local-probe",
+   "published": "2026-12-07",
+   "summary": "Sensing and manipulating the nuclear spins of atoms has been done for decades now, mostly through techniques like nuclear magnetic resonance which underlie the very commonly used (nuclear) magnetic resonance …read more",
+   "meta": {
+    "query": "microscope"
+   },
+   "targeted": true,
+   "score": 84,
+   "why": "",
+   "obj_hits": [
+    "magnet"
+   ],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [
+    "magnet"
+   ],
+   "title_signal": true
+  },
+  {
    "id": "23939b1e3143",
    "source": "hackaday",
    "title": "You Need Nitrous Oxide, But All You Have Is Urine",
@@ -967,6 +990,31 @@
    "title_signal": false
   },
   {
+   "id": "f501286a5c58",
+   "source": "hackaday",
+   "title": "Building a Self-Contained Paperclip-Weight Flying Robot",
+   "url": "https://hackaday.com/2026/12/07/building-a-self-contained-paperclip-weight-flying-robot",
+   "published": "2026-12-07",
+   "summary": "Although propeller-based quadcopters are quite nimble and power-efficient, if you were to scale them down to the size of an average insect you’d quickly run into some major issues. While …read more",
+   "meta": {
+    "query": "sensor"
+   },
+   "targeted": true,
+   "score": 82,
+   "why": "",
+   "obj_hits": [],
+   "per_hits": [
+    "build",
+    "self"
+   ],
+   "modern_hits": [],
+   "hits": [
+    "build",
+    "self"
+   ],
+   "title_signal": true
+  },
+  {
    "id": "54cc2b1c77f5",
    "source": "hackaday",
    "title": "Meshtastic Pager Rebuild Gets Phone Pairing, Product Launch",
@@ -1086,33 +1134,6 @@
     "weather"
    ],
    "title_signal": false
-  },
-  {
-   "id": "6a8853ee6da0",
-   "source": "hackaday",
-   "title": "Building a Homemade Induction Soldering Iron",
-   "url": "https://hackaday.com/2026/11/07/building-a-homemade-induction-soldering-iron",
-   "published": "2026-11-07",
-   "summary": "Despite not being inherently any better at converting electricity into heat, induction-heated soldering irons often considerably outperform conventional irons with an identical power rating. They manage this by directly heating …read more",
-   "meta": {
-    "query": "DIY lab"
-   },
-   "targeted": true,
-   "score": 80,
-   "why": "",
-   "obj_hits": [],
-   "per_hits": [
-    "build",
-    "made",
-    "home"
-   ],
-   "modern_hits": [],
-   "hits": [
-    "build",
-    "made",
-    "home"
-   ],
-   "title_signal": true
   },
   {
    "id": "9094207ea8eb",
@@ -2191,6 +2212,44 @@
    "title_signal": false
   },
   {
+   "id": "af1f91301361",
+   "source": "hackaday",
+   "title": "100 Years Of Public Research At CSIRO",
+   "url": "https://hackaday.com/2026/12/07/100-years-of-public-research-at-csiro",
+   "published": "2026-12-07",
+   "summary": "A surprising amount of the modern world has roots in one Australian government lab. The plastic banknotes in wallets around the world and the grainy TV pictures of the first …read more",
+   "meta": {
+    "query": "telescope"
+   },
+   "targeted": true,
+   "score": 74,
+   "why": "",
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
+   "id": "da107e874314",
+   "source": "hackaday",
+   "title": "Tabletop Arcade Flips For Vertical Shooters",
+   "url": "https://hackaday.com/2026/12/07/tabletop-arcade-flips-for-vertical-shooters",
+   "published": "2026-12-07",
+   "summary": "[ST] wrote in to let us know about [Davide Gatti]’s amazing Galagone arcade game emulator cabinet. See, playing retro arcade games has always had a showstopper problem: some games were …read more",
+   "meta": {
+    "query": "calibration"
+   },
+   "targeted": true,
+   "score": 74,
+   "why": "",
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
    "id": "9c47a1979170",
    "source": "hackaday",
    "title": "Running a Clock Alphabetically",
@@ -2697,25 +2756,6 @@
    "title_signal": false
   },
   {
-   "id": "0b42f3c766a6",
-   "source": "hackaday",
-   "title": "Artemis II Rocket Was Powerful Enough to Disrupt GPS",
-   "url": "https://hackaday.com/2026/11/07/artemis-ii-rocket-was-powerful-enough-to-disrupt-gps",
-   "published": "2026-11-07",
-   "summary": "Rockets certainly have a substantial impact if you ever see a launch in person. The noise, shock waves, and even heat can be awe-inspiring. What is less obvious are the …read more",
-   "meta": {
-    "query": "sensor"
-   },
-   "targeted": true,
-   "score": 70,
-   "why": "",
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
    "id": "afdcf27e39ca",
    "source": "wikipedia",
    "title": "沙丘 (2021年電影)",
@@ -2736,6 +2776,30 @@
    "modern_hits": [],
    "hits": [
     "在家"
+   ],
+   "title_signal": false
+  },
+  {
+   "id": "bf5d6c37a0a6",
+   "source": "wikipedia",
+   "title": "History of experiments",
+   "url": "https://en.wikipedia.org/wiki/History_of_experiments",
+   "published": "",
+   "summary": "The history of experimental research is long and varied. Indeed, the definition of an experiment itself has changed in responses to changing norms and practices within particular fields of study. This article documents the history and development of experimental research from its origins in Galileo's study of gravity into the diversely applied method in use today.",
+   "meta": {
+    "site": "en.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 70,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [],
+   "per_hits": [
+    "self"
+   ],
+   "modern_hits": [],
+   "hits": [
+    "self"
    ],
    "title_signal": false
   },
@@ -2762,30 +2826,6 @@
     "开源"
    ],
    "title_signal": false
-  },
-  {
-   "id": "e4da1fc3654c",
-   "source": "hn",
-   "title": "What I run on my $10 USD OpenStick homelab",
-   "url": "https://blog.bosscher.ch/posts/openstick",
-   "published": "2026-11-07",
-   "summary": "",
-   "meta": {
-    "points": 840,
-    "comments": 141
-   },
-   "targeted": false,
-   "score": 66,
-   "why": "",
-   "obj_hits": [],
-   "per_hits": [
-    "home"
-   ],
-   "modern_hits": [],
-   "hits": [
-    "home"
-   ],
-   "title_signal": true
   },
   {
    "id": "8209714e5c07",
@@ -2948,12 +2988,12 @@
    "title_signal": false
   },
   {
-   "id": "cee5ba259b88",
+   "id": "109ee3b55506",
    "source": "wikipedia",
-   "title": "印第安電單車",
-   "url": "https://zh.wikipedia.org/wiki/%E5%8D%B0%E7%AC%AC%E5%AE%89%E9%9B%BB%E5%96%AE%E8%BB%8A",
+   "title": "汪達幻視",
+   "url": "https://zh.wikipedia.org/wiki/%E6%B1%AA%E9%81%94%E5%B9%BB%E8%A6%96",
    "published": "",
-   "summary": "印地安電單車（英語：Indian Motorcycle）是美國的電單車品牌。它以生产大排量V型双气缸发动机的摩托车而闻名。印地安摩托车公司生产的著名摩托车型号有Scouts、Cheif、Chieftan和Roadmaster等。",
+   "summary": "《旺达幻视》（英語：WandaVision，香港译《温黛与幻视》，台湾译《汪达幻视》）是一部美國超級英雄類型的網路劇集，改編自漫威漫畫的角色「緋紅女巫」汪達·麥西莫夫和幻視，由潔克·薛佛主創並擔當首席編劇，麥特·夏克曼執導影集。該電視劇是漫威影業開發製作的漫威電影宇宙的首部電視劇作品，與漫威電影宇宙系列電影處於同一架空世界和共同世界，於線上串流媒體平台Disney+首播。 伊莉莎白·歐森和保羅·彼特尼繼續分別飾演在漫威電影宇宙系列電影中的角色汪達·麥西莫夫和幻視。主演還包括黛博拉·喬·拉普、弗雷德·邁拉麥德、凱薩琳·哈恩、泰娜·帕麗斯、藍道爾·朴、凱特·丹寧絲和伊凡·彼得斯。2018年9月，漫威影業宣佈為華特迪士尼公司旗下的在線上串流平台Disney+開發數個電視劇，並以漫威電影宇宙中的「二級核心」人物為主角，比如「緋紅女巫」汪達·麥西莫夫和幻視，伊莉莎白·歐森和保羅·彼特尼有望回歸繼續出",
    "meta": {
     "site": "zh.wikipedia.org"
    },
@@ -3228,12 +3268,112 @@
    "title_signal": false
   },
   {
-   "id": "109ee3b55506",
+   "id": "f5cd3cda2a7a",
    "source": "wikipedia",
-   "title": "汪達幻視",
-   "url": "https://zh.wikipedia.org/wiki/%E6%B1%AA%E9%81%94%E5%B9%BB%E8%A6%96",
+   "title": "Experiment",
+   "url": "https://en.wikipedia.org/wiki/Experiment",
    "published": "",
-   "summary": "《旺达幻视》（英語：WandaVision，香港译《温黛与幻视》，台湾译《汪达幻视》）是一部美國超級英雄類型的網路劇集，改編自漫威漫畫的角色「緋紅女巫」汪達·麥西莫夫和幻視，由潔克·薛佛主創並擔當首席編劇，麥特·夏克曼執導影集。該電視劇是漫威影業開發製作的漫威電影宇宙的首部電視劇作品，與漫威電影宇宙系列電影處於同一架空世界和共同世界，於線上串流媒體平台Disney+首播。 伊莉莎白·歐森和保羅·彼特尼繼續分別飾演在漫威電影宇宙系列電影中的角色汪達·麥西莫夫和幻視。主演還包括黛博拉·喬·拉普、弗雷德·邁拉麥德、凱薩琳·哈恩、泰娜·帕麗斯、藍道爾·朴、凱特·丹寧絲和伊凡·彼得斯。2018年9月，漫威影業宣佈為華特迪士尼公司旗下的在線上串流平台Disney+開發數個電視劇，並以漫威電影宇宙中的「二級核心」人物為主角，比如「緋紅女巫」汪達·麥西莫夫和幻視，伊莉莎白·歐森和保羅·彼特尼有望回歸繼續出",
+   "summary": "An experiment is a procedure carried out to support or refute a hypothesis, or determine the efficacy or likelihood of something previously untried. Experiments provide insight into cause-and-effect by demonstrating what outcome occurs when a particular factor is manipulated. Experiments vary greatly in goal and scale but always rely on repeatable procedure and logical analysis of the results. The",
+   "meta": {
+    "site": "en.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 66,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
+   "id": "444f60e72a87",
+   "source": "wikipedia",
+   "title": "History of science",
+   "url": "https://en.wikipedia.org/wiki/History_of_science",
+   "published": "",
+   "summary": "The history of science covers the development of science from ancient times to the present. It encompasses all three major branches of science: natural, social, and formal. Protoscience, early sciences, and natural philosophies such as alchemy and astrology that existed during the Bronze Age, Iron Age, classical antiquity and the Middle Ages, declined after the emergence of modern sciences during",
+   "meta": {
+    "site": "en.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 66,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
+   "id": "5661bb119eeb",
+   "source": "wikipedia",
+   "title": "Milgram experiment",
+   "url": "https://en.wikipedia.org/wiki/Milgram_experiment",
+   "published": "",
+   "summary": "The Milgram experiment was a series of social psychology experiments that were conducted in the early 1960s by Yale University psychologist Stanley Milgram, who intended to measure the willingness of study participants to obey an authority figure who instructed them to perform acts conflicting with their personal conscience. Participants were led to believe that they were assisting in a fictitious",
+   "meta": {
+    "site": "en.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 66,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
+   "id": "ae63027fda5d",
+   "source": "wikipedia",
+   "title": "Rosenhan experiment",
+   "url": "https://en.wikipedia.org/wiki/Rosenhan_experiment",
+   "published": "",
+   "summary": "The Rosenhan experiment or Thud experiment was a study regarding the validity of psychiatric diagnosis. For the experiment, participants submitted themselves for evaluation at various psychiatric institutions and feigned hallucinations in order to be accepted, but acted normally from then onward. Each was diagnosed with a psychiatric disorder and given antipsychotic medication. The study was arran",
+   "meta": {
+    "site": "en.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 66,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
+   "id": "464ab5e5b3b1",
+   "source": "wikipedia",
+   "title": "Thought experiment",
+   "url": "https://en.wikipedia.org/wiki/Thought_experiment",
+   "published": "",
+   "summary": "A thought experiment is an imaginary scenario that is meant to elucidate or test an argument or theory. It is often an experiment that would be hard, impossible, or unethical to actually perform. It can also be an abstract hypothetical that is meant to test our intuitions about morality or other fundamental questions of philosophy. Notable thought experiments include Schrödinger's cat and the veil",
+   "meta": {
+    "site": "en.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 66,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
+   "id": "cee5ba259b88",
+   "source": "wikipedia",
+   "title": "印第安電單車",
+   "url": "https://zh.wikipedia.org/wiki/%E5%8D%B0%E7%AC%AC%E5%AE%89%E9%9B%BB%E5%96%AE%E8%BB%8A",
+   "published": "",
+   "summary": "印地安電單車（英語：Indian Motorcycle）是美國的電單車品牌。它以生产大排量V型双气缸发动机的摩托车而闻名。印地安摩托车公司生产的著名摩托车型号有Scouts、Cheif、Chieftan和Roadmaster等。",
    "meta": {
     "site": "zh.wikipedia.org"
    },
@@ -3354,146 +3494,6 @@
    "url": "https://en.wikipedia.org/wiki/Door-in-the-face_technique",
    "published": "",
    "summary": "The door-in-the-face technique is a compliance method commonly studied in social psychology. The persuader attempts to convince the respondent to comply by making a large request that the respondent will most likely turn down, much like a metaphorical slamming of a door in the persuader's face. The respondent is then more likely to agree to a second, more reasonable request, than if that same requ",
-   "meta": {
-    "site": "en.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 66,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
-   "id": "be33b43c4097",
-   "source": "wikipedia",
-   "title": "Eliezer Yudkowsky",
-   "url": "https://en.wikipedia.org/wiki/Eliezer_Yudkowsky",
-   "published": "",
-   "summary": "Eliezer Shlomo Yudkowsky ( EL-ee-EH-zər yuud-KOW-skee; born September 11, 1979) is an American artificial intelligence researcher and writer on decision theory and ethics, known for popularizing ideas related to friendly artificial intelligence. He is the founder of and a research fellow at the Machine Intelligence Research Institute (MIRI), a private research nonprofit based in Berkeley, Californ",
-   "meta": {
-    "site": "en.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 66,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
-   "id": "d3a003a34d23",
-   "source": "wikipedia",
-   "title": "Foot-in-the-door technique",
-   "url": "https://en.wikipedia.org/wiki/Foot-in-the-door_technique",
-   "published": "",
-   "summary": "Foot-in-the-door (FITD) technique is a compliance tactic that aims at getting a person to agree to a large request by having them agree to a modest request first. If a smaller request is granted, then the person who is agreeing feels like they are obligated to keep agreeing to larger requests. The saying originates from door to door salesmen who keep the door from shutting with their foot, giving",
-   "meta": {
-    "site": "en.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 66,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
-   "id": "6b7326a1de2b",
-   "source": "wikipedia",
-   "title": "Kuleshov effect",
-   "url": "https://en.wikipedia.org/wiki/Kuleshov_effect",
-   "published": "",
-   "summary": "The Kuleshov effect (Russian: Эффект Кулешова) is a film editing (montage) effect demonstrated by Russian filmmaker Lev Kuleshov in the 1910s and 1920s. It is a cognitive phenomenon by which viewers derive more meaning from the interaction of two sequential shots than from a single shot in isolation. Prior to the 1960s, the phenomenon was sometimes known as the Pudovkin effect and the Mozzhukhin e",
-   "meta": {
-    "site": "en.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 66,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
-   "id": "84be9785ed2e",
-   "source": "wikipedia",
-   "title": "Miller–Urey experiment",
-   "url": "https://en.wikipedia.org/wiki/Miller%E2%80%93Urey_experiment",
-   "published": "",
-   "summary": "The Miller–Urey experiment, or Miller experiment, was an experiment in chemical synthesis carried out in 1952 that simulated the conditions thought at the time to be present in the atmosphere of the early, prebiotic Earth. It is seen as one of the first successful experiments demonstrating the synthesis of organic compounds from inorganic constituents in an origin of life scenario. The experiment",
-   "meta": {
-    "site": "en.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 66,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
-   "id": "c49fa4f9f601",
-   "source": "wikipedia",
-   "title": "Blockhead (thought experiment)",
-   "url": "https://en.wikipedia.org/wiki/Blockhead_(thought_experiment)",
-   "published": "",
-   "summary": "Blockhead is a theoretical computer system invented as part of a thought experiment by philosopher Ned Block, which appeared in a paper titled \"Psychologism and Behaviorism\". Block did not personally name the computer in the paper, but in 1993 F. Jackson claimed that this name \"has become traditional\".",
-   "meta": {
-    "site": "en.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 66,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
-   "id": "8a1f8c315489",
-   "source": "wikipedia",
-   "title": "Demon (thought experiment)",
-   "url": "https://en.wikipedia.org/wiki/Demon_(thought_experiment)",
-   "published": "",
-   "summary": "In thought experiments, philosophers and scientists occasionally imagine entities with special abilities as a way to pose thought experiment or highlight apparent paradoxes. The word \"demon\" here does not necessarily connote a demon, a malevolent being. For instance, James Clerk Maxwell came up with his thought experiment of a \"finite being\" manipulating entropy microscopically to highlight the",
-   "meta": {
-    "site": "en.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 66,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
-   "id": "4341680b6209",
-   "source": "wikipedia",
-   "title": "Einstein's thought experiments",
-   "url": "https://en.wikipedia.org/wiki/Einstein%27s_thought_experiments",
-   "published": "",
-   "summary": "A hallmark of Albert Einstein's career was his use of visualized thought experiments (German: Gedankenexperiment) as a fundamental tool for understanding physical issues and for elucidating his concepts to others. Einstein's thought experiments took diverse forms. In his youth, he mentally chased beams of light. For special relativity, he employed moving trains and flashes of lightning to explain",
    "meta": {
     "site": "en.wikipedia.org"
    },
