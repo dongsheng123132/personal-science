@@ -1,116 +1,72 @@
 {
- "generated_at": "2026-12-08T07:41:36+00:00",
- "date": "2026-12-08",
- "count": 5,
+ "generated_at": "2026-12-09T06:44:31+00:00",
+ "date": "2026-12-09",
+ "count": 3,
  "items": [
   {
-   "id": "8c0049d9ca85",
+   "id": "5c29d26a4b48",
    "source": "hackaday",
-   "title": "Single Atom Nuclear Magnetic Resonance With a Local Probe",
-   "url": "https://hackaday.com/2026/12/07/single-atom-nuclear-magnetic-resonance-with-a-local-probe",
-   "published": "2026-12-07",
-   "summary": "Sensing and manipulating the nuclear spins of atoms has been done for decades now, mostly through techniques like nuclear magnetic resonance which underlie the very commonly used (nuclear) magnetic resonance …read more",
+   "title": "Careful Cuts Hack the SwitchBot Dashboard",
+   "url": "https://hackaday.com/2026/12/08/careful-cuts-hack-the-switchbot-dashboard",
+   "published": "2026-12-08",
+   "summary": "The SwitchBot Home Dashboard is a simple and relatively affordable way to get pertinent information up on a 7.5 inch electronic paper display. But like so many gadgets these days …read more",
    "meta": {
-    "query": "microscope"
+    "query": "DIY lab"
    },
    "targeted": true,
-   "score": 84,
-   "why": "命中 magnet，2026-12-07",
-   "obj_hits": [
-    "magnet"
-   ],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [
-    "magnet"
-   ],
-   "title_signal": true
-  },
-  {
-   "id": "f501286a5c58",
-   "source": "hackaday",
-   "title": "Building a Self-Contained Paperclip-Weight Flying Robot",
-   "url": "https://hackaday.com/2026/12/07/building-a-self-contained-paperclip-weight-flying-robot",
-   "published": "2026-12-07",
-   "summary": "Although propeller-based quadcopters are quite nimble and power-efficient, if you were to scale them down to the size of an average insect you’d quickly run into some major issues. While …read more",
-   "meta": {
-    "query": "sensor"
-   },
-   "targeted": true,
-   "score": 82,
-   "why": "命中 build、self，2026-12-07",
+   "score": 78,
+   "why": "命中 home，2026-12-08",
    "obj_hits": [],
    "per_hits": [
-    "build",
-    "self"
+    "home"
    ],
    "modern_hits": [],
    "hits": [
-    "build",
-    "self"
+    "home"
    ],
-   "title_signal": true
-  },
-  {
-   "id": "af1f91301361",
-   "source": "hackaday",
-   "title": "100 Years Of Public Research At CSIRO",
-   "url": "https://hackaday.com/2026/12/07/100-years-of-public-research-at-csiro",
-   "published": "2026-12-07",
-   "summary": "A surprising amount of the modern world has roots in one Australian government lab. The plastic banknotes in wallets around the world and the grainy TV pictures of the first …read more",
-   "meta": {
-    "query": "telescope"
-   },
-   "targeted": true,
-   "score": 74,
-   "why": "2026-12-07",
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
    "title_signal": false
   },
   {
-   "id": "da107e874314",
-   "source": "hackaday",
-   "title": "Tabletop Arcade Flips For Vertical Shooters",
-   "url": "https://hackaday.com/2026/12/07/tabletop-arcade-flips-for-vertical-shooters",
-   "published": "2026-12-07",
-   "summary": "[ST] wrote in to let us know about [Davide Gatti]’s amazing Galagone arcade game emulator cabinet. See, playing retro arcade games has always had a showstopper problem: some games were …read more",
-   "meta": {
-    "query": "calibration"
-   },
-   "targeted": true,
-   "score": 74,
-   "why": "2026-12-07",
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
-   "id": "bf5d6c37a0a6",
+   "id": "d9b96a577ba3",
    "source": "wikipedia",
-   "title": "History of experiments",
-   "url": "https://en.wikipedia.org/wiki/History_of_experiments",
+   "title": "Double-slit experiment",
+   "url": "https://en.wikipedia.org/wiki/Double-slit_experiment",
    "published": "",
-   "summary": "The history of experimental research is long and varied. Indeed, the definition of an experiment itself has changed in responses to changing norms and practices within particular fields of study. This article documents the history and development of experimental research from its origins in Galileo's study of gravity into the diversely applied method in use today.",
+   "summary": "In modern physics, the double-slit experiment demonstrates that light and matter can exhibit behavior associated with both classical particles and classical waves. This type of experiment was first described by Thomas Young in 1801 when making his case for the wave behavior of visible light. In 1927, Davisson and Germer and, independently, George Paget Thomson and his research student Alexander R",
    "meta": {
     "site": "en.wikipedia.org"
    },
    "targeted": true,
-   "score": 70,
-   "why": "命中 self",
+   "score": 76,
+   "why": "命中 physics",
    "timeless": true,
-   "obj_hits": [],
-   "per_hits": [
-    "self"
+   "obj_hits": [
+    "physics"
    ],
+   "per_hits": [],
    "modern_hits": [],
    "hits": [
-    "self"
+    "physics"
    ],
+   "title_signal": false
+  },
+  {
+   "id": "a434d76d57c7",
+   "source": "hackaday",
+   "title": "Drone Tracks Scents With Silk Moth Antenna Detector",
+   "url": "https://hackaday.com/2026/12/08/drone-tracks-scents-with-silk-moth-antenna-detector",
+   "published": "2026-12-08",
+   "summary": "Although insects do not have noses, they still possess a sense of smell using their antennae. A good example of this is found with everyone’s favorite flying insect: the humble …read more",
+   "meta": {
+    "query": "sensor"
+   },
+   "targeted": true,
+   "score": 74,
+   "why": "2026-12-08",
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
    "title_signal": false
   }
  ]
