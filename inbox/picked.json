@@ -1,52 +1,33 @@
 {
- "generated_at": "2026-12-09T06:45:25+00:00",
- "count": 2,
+ "generated_at": "2026-12-10T10:24:38+00:00",
+ "count": 1,
  "items": [
   {
-   "id": "d9b96a577ba3",
-   "source": "wikipedia",
-   "title": "Double-slit experiment",
-   "url": "https://en.wikipedia.org/wiki/Double-slit_experiment",
-   "published": "",
-   "summary": "In modern physics, the double-slit experiment demonstrates that light and matter can exhibit behavior associated with both classical particles and classical waves. This type of experiment was first described by Thomas Young in 1801 when making his case for the wave behavior of visible light. In 1927, Davisson and Germer and, independently, George Paget Thomson and his research student Alexander R",
+   "id": "5709284f87cd",
+   "source": "hackaday",
+   "title": "AstroNav Puts RP2350 in the Nose of a Rocket",
+   "url": "https://hackaday.com/2026/12/10/astronav-puts-rp2350-in-the-nose-of-a-rocket",
+   "published": "2026-12-10",
+   "summary": "Back in the old days of model rocketry, the most advanced piece of tech you might cram into the nosecone of your build would be a camera — and if …read more",
    "meta": {
-    "site": "en.wikipedia.org"
+    "query": "sensor"
    },
    "targeted": true,
-   "score": 76,
+   "score": 91,
    "why": "",
-   "timeless": true,
    "obj_hits": [
-    "physics"
+    "camera"
    ],
-   "per_hits": [],
-   "modern_hits": [],
+   "per_hits": [
+    "build"
+   ],
+   "modern_hits": [
+    "camera"
+   ],
    "hits": [
-    "physics"
-   ],
-   "title_signal": false
-  },
-  {
-   "id": "7f3fef59d5b9",
-   "source": "wikipedia",
-   "title": "薛定谔猫",
-   "url": "https://zh.wikipedia.org/wiki/%E8%96%9B%E5%AE%9A%E8%B0%94%E7%8C%AB",
-   "published": "",
-   "summary": "薛定谔猫（英語：Schrödinger's cat）是奥地利物理學者埃尔温·薛定谔於1935年提出的思想实验。通過此思想实验，薛定諤指出應用量子力學哥本哈根詮釋於宏觀物體會產生的問題，以及其與物理常識間的矛盾。在此思想實驗裏，由於先前發生事件的隨機性質，貓會處於生存與死亡的疊加態。 根據退相干理論，貓不可能永遠處於生存與死亡的疊加態，由於環境影響，會很快產生退相干效應，貓改而處於生存或死亡的經典統計學狀態，因此一般而言，絕對無法觀察到生存與死亡的疊加態。至今為止，物理學者只能精心製備出一些介觀物體的疊加態。 薛丁格貓雖然是思想實驗，但類似原理已應用於實際領域。在理論上研討量子力學詮釋問題時，薛丁格貓也時常會被提出，以作爲試金石。",
-   "meta": {
-    "site": "zh.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 76,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [
-    "实验"
-   ],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [
-    "实验"
+    "camera",
+    "build",
+    "camera"
    ],
    "title_signal": false
   }
