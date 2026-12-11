@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T10:23:59+00:00",
+ "updated_at": "2026-12-11T11:34:14+00:00",
  "count": 150,
  "items": [
   {
@@ -677,6 +677,29 @@
    "title_signal": false
   },
   {
+   "id": "daa6f7cbd4c1",
+   "source": "hackaday",
+   "title": "Roman Space Telescope Opens Eyes, Starts New Era",
+   "url": "https://hackaday.com/2026/12/10/roman-space-telescope-opens-eyes-starts-new-era",
+   "published": "2026-12-10",
+   "summary": "On Monday NASA released the first images taken by the Nancy Grace Roman Space Telescope, the space agency’s latest deep-space observatory. Even though the telescope technically hasn’t finished its commissioning …read more",
+   "meta": {
+    "query": "telescope"
+   },
+   "targeted": true,
+   "score": 84,
+   "why": "",
+   "obj_hits": [
+    "telescope"
+   ],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [
+    "telescope"
+   ],
+   "title_signal": true
+  },
+  {
    "id": "8c0049d9ca85",
    "source": "hackaday",
    "title": "Single Atom Nuclear Magnetic Resonance With a Local Probe",
@@ -1111,29 +1134,6 @@
    "modern_hits": [],
    "hits": [
     "radio"
-   ],
-   "title_signal": false
-  },
-  {
-   "id": "8d3033319542",
-   "source": "hackaday",
-   "title": "Watching the Watchers",
-   "url": "https://hackaday.com/2026/11/10/watching-the-watchers",
-   "published": "2026-11-10",
-   "summary": "Although it used to be a much more rare event, now almost any time at dawn or dusk, provided clear weather, a human observer can walk outside, look up, and …read more",
-   "meta": {
-    "query": "weather station"
-   },
-   "targeted": true,
-   "score": 80,
-   "why": "",
-   "obj_hits": [
-    "weather"
-   ],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [
-    "weather"
    ],
    "title_signal": false
   },
@@ -3155,26 +3155,6 @@
    "title_signal": false
   },
   {
-   "id": "42194c0fcf28",
-   "source": "wikipedia",
-   "title": "朝鲜战争",
-   "url": "https://zh.wikipedia.org/wiki/%E6%9C%9D%E9%B2%9C%E6%88%98%E4%BA%89",
-   "published": "",
-   "summary": "朝鲜战争是1950年至1953年期间朝鲜半岛发生的大規模戰爭，交戰雙方分別是朝鲜民主主义人民共和国與大韩民国。戰爭爆發後，16國組成的聯合國軍（以美軍為主力）出兵支持韓國，中华人民共和国以中国人民志愿军的名义出兵支持朝鲜，苏联则通过军事物资支援与空军支持出兵朝鲜，使战争升级为影响东亚地缘政治的区域性冲突，同时也令此战成为自中国的第二次国共内战后在冷战时期东西方阵营间的第二场代理人战争。 朝鮮人民軍在三八线发生冲突及南部发生濟州四·三事件后，於1950年6月25日跨越三八线南下与大韩民国国军作战，战争爆發。雙方隨後展開漫長的拉鋸戰，联合国军與中国人民志愿军先後參戰，最終戰線維持在三八線附近，於1953年7月27日在板门店签署《朝鲜停战协定》，並根据停战时实际控制线，建立朝韩非军事区作缓冲地带。朝鲜半岛南北双方仍有外交冲突和军事对峙，持续至今。 而美国于朝鲜战争期间部署第七舰队巡防台湾海峡，以",
-   "meta": {
-    "site": "zh.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 66,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
    "id": "925998e1f52f",
    "source": "wikipedia",
    "title": "朱迪斯·贾维斯·汤姆逊",
@@ -3201,6 +3181,26 @@
    "url": "https://zh.wikipedia.org/wiki/%E7%9B%B8%E5%B0%8D%E5%90%8C%E6%99%82",
    "published": "",
    "summary": "在物理學中，同時性之相對性（relativity of simultaneity）是指超距同時性的概念並不是絕對的。換言之，在空間中不同位置所發生的事件，其同時性取決於觀測者所在的參考系。",
+   "meta": {
+    "site": "zh.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 66,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
+   "id": "74027bfa8d1f",
+   "source": "wikipedia",
+   "title": "阿卡利木筏實驗",
+   "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%8D%A1%E5%88%A9%E6%9C%A8%E7%AD%8F%E5%AF%A6%E9%A9%97",
+   "published": "",
+   "summary": "阿卡利木筏實驗（Acali Experiment） ，是由墨西哥人類學家聖地牙哥舉辦的實驗，旨在调查有限空间和社会隔离条件下的人际关系。 木筏乘有5男6女，共11人。1973年5月12日，阿卡利木筏离开西班牙拉斯帕尔马斯，历时101天漂流，穿过大西洋，到达墨西哥科苏梅尔。中途於巴巴多斯作一次停留。不同聖地牙哥构想，實驗参与者表现出对侵略行为的克制，挫敗的聖地牙哥於實驗中尝试制造冲突，并曾一次控制木筏領導權。尽管聖地牙哥努力製造衝突，參與者仍然保持和平相處。",
    "meta": {
     "site": "zh.wikipedia.org"
    },
@@ -3375,6 +3375,26 @@
    "title_signal": false
   },
   {
+   "id": "42194c0fcf28",
+   "source": "wikipedia",
+   "title": "朝鲜战争",
+   "url": "https://zh.wikipedia.org/wiki/%E6%9C%9D%E9%B2%9C%E6%88%98%E4%BA%89",
+   "published": "",
+   "summary": "朝鲜战争是1950年至1953年期间朝鲜半岛发生的大規模戰爭，交戰雙方分別是朝鲜民主主义人民共和国與大韩民国。戰爭爆發後，16國組成的聯合國軍（以美軍為主力）出兵支持韓國，中华人民共和国以中国人民志愿军的名义出兵支持朝鲜，苏联则通过军事物资支援与空军支持出兵朝鲜，使战争升级为影响东亚地缘政治的区域性冲突，同时也令此战成为自中国的第二次国共内战后在冷战时期东西方阵营间的第二场代理人战争。 朝鮮人民軍在三八线发生冲突及南部发生濟州四·三事件后，於1950年6月25日跨越三八线南下与大韩民国国军作战，战争爆發。雙方隨後展開漫長的拉鋸戰，联合国军與中国人民志愿军先後參戰，最終戰線維持在三八線附近，於1953年7月27日在板门店签署《朝鲜停战协定》，並根据停战时实际控制线，建立朝韩非军事区作缓冲地带。朝鲜半岛南北双方仍有外交冲突和军事对峙，持续至今。 而美国于朝鲜战争期间部署第七舰队巡防台湾海峡，以",
+   "meta": {
+    "site": "zh.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 66,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
    "id": "e2f65195a4c9",
    "source": "wikipedia",
    "title": "Army Academy of Armored Forces",
@@ -3481,26 +3501,6 @@
    "url": "https://en.wikipedia.org/wiki/Foot-in-the-door_technique",
    "published": "",
    "summary": "Foot-in-the-door (FITD) technique is a compliance tactic that aims at getting a person to agree to a large request by having them agree to a modest request first. If a smaller request is granted, then the person who is agreeing feels like they are obligated to keep agreeing to larger requests. The saying originates from door to door salesmen who keep the door from shutting with their foot, giving",
-   "meta": {
-    "site": "en.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 66,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
-   "id": "6b7326a1de2b",
-   "source": "wikipedia",
-   "title": "Kuleshov effect",
-   "url": "https://en.wikipedia.org/wiki/Kuleshov_effect",
-   "published": "",
-   "summary": "The Kuleshov effect (Russian: Эффект Кулешова) is a film editing (montage) effect demonstrated by Russian filmmaker Lev Kuleshov in the 1910s and 1920s. It is a cognitive phenomenon by which viewers derive more meaning from the interaction of two sequential shots than from a single shot in isolation. Prior to the 1960s, the phenomenon was sometimes known as the Pudovkin effect and the Mozzhukhin e",
    "meta": {
     "site": "en.wikipedia.org"
    },
