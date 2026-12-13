@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T11:51:00+00:00",
+ "updated_at": "2026-12-13T09:40:15+00:00",
  "count": 150,
  "items": [
   {
@@ -777,29 +777,6 @@
    "title_signal": true
   },
   {
-   "id": "23939b1e3143",
-   "source": "hackaday",
-   "title": "You Need Nitrous Oxide, But All You Have Is Urine",
-   "url": "https://hackaday.com/2026/12/05/you-need-nitrous-oxide-but-all-you-have-is-urine",
-   "published": "2026-12-05",
-   "summary": "The beautiful part about understanding chemistry is that not only will you have borderline magical skills in a post-apocalyptic era, but you’ll also be able to perform great party tricks …read more",
-   "meta": {
-    "query": "DIY lab"
-   },
-   "targeted": true,
-   "score": 84,
-   "why": "",
-   "obj_hits": [
-    "chemistry"
-   ],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [
-    "chemistry"
-   ],
-   "title_signal": false
-  },
-  {
    "id": "7596ae38ca72",
    "source": "hackaday",
    "title": "How to Safely Add a Charge Port to Your Human",
@@ -1100,6 +1077,29 @@
    "title_signal": false
   },
   {
+   "id": "23939b1e3143",
+   "source": "hackaday",
+   "title": "You Need Nitrous Oxide, But All You Have Is Urine",
+   "url": "https://hackaday.com/2026/12/05/you-need-nitrous-oxide-but-all-you-have-is-urine",
+   "published": "2026-12-05",
+   "summary": "The beautiful part about understanding chemistry is that not only will you have borderline magical skills in a post-apocalyptic era, but you’ll also be able to perform great party tricks …read more",
+   "meta": {
+    "query": "DIY lab"
+   },
+   "targeted": true,
+   "score": 80,
+   "why": "",
+   "obj_hits": [
+    "chemistry"
+   ],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [
+    "chemistry"
+   ],
+   "title_signal": false
+  },
+  {
    "id": "efd10931d11a",
    "source": "hackaday",
    "title": "Air Quality Monitor Runs For Months On Batteries",
@@ -1165,29 +1165,6 @@
    "modern_hits": [],
    "hits": [
     "telescope"
-   ],
-   "title_signal": false
-  },
-  {
-   "id": "a9f65c0cff45",
-   "source": "hackaday",
-   "title": "The Sextant: Navigating The Old Way",
-   "url": "https://hackaday.com/2026/11/12/the-sextant-navigating-the-old-way",
-   "published": "2026-11-12",
-   "summary": "Navigation is easy these days, as we’ve entire complex computerized mapping systems and radio-based positioning systems to find ourselves anywhere on Earth. It might seem simple to use GPS these …read more",
-   "meta": {
-    "query": "telescope"
-   },
-   "targeted": true,
-   "score": 80,
-   "why": "",
-   "obj_hits": [
-    "radio"
-   ],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [
-    "radio"
    ],
    "title_signal": false
   },
@@ -1787,6 +1764,54 @@
    "title_signal": false
   },
   {
+   "id": "889dbcaae6cd",
+   "source": "wikipedia",
+   "title": "弗朗西斯·培根",
+   "url": "https://zh.wikipedia.org/wiki/%E5%BC%97%E6%9C%97%E8%A5%BF%E6%96%AF%C2%B7%E5%9F%B9%E6%A0%B9",
+   "published": "",
+   "summary": "第一代圣奥尔本子爵弗朗西斯·培根（英語：Francis Bacon, 1st Viscount St Alban，1561年1月22日—1626年4月9日），英国文艺复兴时期哲学家、政要、科學家、法學家、演說家和散文作家，被认为是经验主义哲学的创始人。卡尔·马克思亦称其为“英国唯物主义和整个现代实验科学的真正始祖”。",
+   "meta": {
+    "site": "zh.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 76,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [
+    "实验"
+   ],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [
+    "实验"
+   ],
+   "title_signal": false
+  },
+  {
+   "id": "5147d7c8f6d0",
+   "source": "wikipedia",
+   "title": "罗森汉恩实验",
+   "url": "https://zh.wikipedia.org/wiki/%E7%BD%97%E6%A3%AE%E6%B1%89%E6%81%A9%E5%AE%9E%E9%AA%8C",
+   "published": "",
+   "summary": "罗森汉恩实验（Rosenhan Experiment）是1973年美国心理学家大卫·罗森汉恩关于检验美国精神病患鉴定标准的一项著名实验，并当年发布在《科学》杂志上。这项研究被认为是对精神病患鉴定标准的重要批判。",
+   "meta": {
+    "site": "zh.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 76,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [
+    "实验"
+   ],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [
+    "实验"
+   ],
+   "title_signal": true
+  },
+  {
    "id": "3548437df952",
    "source": "wikipedia",
    "title": "埃弗里-麦克劳德-麦卡蒂实验",
@@ -1881,54 +1906,6 @@
     "biology"
    ],
    "title_signal": false
-  },
-  {
-   "id": "889dbcaae6cd",
-   "source": "wikipedia",
-   "title": "弗朗西斯·培根",
-   "url": "https://zh.wikipedia.org/wiki/%E5%BC%97%E6%9C%97%E8%A5%BF%E6%96%AF%C2%B7%E5%9F%B9%E6%A0%B9",
-   "published": "",
-   "summary": "第一代圣奥尔本子爵弗朗西斯·培根（英語：Francis Bacon, 1st Viscount St Alban，1561年1月22日—1626年4月9日），英国文艺复兴时期哲学家、政要、科學家、法學家、演說家和散文作家，被认为是经验主义哲学的创始人。卡尔·马克思亦称其为“英国唯物主义和整个现代实验科学的真正始祖”。",
-   "meta": {
-    "site": "zh.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 76,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [
-    "实验"
-   ],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [
-    "实验"
-   ],
-   "title_signal": false
-  },
-  {
-   "id": "5147d7c8f6d0",
-   "source": "wikipedia",
-   "title": "罗森汉恩实验",
-   "url": "https://zh.wikipedia.org/wiki/%E7%BD%97%E6%A3%AE%E6%B1%89%E6%81%A9%E5%AE%9E%E9%AA%8C",
-   "published": "",
-   "summary": "罗森汉恩实验（Rosenhan Experiment）是1973年美国心理学家大卫·罗森汉恩关于检验美国精神病患鉴定标准的一项著名实验，并当年发布在《科学》杂志上。这项研究被认为是对精神病患鉴定标准的重要批判。",
-   "meta": {
-    "site": "zh.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 76,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [
-    "实验"
-   ],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [
-    "实验"
-   ],
-   "title_signal": true
   },
   {
    "id": "757b5ba04fda",
@@ -2600,71 +2577,6 @@
    "title_signal": false
   },
   {
-   "id": "0d1205281260",
-   "source": "hackaday",
-   "title": "Tiny Transmitters Track Monarch Butterflies",
-   "url": "https://hackaday.com/2026/11/12/tiny-transmitters-track-monarch-butterflies",
-   "published": "2026-11-12",
-   "summary": "Miniaturization is one thing, but how would you like to design a transmitter that attaches to a butterfly? That’s what the BlūMorpho transmitter is made to do, according to [Tom …read more",
-   "meta": {
-    "query": "weather station"
-   },
-   "targeted": true,
-   "score": 74,
-   "why": "",
-   "obj_hits": [],
-   "per_hits": [
-    "made"
-   ],
-   "modern_hits": [],
-   "hits": [
-    "made"
-   ],
-   "title_signal": false
-  },
-  {
-   "id": "a8d0a71855f6",
-   "source": "hackaday",
-   "title": "Baochip-1x: A Mostly-Open, 22nm SoC for High Assurance Applications",
-   "url": "https://hackaday.com/2026/11/12/baochip-1x-a-mostly-open-22nm-soc-for-high-assurance-applications",
-   "published": "2026-11-12",
-   "summary": "For most people, just getting any old microcontroller or system on chip (SoC) from our favorite – or cheapest – vendor is more than good enough. But if you’re really …read more",
-   "meta": {
-    "query": "DIY lab"
-   },
-   "targeted": true,
-   "score": 74,
-   "why": "",
-   "obj_hits": [],
-   "per_hits": [
-    "cheap"
-   ],
-   "modern_hits": [],
-   "hits": [
-    "cheap"
-   ],
-   "title_signal": false
-  },
-  {
-   "id": "4004436c62be",
-   "source": "hackaday",
-   "title": "Just Use QWIIC Already",
-   "url": "https://hackaday.com/2026/11/12/just-use-qwiic-already",
-   "published": "2026-11-12",
-   "summary": "Years ago, I wrote an article describing different I2C-on-a-connector ecosystems, explaining their strengths, weaknesses, and implementation details, as well as piling on a heap of fun stories. Looking back at …read more",
-   "meta": {
-    "query": "sensor"
-   },
-   "targeted": true,
-   "score": 74,
-   "why": "",
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
    "id": "1d1f037aac76",
    "source": "hackaday",
    "title": "ESP32 Drives MDA Display For Wireless Terminal",
@@ -2897,25 +2809,6 @@
    "title_signal": false
   },
   {
-   "id": "c9b2cf559bcc",
-   "source": "hackaday",
-   "title": "Watch That Sound: Your Own Chladni Plate",
-   "url": "https://hackaday.com/2026/11/12/watch-that-sound-your-own-chladni-plate",
-   "published": "2026-11-12",
-   "summary": "What if you could see sound? A Chladni plate uses a speaker and small particles, like sand, to give you a visual representation of sound, and [CrazyScience] shows you how …read more",
-   "meta": {
-    "query": "oscilloscope"
-   },
-   "targeted": true,
-   "score": 70,
-   "why": "",
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
    "id": "afdcf27e39ca",
    "source": "wikipedia",
    "title": "沙丘 (2021年電影)",
@@ -3068,6 +2961,66 @@
    "title_signal": false
   },
   {
+   "id": "6215b15a1e45",
+   "source": "wikipedia",
+   "title": "中世紀科學史",
+   "url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E4%B8%96%E7%B4%80%E7%A7%91%E5%AD%B8%E5%8F%B2",
+   "published": "",
+   "summary": "中世紀科學史是指在中世紀，星象、藥物、數學等科学在當時都相當的活躍，但是，由於古代的文化(在羅馬及伊斯蘭的落沒之前的時期)已經存在有許多的科學基礎，所以研究科學的方法才能夠在中世紀時誕生，也因此科學能夠在此時正式地與哲學分野，然而在當時世界各地像是伊斯蘭世界、地中海盆地、中國，以及印度等也已經有了科學研究的足跡，而在西歐一度落後的科學發展則是從12世紀開始再次趕上這些地區。 拜占庭帝國是中世紀早期的文化指標，它保存了希臘羅馬時期的自然、數學，以及藥學的系統以及理論；亞里士多德、阿基米德、蓋倫、托勒密，以及歐幾里得的思想在當時傳遍整個帝國。他們的著作及注解釋為中世紀科學發展的根源，因為那時候的西歐地區的文化由於西羅馬帝國的落沒而遭受破壞，但是因為有了義大利神學家托馬斯·阿奎那及法國學者布里丹等人的貢獻，西歐科學研究的精神得以保存，而當時所保存的著作也因此成為了往後歐洲的科學在科學革命時期能夠",
+   "meta": {
+    "site": "zh.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 66,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
+   "id": "5716602e848d",
+   "source": "wikipedia",
+   "title": "科学史",
+   "url": "https://zh.wikipedia.org/wiki/%E7%A7%91%E5%AD%A6%E5%8F%B2",
+   "published": "",
+   "summary": "科學史，利用了思想史和社會史兩個面向的歷史研究方法。科學起源於對自然其功能性的實用考量以及纯粹的哲學探究。 雖然科學方法自古便不斷發展，但現代科學方法卻是始自伊斯蘭科學家，海什木在大約西元1000年左右，運用實驗的經驗法則寫出了一本關於光學的著作《光學書》。然而，現代科學方法在13世紀的歐洲由大學經院哲學的學者所發起科學革命時，方才算發展完全，到了16世紀及17世紀早期的發展高峰，現代科學方法的廣泛應用更引領了知識的全面重估。科學方法的發展被某些人（尤其是科學哲學家及實證科學家）認為是太過於基礎而重要的，認為早先對於自然的探索只不過是前科學（pre-scientific），現代科學方法才被他們認為是真正的科學。習慣上，科學史學家仍舊認定早先的科學探索也包含於廣大而充足的科學範疇之中。 數學史、科技史及哲學史則在其各自的條目中描述。數學跟科學很接近但有所區别（至少在現代的觀念上是這樣認為）。",
+   "meta": {
+    "site": "zh.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 66,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
+   "id": "c16ba36fab57",
+   "source": "wikipedia",
+   "title": "科学史学史",
+   "url": "https://zh.wikipedia.org/wiki/%E7%A7%91%E5%AD%A6%E5%8F%B2%E5%AD%A6%E5%8F%B2",
+   "published": "",
+   "summary": "科学史学史，有时也被称为科学史，是一门研究有关科学的历史和方法论的历史分支学科，研究内容包括其学科方面和实践层面（方法、理论、流派）以及对其自身历史发展的研究（ “科学史的历史”，即一门称作科学史的历史学科）。 由于有关科学史研究的适当方法的史学争论有时难以与关于科学的发展历程的历史争论区分开来，因此，后一类的早期争论通常被认为是该学科的开端。例如，这种讨论贯穿了伟大的历史学家和科学哲学家威廉·惠威尔的历史著作。因此，他经常被恰当地认为是这门学科的始祖，另外还有皮埃尔·迪昂和亚历山大·柯瓦雷也对该学科的建立做出了先驱性的贡献。 对科学史学的明确表述，通常可以追溯到 20 世纪 60 年代初期。例如，1965年格尔德·布赫达尔发表的《科学史学史革命》就涉及了托马斯·库恩和约瑟夫·阿伽西的创新研究。他认为这两位作家通过明确区分历史和科学史学史开创了这个学科，他们认为史学观点极大地影响了科学史的",
+   "meta": {
+    "site": "zh.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 66,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
    "id": "cf44c48498ff",
    "source": "wikipedia",
    "title": "XTIE",
@@ -3108,12 +3061,12 @@
    "title_signal": false
   },
   {
-   "id": "cee5ba259b88",
+   "id": "109ee3b55506",
    "source": "wikipedia",
-   "title": "印第安電單車",
-   "url": "https://zh.wikipedia.org/wiki/%E5%8D%B0%E7%AC%AC%E5%AE%89%E9%9B%BB%E5%96%AE%E8%BB%8A",
+   "title": "汪達幻視",
+   "url": "https://zh.wikipedia.org/wiki/%E6%B1%AA%E9%81%94%E5%B9%BB%E8%A6%96",
    "published": "",
-   "summary": "印地安電單車（英語：Indian Motorcycle）是美國的電單車品牌。它以生产大排量V型双气缸发动机的摩托车而闻名。印地安摩托车公司生产的著名摩托车型号有Scouts、Cheif、Chieftan和Roadmaster等。",
+   "summary": "《旺达幻视》（英語：WandaVision，香港译《温黛与幻视》，台湾译《汪达幻视》）是一部美國超級英雄類型的網路劇集，改編自漫威漫畫的角色「緋紅女巫」汪達·麥西莫夫和幻視，由潔克·薛佛主創並擔當首席編劇，麥特·夏克曼執導影集。該電視劇是漫威影業開發製作的漫威電影宇宙的首部電視劇作品，與漫威電影宇宙系列電影處於同一架空世界和共同世界，於線上串流媒體平台Disney+首播。 伊莉莎白·歐森和保羅·彼特尼繼續分別飾演在漫威電影宇宙系列電影中的角色汪達·麥西莫夫和幻視。主演還包括黛博拉·喬·拉普、弗雷德·邁拉麥德、凱薩琳·哈恩、泰娜·帕麗斯、藍道爾·朴、凱特·丹寧絲和伊凡·彼得斯。2018年9月，漫威影業宣佈為華特迪士尼公司旗下的在線上串流平台Disney+開發數個電視劇，並以漫威電影宇宙中的「二級核心」人物為主角，比如「緋紅女巫」汪達·麥西莫夫和幻視，伊莉莎白·歐森和保羅·彼特尼有望回歸繼續出",
    "meta": {
     "site": "zh.wikipedia.org"
    },
@@ -3388,72 +3341,12 @@
    "title_signal": false
   },
   {
-   "id": "6215b15a1e45",
+   "id": "cee5ba259b88",
    "source": "wikipedia",
-   "title": "中世紀科學史",
-   "url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E4%B8%96%E7%B4%80%E7%A7%91%E5%AD%B8%E5%8F%B2",
+   "title": "印第安電單車",
+   "url": "https://zh.wikipedia.org/wiki/%E5%8D%B0%E7%AC%AC%E5%AE%89%E9%9B%BB%E5%96%AE%E8%BB%8A",
    "published": "",
-   "summary": "中世紀科學史是指在中世紀，星象、藥物、數學等科学在當時都相當的活躍，但是，由於古代的文化(在羅馬及伊斯蘭的落沒之前的時期)已經存在有許多的科學基礎，所以研究科學的方法才能夠在中世紀時誕生，也因此科學能夠在此時正式地與哲學分野，然而在當時世界各地像是伊斯蘭世界、地中海盆地、中國，以及印度等也已經有了科學研究的足跡，而在西歐一度落後的科學發展則是從12世紀開始再次趕上這些地區。 拜占庭帝國是中世紀早期的文化指標，它保存了希臘羅馬時期的自然、數學，以及藥學的系統以及理論；亞里士多德、阿基米德、蓋倫、托勒密，以及歐幾里得的思想在當時傳遍整個帝國。他們的著作及注解釋為中世紀科學發展的根源，因為那時候的西歐地區的文化由於西羅馬帝國的落沒而遭受破壞，但是因為有了義大利神學家托馬斯·阿奎那及法國學者布里丹等人的貢獻，西歐科學研究的精神得以保存，而當時所保存的著作也因此成為了往後歐洲的科學在科學革命時期能夠",
-   "meta": {
-    "site": "zh.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 66,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
-   "id": "5716602e848d",
-   "source": "wikipedia",
-   "title": "科学史",
-   "url": "https://zh.wikipedia.org/wiki/%E7%A7%91%E5%AD%A6%E5%8F%B2",
-   "published": "",
-   "summary": "科學史，利用了思想史和社會史兩個面向的歷史研究方法。科學起源於對自然其功能性的實用考量以及纯粹的哲學探究。 雖然科學方法自古便不斷發展，但現代科學方法卻是始自伊斯蘭科學家，海什木在大約西元1000年左右，運用實驗的經驗法則寫出了一本關於光學的著作《光學書》。然而，現代科學方法在13世紀的歐洲由大學經院哲學的學者所發起科學革命時，方才算發展完全，到了16世紀及17世紀早期的發展高峰，現代科學方法的廣泛應用更引領了知識的全面重估。科學方法的發展被某些人（尤其是科學哲學家及實證科學家）認為是太過於基礎而重要的，認為早先對於自然的探索只不過是前科學（pre-scientific），現代科學方法才被他們認為是真正的科學。習慣上，科學史學家仍舊認定早先的科學探索也包含於廣大而充足的科學範疇之中。 數學史、科技史及哲學史則在其各自的條目中描述。數學跟科學很接近但有所區别（至少在現代的觀念上是這樣認為）。",
-   "meta": {
-    "site": "zh.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 66,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
-   "id": "c16ba36fab57",
-   "source": "wikipedia",
-   "title": "科学史学史",
-   "url": "https://zh.wikipedia.org/wiki/%E7%A7%91%E5%AD%A6%E5%8F%B2%E5%AD%A6%E5%8F%B2",
-   "published": "",
-   "summary": "科学史学史，有时也被称为科学史，是一门研究有关科学的历史和方法论的历史分支学科，研究内容包括其学科方面和实践层面（方法、理论、流派）以及对其自身历史发展的研究（ “科学史的历史”，即一门称作科学史的历史学科）。 由于有关科学史研究的适当方法的史学争论有时难以与关于科学的发展历程的历史争论区分开来，因此，后一类的早期争论通常被认为是该学科的开端。例如，这种讨论贯穿了伟大的历史学家和科学哲学家威廉·惠威尔的历史著作。因此，他经常被恰当地认为是这门学科的始祖，另外还有皮埃尔·迪昂和亚历山大·柯瓦雷也对该学科的建立做出了先驱性的贡献。 对科学史学的明确表述，通常可以追溯到 20 世纪 60 年代初期。例如，1965年格尔德·布赫达尔发表的《科学史学史革命》就涉及了托马斯·库恩和约瑟夫·阿伽西的创新研究。他认为这两位作家通过明确区分历史和科学史学史开创了这个学科，他们认为史学观点极大地影响了科学史的",
-   "meta": {
-    "site": "zh.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 66,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
-   "id": "109ee3b55506",
-   "source": "wikipedia",
-   "title": "汪達幻視",
-   "url": "https://zh.wikipedia.org/wiki/%E6%B1%AA%E9%81%94%E5%B9%BB%E8%A6%96",
-   "published": "",
-   "summary": "《旺达幻视》（英語：WandaVision，香港译《温黛与幻视》，台湾译《汪达幻视》）是一部美國超級英雄類型的網路劇集，改編自漫威漫畫的角色「緋紅女巫」汪達·麥西莫夫和幻視，由潔克·薛佛主創並擔當首席編劇，麥特·夏克曼執導影集。該電視劇是漫威影業開發製作的漫威電影宇宙的首部電視劇作品，與漫威電影宇宙系列電影處於同一架空世界和共同世界，於線上串流媒體平台Disney+首播。 伊莉莎白·歐森和保羅·彼特尼繼續分別飾演在漫威電影宇宙系列電影中的角色汪達·麥西莫夫和幻視。主演還包括黛博拉·喬·拉普、弗雷德·邁拉麥德、凱薩琳·哈恩、泰娜·帕麗斯、藍道爾·朴、凱特·丹寧絲和伊凡·彼得斯。2018年9月，漫威影業宣佈為華特迪士尼公司旗下的在線上串流平台Disney+開發數個電視劇，並以漫威電影宇宙中的「二級核心」人物為主角，比如「緋紅女巫」汪達·麥西莫夫和幻視，伊莉莎白·歐森和保羅·彼特尼有望回歸繼續出",
+   "summary": "印地安電單車（英語：Indian Motorcycle）是美國的電單車品牌。它以生产大排量V型双气缸发动机的摩托车而闻名。印地安摩托车公司生产的著名摩托车型号有Scouts、Cheif、Chieftan和Roadmaster等。",
    "meta": {
     "site": "zh.wikipedia.org"
    },
@@ -3526,6 +3419,131 @@
    "modern_hits": [],
    "hits": [],
    "title_signal": false
+  },
+  {
+   "id": "9cbf99cde736",
+   "source": "hn",
+   "title": "Infisical Free Homelab License",
+   "url": "https://infisical.com/blog/infisical-homelab-license",
+   "published": "2026-12-11",
+   "summary": "",
+   "meta": {
+    "points": 5,
+    "comments": 0
+   },
+   "targeted": false,
+   "score": 62,
+   "why": "",
+   "obj_hits": [],
+   "per_hits": [
+    "home"
+   ],
+   "modern_hits": [],
+   "hits": [
+    "home"
+   ],
+   "title_signal": true
+  },
+  {
+   "id": "31785bae1b69",
+   "source": "hn",
+   "title": "Saving money moving homelab CI runners to AWS",
+   "url": "https://blog.mattsbit.co.uk/2026/12/04/hetzner-to-aws",
+   "published": "2026-12-04",
+   "summary": "",
+   "meta": {
+    "points": 4,
+    "comments": 0
+   },
+   "targeted": false,
+   "score": 58,
+   "why": "",
+   "obj_hits": [],
+   "per_hits": [
+    "home"
+   ],
+   "modern_hits": [],
+   "hits": [
+    "home"
+   ],
+   "title_signal": true
+  },
+  {
+   "id": "b08951a35036",
+   "source": "hn",
+   "title": "Show HN: unLAB.run – homelab in a tab using unkernel",
+   "url": "https://unlab.run/",
+   "published": "2026-11-28",
+   "summary": "To add to the fun with unkernel.dev ( https://news.ycombinator.com/item?id=50674218 ), here's a project I've been building this week https://unlab.run . Run an entire network of linux machines with a virtualized switch right in your browser tab. Open source at https://github.com/gregbell/unlab , contributions welcome!",
+   "meta": {
+    "points": 21,
+    "comments": 3
+   },
+   "targeted": false,
+   "score": 50,
+   "why": "",
+   "obj_hits": [],
+   "per_hits": [
+    "build",
+    "home"
+   ],
+   "modern_hits": [
+    "open source"
+   ],
+   "hits": [
+    "build",
+    "home",
+    "open source"
+   ],
+   "title_signal": true
+  },
+  {
+   "id": "2f76c5366af8",
+   "source": "hn",
+   "title": "Show HN: Heavy – Local-first CI/CD router and merge manager for your homelab",
+   "url": "https://github.com/pnkfluffy/heavy",
+   "published": "2026-12-10",
+   "summary": "",
+   "meta": {
+    "points": 5,
+    "comments": 0
+   },
+   "targeted": false,
+   "score": 47,
+   "why": "",
+   "obj_hits": [],
+   "per_hits": [
+    "home"
+   ],
+   "modern_hits": [],
+   "hits": [
+    "home"
+   ],
+   "title_signal": true
+  },
+  {
+   "id": "c2534171dc78",
+   "source": "hn",
+   "title": "Show HN: Musql, a JITed SQLite, now with a self-hosted turso cloud alternative",
+   "url": "https://github.com/samyfodil/musql",
+   "published": "2026-12-07",
+   "summary": "I posted about musql, which started as an experiment in JIT-compiling VDBE to machine code, in October ( https://news.ycombinator.com/item?id=49988641 ). I recently added a self-hosted cloud which speaks the libSQL protocol, so basically a drop in replacement for Turso Cloud: - It runs on one node or as a cluster. - The console has SQL editor, EXPLAIN drawn as a flow, schema diagram, branching, po",
+   "meta": {
+    "points": 12,
+    "comments": 2
+   },
+   "targeted": false,
+   "score": 47,
+   "why": "",
+   "obj_hits": [],
+   "per_hits": [
+    "self"
+   ],
+   "modern_hits": [],
+   "hits": [
+    "self"
+   ],
+   "title_signal": true
   }
  ]
 }
