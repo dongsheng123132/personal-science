@@ -1,34 +1,33 @@
 {
- "updated_at": "2026-12-13T09:40:15+00:00",
+ "updated_at": "2026-12-14T09:59:07+00:00",
  "count": 150,
  "items": [
   {
-   "id": "d9946911ac5c",
+   "id": "308731dfa5fb",
    "source": "hackaday",
-   "title": "Making Thermal Optics from Sulfur in the Home Lab",
-   "url": "https://hackaday.com/2026/12/06/making-thermal-optics-from-sulfur-in-the-home-lab",
-   "published": "2026-12-06",
-   "summary": "One of the less-obvious difficulties with designing a thermal camera is the lens material: nearly all materials, including glass, absorb thermal infrared wavelengths much too well to be useful optical …read more",
+   "title": "ESP32 Helps Keep IKEA Air Quality Monitor on Track",
+   "url": "https://hackaday.com/2026/12/13/esp32-helps-keep-ikea-air-quality-monitor-on-track",
+   "published": "2026-12-13",
+   "summary": "The IKEA ALPSTUGA is an affordable environmental monitor that can detect the current temperature, humidity, and carbon dioxide levels in the room. It can even count particles in the air, …read more",
    "meta": {
-    "query": "microscope"
+    "query": "air quality"
    },
    "targeted": true,
-   "score": 100,
+   "score": 97,
    "why": "",
    "obj_hits": [
-    "optics",
-    "camera"
+    "air quality",
+    "temperature",
+    "humidity"
    ],
-   "per_hits": [
-    "home"
-   ],
+   "per_hits": [],
    "modern_hits": [
-    "camera"
+    "esp32"
    ],
    "hits": [
-    "optics",
-    "camera",
-    "home"
+    "air quality",
+    "temperature",
+    "humidity"
    ],
    "title_signal": true
   },
@@ -57,6 +56,36 @@
     "sensor",
     "magnet",
     "sensor"
+   ],
+   "title_signal": true
+  },
+  {
+   "id": "d9946911ac5c",
+   "source": "hackaday",
+   "title": "Making Thermal Optics from Sulfur in the Home Lab",
+   "url": "https://hackaday.com/2026/12/06/making-thermal-optics-from-sulfur-in-the-home-lab",
+   "published": "2026-12-06",
+   "summary": "One of the less-obvious difficulties with designing a thermal camera is the lens material: nearly all materials, including glass, absorb thermal infrared wavelengths much too well to be useful optical …read more",
+   "meta": {
+    "query": "microscope"
+   },
+   "targeted": true,
+   "score": 97,
+   "why": "",
+   "obj_hits": [
+    "optics",
+    "camera"
+   ],
+   "per_hits": [
+    "home"
+   ],
+   "modern_hits": [
+    "camera"
+   ],
+   "hits": [
+    "optics",
+    "camera",
+    "home"
    ],
    "title_signal": true
   },
@@ -601,32 +630,6 @@
    "title_signal": false
   },
   {
-   "id": "2aaa7d3b0145",
-   "source": "wikipedia",
-   "title": "自然科学",
-   "url": "https://zh.wikipedia.org/wiki/%E8%87%AA%E7%84%B6%E7%A7%91%E5%AD%A6",
-   "published": "",
-   "summary": "自然科学或经验科学是科学的一个分支，关注对自然现象的描述、理解和预测，基于来自观察和实验的经验证据。 同行评审和研究发现的可重复性等机制，被用来确保科学进展的有效性。 自然科学可分为两大分支：生命科学和物理科学。生命科学也被称为生物学。物理科学细分为物理学、天文学、地球科学和化学。自然科学的这些分支还可进一步划分为更专业的分支，也称为领域。作为经验科学，自然科学使用来自形式科学的工具，如数学和逻辑学，将关于自然的信息转化为可解释为清晰的“自然定律”陈述的测量结果。 现代自然科学取代了更为经典的自然哲学方法。伽利略·伽利莱、约翰内斯·开普勒、勒内·笛卡尔、弗朗西斯·培根和艾萨克·牛顿曾就研究自然时采用更偏数学化的方法相对于更偏实验性的方法有何益处展开辩论。尽管如此，哲学的视角、猜想以及常被忽视的预设，在自然科学中仍是必要的。 系统性的数据收集，包括发现科学，取代了自然史。自然史出现于16世纪",
-   "meta": {
-    "site": "zh.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 86,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [
-    "实验",
-    "测量"
-   ],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [
-    "实验",
-    "测量"
-   ],
-   "title_signal": false
-  },
-  {
    "id": "1e800ac3d6c6",
    "source": "wikipedia",
    "title": "计算物理学",
@@ -649,6 +652,32 @@
    "hits": [
     "physics",
     "实验"
+   ],
+   "title_signal": false
+  },
+  {
+   "id": "2aaa7d3b0145",
+   "source": "wikipedia",
+   "title": "自然科学",
+   "url": "https://zh.wikipedia.org/wiki/%E8%87%AA%E7%84%B6%E7%A7%91%E5%AD%A6",
+   "published": "",
+   "summary": "自然科学或经验科学是科学的一个分支，关注对自然现象的描述、理解和预测，基于来自观察和实验的经验证据。 同行评审和研究发现的可重复性等机制，被用来确保科学进展的有效性。 自然科学可分为两大分支：生命科学和物理科学。生命科学也被称为生物学。物理科学细分为物理学、天文学、地球科学和化学。自然科学的这些分支还可进一步划分为更专业的分支，也称为领域。作为经验科学，自然科学使用来自形式科学的工具，如数学和逻辑学，将关于自然的信息转化为可解释为清晰的“自然定律”陈述的测量结果。 现代自然科学取代了更为经典的自然哲学方法。伽利略·伽利莱、约翰内斯·开普勒、勒内·笛卡尔、弗朗西斯·培根和艾萨克·牛顿曾就研究自然时采用更偏数学化的方法相对于更偏实验性的方法有何益处展开辩论。尽管如此，哲学的视角、猜想以及常被忽视的预设，在自然科学中仍是必要的。 系统性的数据收集，包括发现科学，取代了自然史。自然史出现于16世纪",
+   "meta": {
+    "site": "zh.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 86,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [
+    "实验",
+    "测量"
+   ],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [
+    "实验",
+    "测量"
    ],
    "title_signal": false
   },
@@ -1049,32 +1078,6 @@
     "esp32"
    ],
    "title_signal": true
-  },
-  {
-   "id": "645f05c24c55",
-   "source": "hackaday",
-   "title": "ESP32 Flight Tracker on Apple CRT",
-   "url": "https://hackaday.com/2026/11/13/esp32-flight-tracker-on-apple-crt",
-   "published": "2026-11-13",
-   "summary": "Sometimes we’re most taken by what’s on the screen; sometimes the screen itself is the most interesting part of the project. In this case, it’s the latter. That’s no slight …read more",
-   "meta": {
-    "query": "sensor"
-   },
-   "targeted": true,
-   "score": 81,
-   "why": "",
-   "obj_hits": [],
-   "per_hits": [
-    "self"
-   ],
-   "modern_hits": [
-    "esp32"
-   ],
-   "hits": [
-    "self",
-    "esp32"
-   ],
-   "title_signal": false
   },
   {
    "id": "23939b1e3143",
@@ -2292,6 +2295,25 @@
    "title_signal": false
   },
   {
+   "id": "dc2fb8e35150",
+   "source": "hackaday",
+   "title": "RP2040 Fills in For Webcam",
+   "url": "https://hackaday.com/2026/12/14/rp2040-fills-in-for-webcam",
+   "published": "2026-12-14",
+   "summary": "Video calls and meetings have become commonplace these days for many of us. But unless you’re the one leading the discussion or presenting something, your visual representation is usually limited …read more",
+   "meta": {
+    "query": "sensor"
+   },
+   "targeted": true,
+   "score": 74,
+   "why": "",
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
    "id": "f7d1d5eb480d",
    "source": "hackaday",
    "title": "Scanning Film Negatives Starts With Tight Color Control",
@@ -2901,26 +2923,6 @@
    "title_signal": false
   },
   {
-   "id": "9aa8dfe5a597",
-   "source": "wikipedia",
-   "title": "相对论",
-   "url": "https://zh.wikipedia.org/wiki/%E7%9B%B8%E5%AF%B9%E8%AE%BA",
-   "published": "",
-   "summary": "相對論（英語：Theory of relativity）是关于时空和引力的理论，主要由爱因斯坦创立，依其研究对象的不同可分为狭义相对论和广义相对论。相对论和量子力学的提出给物理学带来了革命性的变化，它们共同奠定了现代物理学的基础。相对论极大地改变了人类对宇宙和自然的“常识性”观念，提出了“同时的相对性”、“四维时空”、“弯曲时空”等全新的概念。不过近年来，人们对于物理理论的分类有了一种新的认识——以其理论是否是决定论的来划分经典与非经典的物理学，即“非古典的＝量子的”。在这个意义下，相对论仍然是一种经典的理论。 該理論取代了200年前主要由艾薩克·牛頓創立的力學理論，從而改變了20世紀的理論物理學和天文學，它引入的概念，包括時空、同時性之相對性、運動學、重力時間膨脹和勞侖茲收縮。在物理學領域，相對論改善了基本粒子的科學以及它們的基本相互作用，以及迎來核子時代。 另外，藉由相對論，物理宇宙學",
-   "meta": {
-    "site": "zh.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 66,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
    "id": "c9147afaa561",
    "source": "wikipedia",
    "title": "经典场论",
@@ -3061,12 +3063,12 @@
    "title_signal": false
   },
   {
-   "id": "109ee3b55506",
+   "id": "94f50f979098",
    "source": "wikipedia",
-   "title": "汪達幻視",
-   "url": "https://zh.wikipedia.org/wiki/%E6%B1%AA%E9%81%94%E5%B9%BB%E8%A6%96",
+   "title": "冷战",
+   "url": "https://zh.wikipedia.org/wiki/%E5%86%B7%E6%88%98",
    "published": "",
-   "summary": "《旺达幻视》（英語：WandaVision，香港译《温黛与幻视》，台湾译《汪达幻视》）是一部美國超級英雄類型的網路劇集，改編自漫威漫畫的角色「緋紅女巫」汪達·麥西莫夫和幻視，由潔克·薛佛主創並擔當首席編劇，麥特·夏克曼執導影集。該電視劇是漫威影業開發製作的漫威電影宇宙的首部電視劇作品，與漫威電影宇宙系列電影處於同一架空世界和共同世界，於線上串流媒體平台Disney+首播。 伊莉莎白·歐森和保羅·彼特尼繼續分別飾演在漫威電影宇宙系列電影中的角色汪達·麥西莫夫和幻視。主演還包括黛博拉·喬·拉普、弗雷德·邁拉麥德、凱薩琳·哈恩、泰娜·帕麗斯、藍道爾·朴、凱特·丹寧絲和伊凡·彼得斯。2018年9月，漫威影業宣佈為華特迪士尼公司旗下的在線上串流平台Disney+開發數個電視劇，並以漫威電影宇宙中的「二級核心」人物為主角，比如「緋紅女巫」汪達·麥西莫夫和幻視，伊莉莎白·歐森和保羅·彼特尼有望回歸繼續出",
+   "summary": "冷戰（英語：Cold War，俄語：Холодная война）是指第二次世界大战后以美國為首的资本主义阵营及其盟國（西方陣營）與以蘇聯為首的社会主义阵营及其盟國（東歐集團）間长达近半世纪的政治經濟和区域军事對抗。 一般来说，冷战开始于1947年“杜鲁门主义”的提出，结束于1991年的蘇聯解體。在二戰結束後，原先對抗由德國、意大利、日本領導的軸心國的美國和蘇聯随即成為两个争夺世界意识形态和政治经济体制霸权的超級大國。因美蘇所持的大量核武器可以為对方帶來相互保證毀滅的能力，双方未正式开战，因此这段历史时期被称为冷战时期。在此期间，美苏关系的紧张程度和对抗的激烈程度也在不断变化，一些重大历史事件包括第二次國共內戰（1947年—1949年）、柏林封鎖（1948年—1949年）、朝鲜战争（1950年—1953年）、越南战争（1955年—1975年）、第二次中東戰爭（1956年）、古巴飛彈危機（1",
    "meta": {
     "site": "zh.wikipedia.org"
    },
@@ -3341,6 +3343,46 @@
    "title_signal": false
   },
   {
+   "id": "9aa8dfe5a597",
+   "source": "wikipedia",
+   "title": "相对论",
+   "url": "https://zh.wikipedia.org/wiki/%E7%9B%B8%E5%AF%B9%E8%AE%BA",
+   "published": "",
+   "summary": "相對論（英語：Theory of relativity）是关于时空和引力的理论，主要由爱因斯坦创立，依其研究对象的不同可分为狭义相对论和广义相对论。相对论和量子力学的提出给物理学带来了革命性的变化，它们共同奠定了现代物理学的基础。相对论极大地改变了人类对宇宙和自然的“常识性”观念，提出了“同时的相对性”、“四维时空”、“弯曲时空”等全新的概念。不过近年来，人们对于物理理论的分类有了一种新的认识——以其理论是否是决定论的来划分经典与非经典的物理学，即“非古典的＝量子的”。在这个意义下，相对论仍然是一种经典的理论。 該理論取代了200年前主要由艾薩克·牛頓創立的力學理論，從而改變了20世紀的理論物理學和天文學，它引入的概念，包括時空、同時性之相對性、運動學、重力時間膨脹和勞侖茲收縮。在物理學領域，相對論改善了基本粒子的科學以及它們的基本相互作用，以及迎來核子時代。 另外，藉由相對論，物理宇宙學",
+   "meta": {
+    "site": "zh.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 66,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
+   "id": "109ee3b55506",
+   "source": "wikipedia",
+   "title": "汪達幻視",
+   "url": "https://zh.wikipedia.org/wiki/%E6%B1%AA%E9%81%94%E5%B9%BB%E8%A6%96",
+   "published": "",
+   "summary": "《旺达幻视》（英語：WandaVision，香港译《温黛与幻视》，台湾译《汪达幻视》）是一部美國超級英雄類型的網路劇集，改編自漫威漫畫的角色「緋紅女巫」汪達·麥西莫夫和幻視，由潔克·薛佛主創並擔當首席編劇，麥特·夏克曼執導影集。該電視劇是漫威影業開發製作的漫威電影宇宙的首部電視劇作品，與漫威電影宇宙系列電影處於同一架空世界和共同世界，於線上串流媒體平台Disney+首播。 伊莉莎白·歐森和保羅·彼特尼繼續分別飾演在漫威電影宇宙系列電影中的角色汪達·麥西莫夫和幻視。主演還包括黛博拉·喬·拉普、弗雷德·邁拉麥德、凱薩琳·哈恩、泰娜·帕麗斯、藍道爾·朴、凱特·丹寧絲和伊凡·彼得斯。2018年9月，漫威影業宣佈為華特迪士尼公司旗下的在線上串流平台Disney+開發數個電視劇，並以漫威電影宇宙中的「二級核心」人物為主角，比如「緋紅女巫」汪達·麥西莫夫和幻視，伊莉莎白·歐森和保羅·彼特尼有望回歸繼續出",
+   "meta": {
+    "site": "zh.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 66,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
    "id": "cee5ba259b88",
    "source": "wikipedia",
    "title": "印第安電單車",
@@ -3494,54 +3536,6 @@
     "build",
     "home",
     "open source"
-   ],
-   "title_signal": true
-  },
-  {
-   "id": "2f76c5366af8",
-   "source": "hn",
-   "title": "Show HN: Heavy – Local-first CI/CD router and merge manager for your homelab",
-   "url": "https://github.com/pnkfluffy/heavy",
-   "published": "2026-12-10",
-   "summary": "",
-   "meta": {
-    "points": 5,
-    "comments": 0
-   },
-   "targeted": false,
-   "score": 47,
-   "why": "",
-   "obj_hits": [],
-   "per_hits": [
-    "home"
-   ],
-   "modern_hits": [],
-   "hits": [
-    "home"
-   ],
-   "title_signal": true
-  },
-  {
-   "id": "c2534171dc78",
-   "source": "hn",
-   "title": "Show HN: Musql, a JITed SQLite, now with a self-hosted turso cloud alternative",
-   "url": "https://github.com/samyfodil/musql",
-   "published": "2026-12-07",
-   "summary": "I posted about musql, which started as an experiment in JIT-compiling VDBE to machine code, in October ( https://news.ycombinator.com/item?id=49988641 ). I recently added a self-hosted cloud which speaks the libSQL protocol, so basically a drop in replacement for Turso Cloud: - It runs on one node or as a cluster. - The console has SQL editor, EXPLAIN drawn as a flow, schema diagram, branching, po",
-   "meta": {
-    "points": 12,
-    "comments": 2
-   },
-   "targeted": false,
-   "score": 47,
-   "why": "",
-   "obj_hits": [],
-   "per_hits": [
-    "self"
-   ],
-   "modern_hits": [],
-   "hits": [
-    "self"
    ],
    "title_signal": true
   }
