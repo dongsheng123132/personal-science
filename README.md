@@ -2,6 +2,8 @@
 
 **中文** · [English](README.en.md)
 
+**作者 / Author：He Fangsheng (贺方升 / 贺去病; also known as Dosen) · [hequbing.com](https://www.hequbing.com)** — 开源项目总览：[hequbing.com](https://www.hequbing.com/#works) · 全部仓库：[GitHub @dongsheng123132](https://github.com/dongsheng123132)
+
 > 科研平权：让没有实验室、没有学历、没有经费的人，也能亲手做出真实验。
 
 一个人在家就能做的实验清单。不用申请、不用审核、不用等人批准。
