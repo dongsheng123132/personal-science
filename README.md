@@ -272,3 +272,13 @@ inbox/designs/（草稿，标注未核对）
 ---
 
 内容 [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.zh) · 随便抄，不用署名
+
+<!-- xlink:related -->
+
+## 相关项目
+
+- [格子科研计算机](https://github.com/dongsheng123132/grid-research-computer): 用阳性对照与可复跑判据，检查 AI 是否把数据库空白误当成科学发现。公开失败过程、负结果与边界。
+- [模型公社 · Model Commons](https://github.com/dongsheng123132/model-commons): 证据优先的模型供给侧登记册：每条免费/试用/本地/低价供给都要求一手链接与复查期限，过期就标 stale，矛盾就进隔离区而不是删掉。
+- [论文配图 · paper-figure](https://github.com/dongsheng123132/paper-figure): 按目标期刊栏宽、字号、DPI 和格式排图，本地硬校验 34 项，再给一份能逐条改的清单。渲染与检查都在本机，论文数据不出设备。
+
+全部项目见[官网项目索引](https://www.hequbing.com/#p-personal-science)。
