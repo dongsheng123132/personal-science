@@ -262,6 +262,10 @@ fs.writeFileSync(path.join(out,'ai','service.json'), JSON.stringify({
   contact: { email: 'hefangsheng@gmail.com' }
 }, null, 2) + '\n');
 
+// IndexNow 密钥文件：Bing / ChatGPT 搜索的快速收录通道需要它在站点根可访问
+const INDEXNOW_KEY = '829683f76e0718bd44d5f6506de805aa';
+fs.writeFileSync(path.join(out, INDEXNOW_KEY + '.txt'), INDEXNOW_KEY + '\n');
+
 const llmsBody = `# Personal Science（科研平权）
 
 > 一个人在家就能动手的科学实验清单。不用申请、不用审核、不用等批准；每页写清要什么、怎么做、坑在哪、怎么算做成。失败的也收，内容 CC0。当前 ${entries.length} 份实验方案、${drafts.length} 份 AI 草稿。
