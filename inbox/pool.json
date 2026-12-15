@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T09:59:07+00:00",
+ "updated_at": "2026-12-15T16:01:33+00:00",
  "count": 150,
  "items": [
   {
@@ -317,35 +317,6 @@
    "title_signal": false
   },
   {
-   "id": "e5540e21d5e5",
-   "source": "hackaday",
-   "title": "Making CO₂ Sensors Fail Visibly, Not Silently",
-   "url": "https://hackaday.com/2026/11/14/making-co%e2%82%82-sensors-fail-visibly-not-silently",
-   "published": "2026-11-14",
-   "summary": "CO₂ buildup in a living area can be a serious problem, and a sensor that fails quietly cannot be relied upon. [William Collis] addressed this important issue by creating CO₂ monitors …read more",
-   "meta": {
-    "query": "sensor"
-   },
-   "targeted": true,
-   "score": 91,
-   "why": "",
-   "obj_hits": [
-    "sensor"
-   ],
-   "per_hits": [
-    "build"
-   ],
-   "modern_hits": [
-    "sensor"
-   ],
-   "hits": [
-    "sensor",
-    "build",
-    "sensor"
-   ],
-   "title_signal": true
-  },
-  {
    "id": "fc201e2e94a3",
    "source": "classic",
    "title": "巴斯德鹅颈瓶（1859）",
@@ -461,6 +432,32 @@
    "modern_hits": [],
    "hits": [
     "实验"
+   ],
+   "title_signal": true
+  },
+  {
+   "id": "63f910f637f8",
+   "source": "hackaday",
+   "title": "Cheap Hotplate Gets Brain Transplant, New Enclosure",
+   "url": "https://hackaday.com/2026/12/14/cheap-hotplate-gets-brain-transplant-new-enclosure",
+   "published": "2026-12-14",
+   "summary": "There’s no shortage of cheap hot plates on Amazon and AliExpress, and for the price, they’re handy enough tools to have around for basic reflowing tasks or to quickly strip …read more",
+   "meta": {
+    "query": "DIY lab"
+   },
+   "targeted": true,
+   "score": 88,
+   "why": "",
+   "obj_hits": [
+    "plant"
+   ],
+   "per_hits": [
+    "cheap"
+   ],
+   "modern_hits": [],
+   "hits": [
+    "plant",
+    "cheap"
    ],
    "title_signal": true
   },
@@ -630,12 +627,12 @@
    "title_signal": false
   },
   {
-   "id": "1e800ac3d6c6",
+   "id": "3db785c262e7",
    "source": "wikipedia",
-   "title": "计算物理学",
-   "url": "https://zh.wikipedia.org/wiki/%E8%AE%A1%E7%AE%97%E7%89%A9%E7%90%86%E5%AD%A6",
+   "title": "普林斯顿等离子体物理实验室",
+   "url": "https://zh.wikipedia.org/wiki/%E6%99%AE%E6%9E%97%E6%96%AF%E9%A1%BF%E7%AD%89%E7%A6%BB%E5%AD%90%E4%BD%93%E7%89%A9%E7%90%86%E5%AE%9E%E9%AA%8C%E5%AE%A4",
    "published": "",
-   "summary": "計算物理學（英語：Computational physics）是研究如何使用數值方法分析可以量化的物理学問題的学科。 历史上，计算物理学是计算机的第一项应用；目前计算物理学被视为计算科学的分支。 计算物理有时也被视为理论物理的分支学科或子问题，但也有人认为计算物理与理论物理与实验物理联系紧密，又相对独立，是物理学第三大分支。",
+   "summary": "普林斯顿等离子体物理实验室（Princeton Plasma Physics Laboratory，PPPL）是一个研究等离子体物理学与核聚变的美国能源部国家实验室。实验室主要的工作是研究聚变能作为能源的发展和应用。 普林斯顿等离子体物理实验室的建立源于一个控制热核反应的冷战最高机密计划——“马特洪计划（Project Matterhorn）”。1961年，在马特洪计划解密后，此计划相关的实验室被更名为普林斯顿等离子体物理实验室。 普林斯顿等离子体物理实验室实际上位于普林斯顿大学的 Forrestal 校园，与普林斯顿大学主校区有一定距离；但实验室仍然有一个位于普林斯顿的地址。",
    "meta": {
     "site": "zh.wikipedia.org"
    },
@@ -653,7 +650,7 @@
     "physics",
     "实验"
    ],
-   "title_signal": false
+   "title_signal": true
   },
   {
    "id": "2aaa7d3b0145",
@@ -682,12 +679,12 @@
    "title_signal": false
   },
   {
-   "id": "3db785c262e7",
+   "id": "1e800ac3d6c6",
    "source": "wikipedia",
-   "title": "普林斯顿等离子体物理实验室",
-   "url": "https://zh.wikipedia.org/wiki/%E6%99%AE%E6%9E%97%E6%96%AF%E9%A1%BF%E7%AD%89%E7%A6%BB%E5%AD%90%E4%BD%93%E7%89%A9%E7%90%86%E5%AE%9E%E9%AA%8C%E5%AE%A4",
+   "title": "计算物理学",
+   "url": "https://zh.wikipedia.org/wiki/%E8%AE%A1%E7%AE%97%E7%89%A9%E7%90%86%E5%AD%A6",
    "published": "",
-   "summary": "普林斯顿等离子体物理实验室（Princeton Plasma Physics Laboratory，PPPL）是一个研究等离子体物理学与核聚变的美国能源部国家实验室。实验室主要的工作是研究聚变能作为能源的发展和应用。 普林斯顿等离子体物理实验室的建立源于一个控制热核反应的冷战最高机密计划——“马特洪计划（Project Matterhorn）”。1961年，在马特洪计划解密后，此计划相关的实验室被更名为普林斯顿等离子体物理实验室。 普林斯顿等离子体物理实验室实际上位于普林斯顿大学的 Forrestal 校园，与普林斯顿大学主校区有一定距离；但实验室仍然有一个位于普林斯顿的地址。",
+   "summary": "計算物理學（英語：Computational physics）是研究如何使用數值方法分析可以量化的物理学問題的学科。 历史上，计算物理学是计算机的第一项应用；目前计算物理学被视为计算科学的分支。 计算物理有时也被视为理论物理的分支学科或子问题，但也有人认为计算物理与理论物理与实验物理联系紧密，又相对独立，是物理学第三大分支。",
    "meta": {
     "site": "zh.wikipedia.org"
    },
@@ -705,7 +702,7 @@
     "physics",
     "实验"
    ],
-   "title_signal": true
+   "title_signal": false
   },
   {
    "id": "dbbec9f781a8",
@@ -760,6 +757,29 @@
    "title_signal": false
   },
   {
+   "id": "00d2bb02cf48",
+   "source": "hackaday",
+   "title": "Metallurgical Microscope with Auto Stage for Gigapixel Images",
+   "url": "https://hackaday.com/2026/12/14/metallurgical-microscope-with-auto-stage-for-gigapixel-images",
+   "published": "2026-12-14",
+   "summary": "We’ve seen quite a few IC die shots from [electronupdate], with now the exact microscope setup that he uses to create those shots covered in great detail in a new …read more",
+   "meta": {
+    "query": "microscope"
+   },
+   "targeted": true,
+   "score": 84,
+   "why": "",
+   "obj_hits": [
+    "microscope"
+   ],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [
+    "microscope"
+   ],
+   "title_signal": true
+  },
+  {
    "id": "daa6f7cbd4c1",
    "source": "hackaday",
    "title": "Roman Space Telescope Opens Eyes, Starts New Era",
@@ -779,29 +799,6 @@
    "modern_hits": [],
    "hits": [
     "telescope"
-   ],
-   "title_signal": true
-  },
-  {
-   "id": "8c0049d9ca85",
-   "source": "hackaday",
-   "title": "Single Atom Nuclear Magnetic Resonance With a Local Probe",
-   "url": "https://hackaday.com/2026/12/07/single-atom-nuclear-magnetic-resonance-with-a-local-probe",
-   "published": "2026-12-07",
-   "summary": "Sensing and manipulating the nuclear spins of atoms has been done for decades now, mostly through techniques like nuclear magnetic resonance which underlie the very commonly used (nuclear) magnetic resonance …read more",
-   "meta": {
-    "query": "microscope"
-   },
-   "targeted": true,
-   "score": 84,
-   "why": "",
-   "obj_hits": [
-    "magnet"
-   ],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [
-    "magnet"
    ],
    "title_signal": true
   },
@@ -1076,6 +1073,29 @@
    "hits": [
     "build",
     "esp32"
+   ],
+   "title_signal": true
+  },
+  {
+   "id": "8c0049d9ca85",
+   "source": "hackaday",
+   "title": "Single Atom Nuclear Magnetic Resonance With a Local Probe",
+   "url": "https://hackaday.com/2026/12/07/single-atom-nuclear-magnetic-resonance-with-a-local-probe",
+   "published": "2026-12-07",
+   "summary": "Sensing and manipulating the nuclear spins of atoms has been done for decades now, mostly through techniques like nuclear magnetic resonance which underlie the very commonly used (nuclear) magnetic resonance …read more",
+   "meta": {
+    "query": "microscope"
+   },
+   "targeted": true,
+   "score": 80,
+   "why": "",
+   "obj_hits": [
+    "magnet"
+   ],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [
+    "magnet"
    ],
    "title_signal": true
   },
@@ -1911,6 +1931,30 @@
    "title_signal": false
   },
   {
+   "id": "f164898068b4",
+   "source": "wikipedia",
+   "title": "Goldhaber experiment",
+   "url": "https://en.wikipedia.org/wiki/Goldhaber_experiment",
+   "published": "",
+   "summary": "The Goldhaber experiment, also known as the Goldhaber–Grodzins–Sunyar experiment, was a particle physics experiment conducted in 1957 at Brookhaven National Laboratory by Maurice Goldhaber, Lee Grodzins, and Andrew Sunyar. It was the first experiment to measure the helicity of the neutrino. The helicity or \"handedness\" of a particle is the projection of its spin along its direction of motion, with",
+   "meta": {
+    "site": "en.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 76,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [
+    "physics"
+   ],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [
+    "physics"
+   ],
+   "title_signal": false
+  },
+  {
    "id": "757b5ba04fda",
    "source": "wikipedia",
    "title": "Standing wave",
@@ -1965,30 +2009,6 @@
    "url": "https://en.wikipedia.org/wiki/Double-slit_experiment",
    "published": "",
    "summary": "In modern physics, the double-slit experiment demonstrates that light and matter can exhibit behavior associated with both classical particles and classical waves. This type of experiment was first described by Thomas Young in 1801 when making his case for the wave behavior of visible light. In 1927, Davisson and Germer and, independently, George Paget Thomson and his research student Alexander R",
-   "meta": {
-    "site": "en.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 76,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [
-    "physics"
-   ],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [
-    "physics"
-   ],
-   "title_signal": false
-  },
-  {
-   "id": "f164898068b4",
-   "source": "wikipedia",
-   "title": "Goldhaber experiment",
-   "url": "https://en.wikipedia.org/wiki/Goldhaber_experiment",
-   "published": "",
-   "summary": "The Goldhaber experiment, also known as the Goldhaber–Grodzins–Sunyar experiment, was a particle physics experiment conducted in 1957 at Brookhaven National Laboratory by Maurice Goldhaber, Lee Grodzins, and Andrew Sunyar. It was the first experiment to measure the helicity of the neutrino. The helicity or \"handedness\" of a particle is the projection of its spin along its direction of motion, with",
    "meta": {
     "site": "en.wikipedia.org"
    },
@@ -2390,44 +2410,6 @@
    "title_signal": false
   },
   {
-   "id": "af1f91301361",
-   "source": "hackaday",
-   "title": "100 Years Of Public Research At CSIRO",
-   "url": "https://hackaday.com/2026/12/07/100-years-of-public-research-at-csiro",
-   "published": "2026-12-07",
-   "summary": "A surprising amount of the modern world has roots in one Australian government lab. The plastic banknotes in wallets around the world and the grainy TV pictures of the first …read more",
-   "meta": {
-    "query": "telescope"
-   },
-   "targeted": true,
-   "score": 74,
-   "why": "",
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
-   "id": "da107e874314",
-   "source": "hackaday",
-   "title": "Tabletop Arcade Flips For Vertical Shooters",
-   "url": "https://hackaday.com/2026/12/07/tabletop-arcade-flips-for-vertical-shooters",
-   "published": "2026-12-07",
-   "summary": "[ST] wrote in to let us know about [Davide Gatti]’s amazing Galagone arcade game emulator cabinet. See, playing retro arcade games has always had a showstopper problem: some games were …read more",
-   "meta": {
-    "query": "calibration"
-   },
-   "targeted": true,
-   "score": 74,
-   "why": "",
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
    "id": "9c47a1979170",
    "source": "hackaday",
    "title": "Running a Clock Alphabetically",
@@ -2580,25 +2562,6 @@
    "title_signal": false
   },
   {
-   "id": "18901218705f",
-   "source": "hackaday",
-   "title": "DIVINER: Occult Synth Firmware for the Cardputer",
-   "url": "https://hackaday.com/2026/11/14/diviner-occult-synth-firmware-for-the-cardputer",
-   "published": "2026-11-14",
-   "summary": "We see some strange software around these parts, but this is probably the strangest. DIVINER is a firmware for the M5 Cardputer, which is an interesting device in its own …read more",
-   "meta": {
-    "query": "sensor"
-   },
-   "targeted": true,
-   "score": 74,
-   "why": "",
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
    "id": "1d1f037aac76",
    "source": "hackaday",
    "title": "ESP32 Drives MDA Display For Wireless Terminal",
@@ -2619,6 +2582,44 @@
    "hits": [
     "esp32"
    ],
+   "title_signal": false
+  },
+  {
+   "id": "af1f91301361",
+   "source": "hackaday",
+   "title": "100 Years Of Public Research At CSIRO",
+   "url": "https://hackaday.com/2026/12/07/100-years-of-public-research-at-csiro",
+   "published": "2026-12-07",
+   "summary": "A surprising amount of the modern world has roots in one Australian government lab. The plastic banknotes in wallets around the world and the grainy TV pictures of the first …read more",
+   "meta": {
+    "query": "telescope"
+   },
+   "targeted": true,
+   "score": 70,
+   "why": "",
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
+   "id": "da107e874314",
+   "source": "hackaday",
+   "title": "Tabletop Arcade Flips For Vertical Shooters",
+   "url": "https://hackaday.com/2026/12/07/tabletop-arcade-flips-for-vertical-shooters",
+   "published": "2026-12-07",
+   "summary": "[ST] wrote in to let us know about [Davide Gatti]’s amazing Galagone arcade game emulator cabinet. See, playing retro arcade games has always had a showstopper problem: some games were …read more",
+   "meta": {
+    "query": "calibration"
+   },
+   "targeted": true,
+   "score": 70,
+   "why": "",
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
    "title_signal": false
   },
   {
@@ -2923,12 +2924,12 @@
    "title_signal": false
   },
   {
-   "id": "c9147afaa561",
+   "id": "9aa8dfe5a597",
    "source": "wikipedia",
-   "title": "经典场论",
-   "url": "https://zh.wikipedia.org/wiki/%E7%BB%8F%E5%85%B8%E5%9C%BA%E8%AE%BA",
+   "title": "相对论",
+   "url": "https://zh.wikipedia.org/wiki/%E7%9B%B8%E5%AF%B9%E8%AE%BA",
    "published": "",
-   "summary": "经典场论（英語：Classical Field Theory）是通過場方程式描述物理场和物质相互作用的物理理论。经典场论不考慮量子效應，對應地，包含量子效應的場理論稱為量子場論。大多數情況下，经典场论一词代指表述电磁力和重力這两类基本自然力的物理理论。 一个物理场可以视为在空间和时间的某一点赋予一个物理量（通常是以一种连续的方式）。例如，在气象预报中，某一天一个国家的风速可以用在空间的每一点赋予一个向量来表述該處風向及風速，在該空間中所有風的向量構成了一個向量場。這些向量亦將隨著當天風速及風向的變化而變化。 最早期的場理論，如分別研究重力場與電磁場的萬有引力定律以及麥克斯韋方程組都在相对论之前就给出了，它們在相对论之下作了相应的改动。因此，经典理论可以归类为非相对论性（non-relativistic）和相对论性（relativistic）的。",
+   "summary": "相對論（英語：Theory of relativity）是关于时空和引力的理论，主要由爱因斯坦创立，依其研究对象的不同可分为狭义相对论和广义相对论。相对论和量子力学的提出给物理学带来了革命性的变化，它们共同奠定了现代物理学的基础。相对论极大地改变了人类对宇宙和自然的“常识性”观念，提出了“同时的相对性”、“四维时空”、“弯曲时空”等全新的概念。不过近年来，人们对于物理理论的分类有了一种新的认识——以其理论是否是决定论的来划分经典与非经典的物理学，即“非古典的＝量子的”。在这个意义下，相对论仍然是一种经典的理论。 該理論取代了200年前主要由艾薩克·牛頓創立的力學理論，從而改變了20世紀的理論物理學和天文學，它引入的概念，包括時空、同時性之相對性、運動學、重力時間膨脹和勞侖茲收縮。在物理學領域，相對論改善了基本粒子的科學以及它們的基本相互作用，以及迎來核子時代。 另外，藉由相對論，物理宇宙學",
    "meta": {
     "site": "zh.wikipedia.org"
    },
@@ -2943,12 +2944,12 @@
    "title_signal": false
   },
   {
-   "id": "cb182d8517f7",
+   "id": "c9147afaa561",
    "source": "wikipedia",
-   "title": "物理学词汇表",
-   "url": "https://zh.wikipedia.org/wiki/%E7%89%A9%E7%90%86%E5%AD%A6%E8%AF%8D%E6%B1%87%E8%A1%A8",
+   "title": "经典场论",
+   "url": "https://zh.wikipedia.org/wiki/%E7%BB%8F%E5%85%B8%E5%9C%BA%E8%AE%BA",
    "published": "",
-   "summary": "本物理学词汇表列出了与物理学、其分支学科和相关领域（包括力学、材料科学、核物理学、粒子物理学和热力学）相关的术语和概念的定义。有关科学和技术相关领域的更具包容性的词汇表，请参阅化学词汇表、天文学辞汇、数学领域词汇表和工程学词汇表。 本词汇表按照汉语拼音字母排列。",
+   "summary": "经典场论（英語：Classical Field Theory）是通過場方程式描述物理场和物质相互作用的物理理论。经典场论不考慮量子效應，對應地，包含量子效應的場理論稱為量子場論。大多數情況下，经典场论一词代指表述电磁力和重力這两类基本自然力的物理理论。 一个物理场可以视为在空间和时间的某一点赋予一个物理量（通常是以一种连续的方式）。例如，在气象预报中，某一天一个国家的风速可以用在空间的每一点赋予一个向量来表述該處風向及風速，在該空間中所有風的向量構成了一個向量場。這些向量亦將隨著當天風速及風向的變化而變化。 最早期的場理論，如分別研究重力場與電磁場的萬有引力定律以及麥克斯韋方程組都在相对论之前就给出了，它們在相对论之下作了相应的改动。因此，经典理论可以归类为非相对论性（non-relativistic）和相对论性（relativistic）的。",
    "meta": {
     "site": "zh.wikipedia.org"
    },
@@ -3343,12 +3344,112 @@
    "title_signal": false
   },
   {
-   "id": "9aa8dfe5a597",
+   "id": "f5cd3cda2a7a",
    "source": "wikipedia",
-   "title": "相对论",
-   "url": "https://zh.wikipedia.org/wiki/%E7%9B%B8%E5%AF%B9%E8%AE%BA",
+   "title": "Experiment",
+   "url": "https://en.wikipedia.org/wiki/Experiment",
    "published": "",
-   "summary": "相對論（英語：Theory of relativity）是关于时空和引力的理论，主要由爱因斯坦创立，依其研究对象的不同可分为狭义相对论和广义相对论。相对论和量子力学的提出给物理学带来了革命性的变化，它们共同奠定了现代物理学的基础。相对论极大地改变了人类对宇宙和自然的“常识性”观念，提出了“同时的相对性”、“四维时空”、“弯曲时空”等全新的概念。不过近年来，人们对于物理理论的分类有了一种新的认识——以其理论是否是决定论的来划分经典与非经典的物理学，即“非古典的＝量子的”。在这个意义下，相对论仍然是一种经典的理论。 該理論取代了200年前主要由艾薩克·牛頓創立的力學理論，從而改變了20世紀的理論物理學和天文學，它引入的概念，包括時空、同時性之相對性、運動學、重力時間膨脹和勞侖茲收縮。在物理學領域，相對論改善了基本粒子的科學以及它們的基本相互作用，以及迎來核子時代。 另外，藉由相對論，物理宇宙學",
+   "summary": "An experiment is a procedure carried out to support or refute a hypothesis, or determine the efficacy or likelihood of something previously untried. Experiments provide insight into cause-and-effect by demonstrating what outcome occurs when a particular factor is manipulated. Experiments vary greatly in goal and scale but always rely on repeatable procedure and logical analysis of the results. The",
+   "meta": {
+    "site": "en.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 66,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
+   "id": "444f60e72a87",
+   "source": "wikipedia",
+   "title": "History of science",
+   "url": "https://en.wikipedia.org/wiki/History_of_science",
+   "published": "",
+   "summary": "The history of science covers the development of science from ancient times to the present. It encompasses all three major branches of science: natural, social, and formal. Protoscience, early sciences, and natural philosophies such as alchemy and astrology that existed during the Bronze Age, Iron Age, classical antiquity and the Middle Ages, declined after the emergence of modern sciences during",
+   "meta": {
+    "site": "en.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 66,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
+   "id": "5661bb119eeb",
+   "source": "wikipedia",
+   "title": "Milgram experiment",
+   "url": "https://en.wikipedia.org/wiki/Milgram_experiment",
+   "published": "",
+   "summary": "The Milgram experiment was a series of social psychology experiments that were conducted in the early 1960s by Yale University psychologist Stanley Milgram, who intended to measure the willingness of study participants to obey an authority figure who instructed them to perform acts conflicting with their personal conscience. Participants were led to believe that they were assisting in a fictitious",
+   "meta": {
+    "site": "en.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 66,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
+   "id": "ae63027fda5d",
+   "source": "wikipedia",
+   "title": "Rosenhan experiment",
+   "url": "https://en.wikipedia.org/wiki/Rosenhan_experiment",
+   "published": "",
+   "summary": "The Rosenhan experiment or Thud experiment was a study regarding the validity of psychiatric diagnosis. For the experiment, participants submitted themselves for evaluation at various psychiatric institutions and feigned hallucinations in order to be accepted, but acted normally from then onward. Each was diagnosed with a psychiatric disorder and given antipsychotic medication. The study was arran",
+   "meta": {
+    "site": "en.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 66,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
+   "id": "464ab5e5b3b1",
+   "source": "wikipedia",
+   "title": "Thought experiment",
+   "url": "https://en.wikipedia.org/wiki/Thought_experiment",
+   "published": "",
+   "summary": "A thought experiment is an imaginary scenario that is meant to elucidate or test an argument or theory. It is often an experiment that would be hard, impossible, or unethical to actually perform. It can also be an abstract hypothetical that is meant to test our intuitions about morality or other fundamental questions of philosophy. Notable thought experiments include Schrödinger's cat and the veil",
+   "meta": {
+    "site": "en.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 66,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
+   "id": "cb182d8517f7",
+   "source": "wikipedia",
+   "title": "物理学词汇表",
+   "url": "https://zh.wikipedia.org/wiki/%E7%89%A9%E7%90%86%E5%AD%A6%E8%AF%8D%E6%B1%87%E8%A1%A8",
+   "published": "",
+   "summary": "本物理学词汇表列出了与物理学、其分支学科和相关领域（包括力学、材料科学、核物理学、粒子物理学和热力学）相关的术语和概念的定义。有关科学和技术相关领域的更具包容性的词汇表，请参阅化学词汇表、天文学辞汇、数学领域词汇表和工程学词汇表。 本词汇表按照汉语拼音字母排列。",
    "meta": {
     "site": "zh.wikipedia.org"
    },
@@ -3421,123 +3522,6 @@
    "modern_hits": [],
    "hits": [],
    "title_signal": false
-  },
-  {
-   "id": "e2f65195a4c9",
-   "source": "wikipedia",
-   "title": "Army Academy of Armored Forces",
-   "url": "https://en.wikipedia.org/wiki/Army_Academy_of_Armored_Forces",
-   "published": "",
-   "summary": "People's Liberation Army Army Academy of Armored Forces, usually called the Army Academy of Armored Forces (MOE 91006) is the primary academic training institution for officers and NCOs of the armored forces of the PLAGF. Its largest campus is located in Bengbu, and its NCO School is located in Changchun.",
-   "meta": {
-    "site": "en.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 66,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
-   "id": "16dfa34f1419",
-   "source": "wikipedia",
-   "title": "Institute for the History of Natural Sciences",
-   "url": "https://en.wikipedia.org/wiki/Institute_for_the_History_of_Natural_Sciences",
-   "published": "",
-   "summary": "The Institute for the History of Natural Sciences (IHNS CAS; Chinese: 中国科学院自然科学史研究所; pinyin: Zhōngguó Kēxuéyuàn Zìrán Kēxuéshǐ Yánjiūsuǒ) is a leading research institution in China dedicated to the study of the history of science, technology, and medicine. It is affiliated with the Chinese Academy of Sciences (CAS).",
-   "meta": {
-    "site": "en.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 66,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
-   "id": "9cbf99cde736",
-   "source": "hn",
-   "title": "Infisical Free Homelab License",
-   "url": "https://infisical.com/blog/infisical-homelab-license",
-   "published": "2026-12-11",
-   "summary": "",
-   "meta": {
-    "points": 5,
-    "comments": 0
-   },
-   "targeted": false,
-   "score": 62,
-   "why": "",
-   "obj_hits": [],
-   "per_hits": [
-    "home"
-   ],
-   "modern_hits": [],
-   "hits": [
-    "home"
-   ],
-   "title_signal": true
-  },
-  {
-   "id": "31785bae1b69",
-   "source": "hn",
-   "title": "Saving money moving homelab CI runners to AWS",
-   "url": "https://blog.mattsbit.co.uk/2026/12/04/hetzner-to-aws",
-   "published": "2026-12-04",
-   "summary": "",
-   "meta": {
-    "points": 4,
-    "comments": 0
-   },
-   "targeted": false,
-   "score": 58,
-   "why": "",
-   "obj_hits": [],
-   "per_hits": [
-    "home"
-   ],
-   "modern_hits": [],
-   "hits": [
-    "home"
-   ],
-   "title_signal": true
-  },
-  {
-   "id": "b08951a35036",
-   "source": "hn",
-   "title": "Show HN: unLAB.run – homelab in a tab using unkernel",
-   "url": "https://unlab.run/",
-   "published": "2026-11-28",
-   "summary": "To add to the fun with unkernel.dev ( https://news.ycombinator.com/item?id=50674218 ), here's a project I've been building this week https://unlab.run . Run an entire network of linux machines with a virtualized switch right in your browser tab. Open source at https://github.com/gregbell/unlab , contributions welcome!",
-   "meta": {
-    "points": 21,
-    "comments": 3
-   },
-   "targeted": false,
-   "score": 50,
-   "why": "",
-   "obj_hits": [],
-   "per_hits": [
-    "build",
-    "home"
-   ],
-   "modern_hits": [
-    "open source"
-   ],
-   "hits": [
-    "build",
-    "home",
-    "open source"
-   ],
-   "title_signal": true
   }
  ]
 }
