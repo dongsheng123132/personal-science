@@ -1,74 +1,99 @@
 {
- "generated_at": "2026-12-18T01:29:18+00:00",
- "date": "2026-12-18",
- "count": 3,
+ "generated_at": "2026-12-19T01:16:49+00:00",
+ "date": "2026-12-19",
+ "count": 4,
  "items": [
   {
-   "id": "9fe6b83938fb",
+   "id": "367bdad6b387",
    "source": "hackaday",
-   "title": "The Best Paper For Toner Transfer",
-   "url": "https://hackaday.com/2026/12/16/the-best-paper-for-toner-transfer",
-   "published": "2026-12-16",
-   "summary": "We’ve all no doubt heard of toner transfer as a means to make PCBs, in which an overprinted laser print is heated over a piece of PCB material, causing the …read more",
+   "title": "This Week In Security: MediaTek Wi-Fi, Dirty Wrap, NemesIIS Fallout, AI Hulud",
+   "url": "https://hackaday.com/2026/12/18/this-week-in-security-mediatek-wi-fi-dirty-wrap-nemesiis-fallout-ai-hulud",
+   "published": "2026-12-18",
+   "summary": "If you have a router running stock firmware with a MediaTek Wi-Fi chipset, there’s a decent chance anyone in radio range can join your network without the password. [Mohammed al-Ramadany] …read more",
    "meta": {
-    "query": "water quality"
+    "query": "air quality"
    },
    "targeted": true,
-   "score": 87,
+   "score": 84,
    "why": "",
    "obj_hits": [
-    "laser"
+    "radio"
    ],
    "per_hits": [],
-   "modern_hits": [
-    "laser"
-   ],
+   "modern_hits": [],
    "hits": [
-    "laser",
-    "laser"
+    "radio"
    ],
    "title_signal": false
   },
   {
-   "id": "1735b08f4a68",
+   "id": "1c4de4fa9ef6",
    "source": "hackaday",
-   "title": "Random Bits From Nuclear Decay Made Publicly Available",
-   "url": "https://hackaday.com/2026/12/17/random-bits-from-nuclear-decay-made-publicly-available",
-   "published": "2026-12-17",
-   "summary": "There are plenty of ways to get pseudo-random numbers out of your computer. If you want something truly random, though, you probably want to go ahead and rely on some …read more",
+   "title": "Line Follower Uses Reinforcement Learning",
+   "url": "https://hackaday.com/2026/12/18/line-follower-uses-reinforcement-learning",
+   "published": "2026-12-18",
+   "summary": "Line followers have been a popular project since the analog electronics days, through now in the digital era microcontrollers have largely taken the job over. Recently, [PeithonKing] set about building …read more",
    "meta": {
-    "query": "geiger counter"
+    "query": "sensor"
    },
    "targeted": true,
    "score": 78,
    "why": "",
    "obj_hits": [],
    "per_hits": [
-    "made"
+    "build"
    ],
    "modern_hits": [],
    "hits": [
-    "made"
+    "build"
    ],
-   "title_signal": true
+   "title_signal": false
   },
   {
-   "id": "6b1afe7917e7",
+   "id": "9f0325c1811b",
    "source": "hackaday",
-   "title": "A Bluetooth Bridge For Google Stadia Controllers",
-   "url": "https://hackaday.com/2026/12/17/a-bluetooth-bridge-for-google-stadia-controllers",
+   "title": "An Automated Wildfire Defense System",
+   "url": "https://hackaday.com/2026/12/17/an-automated-wildfire-defense-system",
    "published": "2026-12-17",
-   "summary": "Google is notorious for bailing on products which aren’t performing they way they hoped, so the news that they would be shuttering their Stadia game streaming service back in 2023 …read more",
+   "summary": "Wildfires are a difficult problem for homeowners in certain areas, particularly in the hotter, drier parts of Australia. Often, it’s desirable to try and defend a home to some degree, …read more",
    "meta": {
-    "query": "air quality"
+    "query": "sensor"
    },
    "targeted": true,
-   "score": 74,
+   "score": 78,
+   "why": "",
+   "obj_hits": [],
+   "per_hits": [
+    "home"
+   ],
+   "modern_hits": [],
+   "hits": [
+    "home"
+   ],
+   "title_signal": false
+  },
+  {
+   "id": "c9d28d8e52b9",
+   "source": "hn",
+   "title": "Show HN: Sapphire, static language with arena-scoped prototypes (Python/Lua)",
+   "url": "https://sapphire-lang.org/playground",
+   "published": "2026-12-18",
+   "summary": "Current state: dual-backend transpiler targeting Python and Lua (zero-overhead interop). The idea was to quickly iterate on language semantics and see what felt right; once the spec was finalized I’d begin work on the native compiler. I originally came up with the idea for Sapphire ~10 years ago when I was writing a lot of JS in Node. TypeScript hadn't yet become popular; ES6 was only just coming ",
+   "meta": {
+    "points": 5,
+    "comments": 1
+   },
+   "targeted": false,
+   "score": 46,
    "why": "",
    "obj_hits": [],
    "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
+   "modern_hits": [
+    "python"
+   ],
+   "hits": [
+    "python"
+   ],
    "title_signal": false
   }
  ]
