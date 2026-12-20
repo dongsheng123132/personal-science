@@ -1,7 +1,37 @@
 {
- "updated_at": "2026-12-19T01:16:49+00:00",
+ "updated_at": "2026-12-20T00:56:20+00:00",
  "count": 150,
  "items": [
+  {
+   "id": "ba46d7490930",
+   "source": "hackaday",
+   "title": "Making an Electron Source for your DIY Electron Microscope",
+   "url": "https://hackaday.com/2026/12/19/making-an-electron-source-for-your-diy-electron-microscope",
+   "published": "2026-12-19",
+   "summary": "Fundamentally, an electron microscope is a simple device, requiring just a vacuum, a source of electrons, and a sensor for the electrons after they have interacted with the sample. The …read more",
+   "meta": {
+    "query": "microscope"
+   },
+   "targeted": true,
+   "score": 100,
+   "why": "",
+   "obj_hits": [
+    "microscope",
+    "sensor"
+   ],
+   "per_hits": [
+    "diy"
+   ],
+   "modern_hits": [
+    "sensor"
+   ],
+   "hits": [
+    "microscope",
+    "sensor",
+    "diy"
+   ],
+   "title_signal": true
+  },
   {
    "id": "308731dfa5fb",
    "source": "hackaday",
@@ -653,32 +683,6 @@
    "title_signal": false
   },
   {
-   "id": "3db785c262e7",
-   "source": "wikipedia",
-   "title": "普林斯顿等离子体物理实验室",
-   "url": "https://zh.wikipedia.org/wiki/%E6%99%AE%E6%9E%97%E6%96%AF%E9%A1%BF%E7%AD%89%E7%A6%BB%E5%AD%90%E4%BD%93%E7%89%A9%E7%90%86%E5%AE%9E%E9%AA%8C%E5%AE%A4",
-   "published": "",
-   "summary": "普林斯顿等离子体物理实验室（Princeton Plasma Physics Laboratory，PPPL）是一个研究等离子体物理学与核聚变的美国能源部国家实验室。实验室主要的工作是研究聚变能作为能源的发展和应用。 普林斯顿等离子体物理实验室的建立源于一个控制热核反应的冷战最高机密计划——“马特洪计划（Project Matterhorn）”。1961年，在马特洪计划解密后，此计划相关的实验室被更名为普林斯顿等离子体物理实验室。 普林斯顿等离子体物理实验室实际上位于普林斯顿大学的 Forrestal 校园，与普林斯顿大学主校区有一定距离；但实验室仍然有一个位于普林斯顿的地址。",
-   "meta": {
-    "site": "zh.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 86,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [
-    "physics",
-    "实验"
-   ],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [
-    "physics",
-    "实验"
-   ],
-   "title_signal": true
-  },
-  {
    "id": "2aaa7d3b0145",
    "source": "wikipedia",
    "title": "自然科学",
@@ -729,6 +733,32 @@
     "实验"
    ],
    "title_signal": false
+  },
+  {
+   "id": "3db785c262e7",
+   "source": "wikipedia",
+   "title": "普林斯顿等离子体物理实验室",
+   "url": "https://zh.wikipedia.org/wiki/%E6%99%AE%E6%9E%97%E6%96%AF%E9%A1%BF%E7%AD%89%E7%A6%BB%E5%AD%90%E4%BD%93%E7%89%A9%E7%90%86%E5%AE%9E%E9%AA%8C%E5%AE%A4",
+   "published": "",
+   "summary": "普林斯顿等离子体物理实验室（Princeton Plasma Physics Laboratory，PPPL）是一个研究等离子体物理学与核聚变的美国能源部国家实验室。实验室主要的工作是研究聚变能作为能源的发展和应用。 普林斯顿等离子体物理实验室的建立源于一个控制热核反应的冷战最高机密计划——“马特洪计划（Project Matterhorn）”。1961年，在马特洪计划解密后，此计划相关的实验室被更名为普林斯顿等离子体物理实验室。 普林斯顿等离子体物理实验室实际上位于普林斯顿大学的 Forrestal 校园，与普林斯顿大学主校区有一定距离；但实验室仍然有一个位于普林斯顿的地址。",
+   "meta": {
+    "site": "zh.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 86,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [
+    "physics",
+    "实验"
+   ],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [
+    "physics",
+    "实验"
+   ],
+   "title_signal": true
   },
   {
    "id": "dbbec9f781a8",
@@ -1024,6 +1054,31 @@
     "手机"
    ],
    "title_signal": false
+  },
+  {
+   "id": "49b2bdfc82ec",
+   "source": "hackaday",
+   "title": "A Private, Self-Hosted 5G Network On Consumer Hardware",
+   "url": "https://hackaday.com/2026/12/19/a-private-self-hosted-5g-network-on-consumer-hardware",
+   "published": "2026-12-19",
+   "summary": "Over the last few decades, cellular networks have allowed a large percentage of humanity to have always-on access to the world’s information. Generally, these networks are built and run by …read more",
+   "meta": {
+    "query": "sensor"
+   },
+   "targeted": true,
+   "score": 82,
+   "why": "",
+   "obj_hits": [],
+   "per_hits": [
+    "built",
+    "self"
+   ],
+   "modern_hits": [],
+   "hits": [
+    "built",
+    "self"
+   ],
+   "title_signal": true
   },
   {
    "id": "f501286a5c58",
@@ -1857,12 +1912,12 @@
    "title_signal": false
   },
   {
-   "id": "5147d7c8f6d0",
+   "id": "aae5697d6b0f",
    "source": "wikipedia",
-   "title": "罗森汉恩实验",
-   "url": "https://zh.wikipedia.org/wiki/%E7%BD%97%E6%A3%AE%E6%B1%89%E6%81%A9%E5%AE%9E%E9%AA%8C",
+   "title": "辉格史",
+   "url": "https://zh.wikipedia.org/wiki/%E8%BE%89%E6%A0%BC%E5%8F%B2",
    "published": "",
-   "summary": "罗森汉恩实验（Rosenhan Experiment）是1973年美国心理学家大卫·罗森汉恩关于检验美国精神病患鉴定标准的一项著名实验，并当年发布在《科学》杂志上。这项研究被认为是对精神病患鉴定标准的重要批判。",
+   "summary": "辉格史（英語：Whig history），亦称辉格史学，是历史学的一个流派。该学派认为人类文明不可逆转地从落后向先进、从愚昧到开蒙，将历史呈现为从压迫和不明的过去走向「辉煌的现在」的旅程。这个学派得名源自辉格党（Whig），辉格党是目前英国自由党的前身。辉格党得益于1688年光荣革命带来的政治变化，它于1714年之后长期支配英国政治。辉格史学派的历史学家对历史的解释往往从今天的角度出发，来判断历史事件的价值。在科学史中，这个术语也常用来表示研究得出当今科学观点的「成功的」理论与实验的史学史派别。",
    "meta": {
     "site": "zh.wikipedia.org"
    },
@@ -1878,7 +1933,7 @@
    "hits": [
     "实验"
    ],
-   "title_signal": true
+   "title_signal": false
   },
   {
    "id": "3548437df952",
@@ -1975,6 +2030,30 @@
     "biology"
    ],
    "title_signal": false
+  },
+  {
+   "id": "5147d7c8f6d0",
+   "source": "wikipedia",
+   "title": "罗森汉恩实验",
+   "url": "https://zh.wikipedia.org/wiki/%E7%BD%97%E6%A3%AE%E6%B1%89%E6%81%A9%E5%AE%9E%E9%AA%8C",
+   "published": "",
+   "summary": "罗森汉恩实验（Rosenhan Experiment）是1973年美国心理学家大卫·罗森汉恩关于检验美国精神病患鉴定标准的一项著名实验，并当年发布在《科学》杂志上。这项研究被认为是对精神病患鉴定标准的重要批判。",
+   "meta": {
+    "site": "zh.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 76,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [
+    "实验"
+   ],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [
+    "实验"
+   ],
+   "title_signal": true
   },
   {
    "id": "757b5ba04fda",
@@ -2976,6 +3055,26 @@
    "title_signal": false
   },
   {
+   "id": "cb182d8517f7",
+   "source": "wikipedia",
+   "title": "物理学词汇表",
+   "url": "https://zh.wikipedia.org/wiki/%E7%89%A9%E7%90%86%E5%AD%A6%E8%AF%8D%E6%B1%87%E8%A1%A8",
+   "published": "",
+   "summary": "本物理学词汇表列出了与物理学、其分支学科和相关领域（包括力学、材料科学、核物理学、粒子物理学和热力学）相关的术语和概念的定义。有关科学和技术相关领域的更具包容性的词汇表，请参阅化学词汇表、天文学辞汇、数学领域词汇表和工程学词汇表。 本词汇表按照汉语拼音字母排列。",
+   "meta": {
+    "site": "zh.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 66,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
    "id": "6215b15a1e45",
    "source": "wikipedia",
    "title": "中世紀科學史",
@@ -3076,6 +3175,26 @@
    "title_signal": false
   },
   {
+   "id": "94f50f979098",
+   "source": "wikipedia",
+   "title": "冷战",
+   "url": "https://zh.wikipedia.org/wiki/%E5%86%B7%E6%88%98",
+   "published": "",
+   "summary": "冷戰（英語：Cold War，俄語：Холодная война）是指第二次世界大战后以美國為首的资本主义阵营及其盟國（西方陣營）與以蘇聯為首的社会主义阵营及其盟國（東歐集團）間长达近半世纪的政治經濟和区域军事對抗。 一般来说，冷战开始于1947年“杜鲁门主义”的提出，结束于1991年的蘇聯解體。在二戰結束後，原先對抗由德國、意大利、日本領導的軸心國的美國和蘇聯随即成為两个争夺世界意识形态和政治经济体制霸权的超級大國。因美蘇所持的大量核武器可以為对方帶來相互保證毀滅的能力，双方未正式开战，因此这段历史时期被称为冷战时期。在此期间，美苏关系的紧张程度和对抗的激烈程度也在不断变化，一些重大历史事件包括第二次國共內戰（1947年—1949年）、柏林封鎖（1948年—1949年）、朝鲜战争（1950年—1953年）、越南战争（1955年—1975年）、第二次中東戰爭（1956年）、古巴飛彈危機（1",
+   "meta": {
+    "site": "zh.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 66,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
    "id": "5668918f426d",
    "source": "wikipedia",
    "title": "魔术沙",
@@ -3096,12 +3215,12 @@
    "title_signal": false
   },
   {
-   "id": "70780f97963a",
+   "id": "93f8d02b5eb2",
    "source": "wikipedia",
-   "title": "黛米·摩尔",
-   "url": "https://zh.wikipedia.org/wiki/%E9%BB%9B%E7%B1%B3%C2%B7%E6%91%A9%E5%B0%94",
+   "title": "任晓平",
+   "url": "https://zh.wikipedia.org/wiki/%E4%BB%BB%E6%99%93%E5%B9%B3",
    "published": "",
-   "summary": "黛米·吉恩·摩尔（Demi Gene Moore，1962年11月11日—），前姓蓋尼斯（Guynes），美国女演员。 黛米·摩尔在20世纪80年代初于好莱坞声名鹊起，1995年，她成为世界上收入最高的女演员。她被公认为好莱坞女性同工同酬的先驱。获得的重要荣誉包括金球奖和美国演员工会奖，并获得奥斯卡金像奖、英国电影学院奖和艾美奖提名。",
+   "summary": "任晓平（1961年—），中国外科医生，哈尔滨医科大学附属第二医院教授。",
    "meta": {
     "site": "zh.wikipedia.org"
    },
@@ -3116,12 +3235,12 @@
    "title_signal": false
   },
   {
-   "id": "93f8d02b5eb2",
+   "id": "42194c0fcf28",
    "source": "wikipedia",
-   "title": "任晓平",
-   "url": "https://zh.wikipedia.org/wiki/%E4%BB%BB%E6%99%93%E5%B9%B3",
+   "title": "朝鲜战争",
+   "url": "https://zh.wikipedia.org/wiki/%E6%9C%9D%E9%B2%9C%E6%88%98%E4%BA%89",
    "published": "",
-   "summary": "任晓平（1961年—），中国外科医生，哈尔滨医科大学附属第二医院教授。",
+   "summary": "朝鲜战争是1950年至1953年期间朝鲜半岛发生的大規模戰爭，交戰雙方分別是朝鲜民主主义人民共和国與大韩民国。戰爭爆發後，16國組成的聯合國軍（以美軍為主力）出兵支持韓國，中华人民共和国以中国人民志愿军的名义出兵支持朝鲜，苏联则通过军事物资支援与空军支持出兵朝鲜，使战争升级为影响东亚地缘政治的区域性冲突，同时也令此战成为自中国的第二次国共内战后在冷战时期东西方阵营间的第二场代理人战争。 朝鮮人民軍在三八线发生冲突及南部发生濟州四·三事件后，於1950年6月25日跨越三八线南下与大韩民国国军作战，战争爆發。雙方隨後展開漫長的拉鋸戰，联合国军與中国人民志愿军先後參戰，最終戰線維持在三八線附近，於1953年7月27日在板门店签署《朝鲜停战协定》，並根据停战时实际控制线，建立朝韩非军事区作缓冲地带。朝鲜半岛南北双方仍有外交冲突和军事对峙，持续至今。 而美国于朝鲜战争期间部署第七舰队巡防台湾海峡，以",
    "meta": {
     "site": "zh.wikipedia.org"
    },
@@ -3162,26 +3281,6 @@
    "url": "https://zh.wikipedia.org/wiki/%E7%9B%B8%E5%B0%8D%E5%90%8C%E6%99%82",
    "published": "",
    "summary": "在物理學中，同時性之相對性（relativity of simultaneity）是指超距同時性的概念並不是絕對的。換言之，在空間中不同位置所發生的事件，其同時性取決於觀測者所在的參考系。",
-   "meta": {
-    "site": "zh.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 66,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
-   "id": "74027bfa8d1f",
-   "source": "wikipedia",
-   "title": "阿卡利木筏實驗",
-   "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%8D%A1%E5%88%A9%E6%9C%A8%E7%AD%8F%E5%AF%A6%E9%A9%97",
-   "published": "",
-   "summary": "阿卡利木筏實驗（Acali Experiment） ，是由墨西哥人類學家聖地牙哥舉辦的實驗，旨在调查有限空间和社会隔离条件下的人际关系。 木筏乘有5男6女，共11人。1973年5月12日，阿卡利木筏离开西班牙拉斯帕尔马斯，历时101天漂流，穿过大西洋，到达墨西哥科苏梅尔。中途於巴巴多斯作一次停留。不同聖地牙哥构想，實驗参与者表现出对侵略行为的克制，挫敗的聖地牙哥於實驗中尝试制造冲突，并曾一次控制木筏領導權。尽管聖地牙哥努力製造衝突，參與者仍然保持和平相處。",
    "meta": {
     "site": "zh.wikipedia.org"
    },
@@ -3356,6 +3455,46 @@
    "title_signal": false
   },
   {
+   "id": "70780f97963a",
+   "source": "wikipedia",
+   "title": "黛米·摩尔",
+   "url": "https://zh.wikipedia.org/wiki/%E9%BB%9B%E7%B1%B3%C2%B7%E6%91%A9%E5%B0%94",
+   "published": "",
+   "summary": "黛米·吉恩·摩尔（Demi Gene Moore，1962年11月11日—），前姓蓋尼斯（Guynes），美国女演员。 黛米·摩尔在20世纪80年代初于好莱坞声名鹊起，1995年，她成为世界上收入最高的女演员。她被公认为好莱坞女性同工同酬的先驱。获得的重要荣誉包括金球奖和美国演员工会奖，并获得奥斯卡金像奖、英国电影学院奖和艾美奖提名。",
+   "meta": {
+    "site": "zh.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 66,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
+   "id": "74027bfa8d1f",
+   "source": "wikipedia",
+   "title": "阿卡利木筏實驗",
+   "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%8D%A1%E5%88%A9%E6%9C%A8%E7%AD%8F%E5%AF%A6%E9%A9%97",
+   "published": "",
+   "summary": "阿卡利木筏實驗（Acali Experiment） ，是由墨西哥人類學家聖地牙哥舉辦的實驗，旨在调查有限空间和社会隔离条件下的人际关系。 木筏乘有5男6女，共11人。1973年5月12日，阿卡利木筏离开西班牙拉斯帕尔马斯，历时101天漂流，穿过大西洋，到达墨西哥科苏梅尔。中途於巴巴多斯作一次停留。不同聖地牙哥构想，實驗参与者表现出对侵略行为的克制，挫敗的聖地牙哥於實驗中尝试制造冲突，并曾一次控制木筏領導權。尽管聖地牙哥努力製造衝突，參與者仍然保持和平相處。",
+   "meta": {
+    "site": "zh.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 66,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
    "id": "95daaaf86db7",
    "source": "wikipedia",
    "title": "Door-in-the-face technique",
@@ -3402,126 +3541,6 @@
    "url": "https://en.wikipedia.org/wiki/Kuleshov_effect",
    "published": "",
    "summary": "The Kuleshov effect (Russian: Эффект Кулешова) is a film editing (montage) effect demonstrated by Russian filmmaker Lev Kuleshov in the 1910s and 1920s. It is a cognitive phenomenon by which viewers derive more meaning from the interaction of two sequential shots than from a single shot in isolation. Prior to the 1960s, the phenomenon was sometimes known as the Pudovkin effect and the Mozzhukhin e",
-   "meta": {
-    "site": "en.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 66,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
-   "id": "84be9785ed2e",
-   "source": "wikipedia",
-   "title": "Miller–Urey experiment",
-   "url": "https://en.wikipedia.org/wiki/Miller%E2%80%93Urey_experiment",
-   "published": "",
-   "summary": "The Miller–Urey experiment, or Miller experiment, was an experiment in chemical synthesis carried out in 1952 that simulated the conditions thought at the time to be present in the atmosphere of the early, prebiotic Earth. It is seen as one of the first successful experiments demonstrating the synthesis of organic compounds from inorganic constituents in an origin of life scenario. The experiment",
-   "meta": {
-    "site": "en.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 66,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
-   "id": "c49fa4f9f601",
-   "source": "wikipedia",
-   "title": "Blockhead (thought experiment)",
-   "url": "https://en.wikipedia.org/wiki/Blockhead_(thought_experiment)",
-   "published": "",
-   "summary": "Blockhead is a theoretical computer system invented as part of a thought experiment by philosopher Ned Block, which appeared in a paper titled \"Psychologism and Behaviorism\". Block did not personally name the computer in the paper, but in 1993 F. Jackson claimed that this name \"has become traditional\".",
-   "meta": {
-    "site": "en.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 66,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
-   "id": "8a1f8c315489",
-   "source": "wikipedia",
-   "title": "Demon (thought experiment)",
-   "url": "https://en.wikipedia.org/wiki/Demon_(thought_experiment)",
-   "published": "",
-   "summary": "In thought experiments, philosophers and scientists occasionally imagine entities with special abilities as a way to pose thought experiment or highlight apparent paradoxes. The word \"demon\" here does not necessarily connote a demon, a malevolent being. For instance, James Clerk Maxwell came up with his thought experiment of a \"finite being\" manipulating entropy microscopically to highlight the",
-   "meta": {
-    "site": "en.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 66,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
-   "id": "4341680b6209",
-   "source": "wikipedia",
-   "title": "Einstein's thought experiments",
-   "url": "https://en.wikipedia.org/wiki/Einstein%27s_thought_experiments",
-   "published": "",
-   "summary": "A hallmark of Albert Einstein's career was his use of visualized thought experiments (German: Gedankenexperiment) as a fundamental tool for understanding physical issues and for elucidating his concepts to others. Einstein's thought experiments took diverse forms. In his youth, he mentally chased beams of light. For special relativity, he employed moving trains and flashes of lightning to explain",
-   "meta": {
-    "site": "en.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 66,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
-   "id": "8439a4629609",
-   "source": "wikipedia",
-   "title": "Thought",
-   "url": "https://en.wikipedia.org/wiki/Thought",
-   "published": "",
-   "summary": "Thought, or thinking, is a cognitive process in which the mind considers, creates, or manipulates ideas, representations, or information. Core forms include judging, reasoning, concept formation, problem solving, and deliberation. Other processes, such as entertaining an idea, memory, or imagination, are also frequently considered types of thought. Thought may arise in response to perception, but",
-   "meta": {
-    "site": "en.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 66,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
-   "id": "464ab5e5b3b1",
-   "source": "wikipedia",
-   "title": "Thought experiment",
-   "url": "https://en.wikipedia.org/wiki/Thought_experiment",
-   "published": "",
-   "summary": "A thought experiment is an imaginary scenario that is meant to elucidate or test an argument or theory. It is often an experiment that would be hard, impossible, or unethical to actually perform. It can also be an abstract hypothetical that is meant to test our intuitions about morality or other fundamental questions of philosophy. Notable thought experiments include Schrödinger's cat and the veil",
    "meta": {
     "site": "en.wikipedia.org"
    },
