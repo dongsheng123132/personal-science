@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T00:56:20+00:00",
+ "updated_at": "2026-12-21T01:16:13+00:00",
  "count": 150,
  "items": [
   {
@@ -29,35 +29,6 @@
     "microscope",
     "sensor",
     "diy"
-   ],
-   "title_signal": true
-  },
-  {
-   "id": "308731dfa5fb",
-   "source": "hackaday",
-   "title": "ESP32 Helps Keep IKEA Air Quality Monitor on Track",
-   "url": "https://hackaday.com/2026/12/13/esp32-helps-keep-ikea-air-quality-monitor-on-track",
-   "published": "2026-12-13",
-   "summary": "The IKEA ALPSTUGA is an affordable environmental monitor that can detect the current temperature, humidity, and carbon dioxide levels in the room. It can even count particles in the air, …read more",
-   "meta": {
-    "query": "air quality"
-   },
-   "targeted": true,
-   "score": 97,
-   "why": "",
-   "obj_hits": [
-    "air quality",
-    "temperature",
-    "humidity"
-   ],
-   "per_hits": [],
-   "modern_hits": [
-    "esp32"
-   ],
-   "hits": [
-    "air quality",
-    "temperature",
-    "humidity"
    ],
    "title_signal": true
   },
@@ -219,6 +190,35 @@
    "title_signal": false
   },
   {
+   "id": "308731dfa5fb",
+   "source": "hackaday",
+   "title": "ESP32 Helps Keep IKEA Air Quality Monitor on Track",
+   "url": "https://hackaday.com/2026/12/13/esp32-helps-keep-ikea-air-quality-monitor-on-track",
+   "published": "2026-12-13",
+   "summary": "The IKEA ALPSTUGA is an affordable environmental monitor that can detect the current temperature, humidity, and carbon dioxide levels in the room. It can even count particles in the air, …read more",
+   "meta": {
+    "query": "air quality"
+   },
+   "targeted": true,
+   "score": 93,
+   "why": "",
+   "obj_hits": [
+    "air quality",
+    "temperature",
+    "humidity"
+   ],
+   "per_hits": [],
+   "modern_hits": [
+    "esp32"
+   ],
+   "hits": [
+    "air quality",
+    "temperature",
+    "humidity"
+   ],
+   "title_signal": true
+  },
+  {
    "id": "2bed04fd5894",
    "source": "classic",
    "title": "迈克尔逊-莫雷实验（1887）",
@@ -314,6 +314,35 @@
    "hits": [
     "实验",
     "手机"
+   ],
+   "title_signal": true
+  },
+  {
+   "id": "c090e0783de0",
+   "source": "hackaday",
+   "title": "Camera Lens Changes Shape to Adjust Focus",
+   "url": "https://hackaday.com/2026/12/20/camera-lens-changes-shape-to-adjust-focus",
+   "published": "2026-12-20",
+   "summary": "The human eye is a remarkable piece of optical equipment, accomplishing with two organic lenses what generally takes a camera lens four or more precision-made elements to achieve. A healthy …read more",
+   "meta": {
+    "query": "sensor"
+   },
+   "targeted": true,
+   "score": 91,
+   "why": "",
+   "obj_hits": [
+    "camera"
+   ],
+   "per_hits": [
+    "made"
+   ],
+   "modern_hits": [
+    "camera"
+   ],
+   "hits": [
+    "camera",
+    "made",
+    "camera"
    ],
    "title_signal": true
   },
@@ -1912,30 +1941,6 @@
    "title_signal": false
   },
   {
-   "id": "aae5697d6b0f",
-   "source": "wikipedia",
-   "title": "辉格史",
-   "url": "https://zh.wikipedia.org/wiki/%E8%BE%89%E6%A0%BC%E5%8F%B2",
-   "published": "",
-   "summary": "辉格史（英語：Whig history），亦称辉格史学，是历史学的一个流派。该学派认为人类文明不可逆转地从落后向先进、从愚昧到开蒙，将历史呈现为从压迫和不明的过去走向「辉煌的现在」的旅程。这个学派得名源自辉格党（Whig），辉格党是目前英国自由党的前身。辉格党得益于1688年光荣革命带来的政治变化，它于1714年之后长期支配英国政治。辉格史学派的历史学家对历史的解释往往从今天的角度出发，来判断历史事件的价值。在科学史中，这个术语也常用来表示研究得出当今科学观点的「成功的」理论与实验的史学史派别。",
-   "meta": {
-    "site": "zh.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 76,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [
-    "实验"
-   ],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [
-    "实验"
-   ],
-   "title_signal": false
-  },
-  {
    "id": "3548437df952",
    "source": "wikipedia",
    "title": "埃弗里-麦克劳德-麦卡蒂实验",
@@ -2028,6 +2033,30 @@
    "modern_hits": [],
    "hits": [
     "biology"
+   ],
+   "title_signal": false
+  },
+  {
+   "id": "aae5697d6b0f",
+   "source": "wikipedia",
+   "title": "辉格史",
+   "url": "https://zh.wikipedia.org/wiki/%E8%BE%89%E6%A0%BC%E5%8F%B2",
+   "published": "",
+   "summary": "辉格史（英語：Whig history），亦称辉格史学，是历史学的一个流派。该学派认为人类文明不可逆转地从落后向先进、从愚昧到开蒙，将历史呈现为从压迫和不明的过去走向「辉煌的现在」的旅程。这个学派得名源自辉格党（Whig），辉格党是目前英国自由党的前身。辉格党得益于1688年光荣革命带来的政治变化，它于1714年之后长期支配英国政治。辉格史学派的历史学家对历史的解释往往从今天的角度出发，来判断历史事件的价值。在科学史中，这个术语也常用来表示研究得出当今科学观点的「成功的」理论与实验的史学史派别。",
+   "meta": {
+    "site": "zh.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 76,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [
+    "实验"
+   ],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [
+    "实验"
    ],
    "title_signal": false
   },
@@ -2437,6 +2466,25 @@
    "hits": [
     "geiger"
    ],
+   "title_signal": false
+  },
+  {
+   "id": "9c0b764686eb",
+   "source": "hackaday",
+   "title": "Hackaday Links: December 20, 2026",
+   "url": "https://hackaday.com/2026/12/20/hackaday-links-december-20-2026",
+   "published": "2026-12-20",
+   "summary": "While not a fun way to start off this week’s roundup post, it does seem important enough to lead with the news that Black & Decker has announced a recall …read more",
+   "meta": {
+    "query": "weather station"
+   },
+   "targeted": true,
+   "score": 74,
+   "why": "",
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
    "title_signal": false
   },
   {
@@ -3135,6 +3183,26 @@
    "title_signal": false
   },
   {
+   "id": "23af48c5e36b",
+   "source": "wikipedia",
+   "title": "科学革命",
+   "url": "https://zh.wikipedia.org/wiki/%E7%A7%91%E5%AD%A6%E9%9D%A9%E5%91%BD",
+   "published": "",
+   "summary": "科學革命（英語：Scientific revolution），指近世歷史上，現代科學在歐洲萌芽的這段時期。在那段時期中，數學、物理學、天文學、生物學（包括人體解剖學）與化學等學科皆出現突破性的進步，這些知識改變了人類對於自然的眼界及心態。科學革命發源於歐洲發動十字軍東征與貿易，使得中東的古籍從阿拉伯被帶回來，文藝復興時代結尾之時，這個歷程一直持續到18世紀末，開始了科學進步的歷程。 科學革命的衝擊，造成啟蒙運動與工業革命的出現，影響了歐洲與人類的社會。科學革命的開始日期，史學家仍有爭議。但1543年尼古拉斯·哥白尼出版的《天体运行论》通常被認為是科學革命的起點。從1543年，一直到1632年伽利略出版《关于托勒密和哥白尼两大世界体系的对话》，這段時間，常被認為是科學革命的第一階段。在這個階段中，那時教會腐化正面臨人們的懷疑與變革，此風潮復興了古希臘與羅馬時期的舊有科學知識，被稱為是科學復興",
+   "meta": {
+    "site": "zh.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 66,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
    "id": "cf44c48498ff",
    "source": "wikipedia",
    "title": "XTIE",
@@ -3235,26 +3303,6 @@
    "title_signal": false
   },
   {
-   "id": "42194c0fcf28",
-   "source": "wikipedia",
-   "title": "朝鲜战争",
-   "url": "https://zh.wikipedia.org/wiki/%E6%9C%9D%E9%B2%9C%E6%88%98%E4%BA%89",
-   "published": "",
-   "summary": "朝鲜战争是1950年至1953年期间朝鲜半岛发生的大規模戰爭，交戰雙方分別是朝鲜民主主义人民共和国與大韩民国。戰爭爆發後，16國組成的聯合國軍（以美軍為主力）出兵支持韓國，中华人民共和国以中国人民志愿军的名义出兵支持朝鲜，苏联则通过军事物资支援与空军支持出兵朝鲜，使战争升级为影响东亚地缘政治的区域性冲突，同时也令此战成为自中国的第二次国共内战后在冷战时期东西方阵营间的第二场代理人战争。 朝鮮人民軍在三八线发生冲突及南部发生濟州四·三事件后，於1950年6月25日跨越三八线南下与大韩民国国军作战，战争爆發。雙方隨後展開漫長的拉鋸戰，联合国军與中国人民志愿军先後參戰，最終戰線維持在三八線附近，於1953年7月27日在板门店签署《朝鲜停战协定》，並根据停战时实际控制线，建立朝韩非军事区作缓冲地带。朝鲜半岛南北双方仍有外交冲突和军事对峙，持续至今。 而美国于朝鲜战争期间部署第七舰队巡防台湾海峡，以",
-   "meta": {
-    "site": "zh.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 66,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
    "id": "925998e1f52f",
    "source": "wikipedia",
    "title": "朱迪斯·贾维斯·汤姆逊",
@@ -3295,6 +3343,26 @@
    "title_signal": false
   },
   {
+   "id": "74027bfa8d1f",
+   "source": "wikipedia",
+   "title": "阿卡利木筏實驗",
+   "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%8D%A1%E5%88%A9%E6%9C%A8%E7%AD%8F%E5%AF%A6%E9%A9%97",
+   "published": "",
+   "summary": "阿卡利木筏實驗（Acali Experiment） ，是由墨西哥人類學家聖地牙哥舉辦的實驗，旨在调查有限空间和社会隔离条件下的人际关系。 木筏乘有5男6女，共11人。1973年5月12日，阿卡利木筏离开西班牙拉斯帕尔马斯，历时101天漂流，穿过大西洋，到达墨西哥科苏梅尔。中途於巴巴多斯作一次停留。不同聖地牙哥构想，實驗参与者表现出对侵略行为的克制，挫敗的聖地牙哥於實驗中尝试制造冲突，并曾一次控制木筏領導權。尽管聖地牙哥努力製造衝突，參與者仍然保持和平相處。",
+   "meta": {
+    "site": "zh.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 66,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
    "id": "f2e60dbc49a7",
    "source": "wikipedia",
    "title": "非火箭航天发射",
@@ -3315,12 +3383,12 @@
    "title_signal": false
   },
   {
-   "id": "2b88d40ab609",
+   "id": "6a392e8abd30",
    "source": "wikipedia",
-   "title": "强纲领",
-   "url": "https://zh.wikipedia.org/wiki/%E5%BC%BA%E7%BA%B2%E9%A2%86",
+   "title": "伽利略·伽利莱",
+   "url": "https://zh.wikipedia.org/wiki/%E4%BC%BD%E5%88%A9%E7%95%A5%C2%B7%E4%BC%BD%E5%88%A9%E8%8E%B1",
    "published": "",
-   "summary": "强纲领（英語：Strong programme），是科学知识社会学（SSK）的一支，它尤其与大衛·布魯爾、巴里·巴恩斯、哈里·柯林斯、Donald A. MacKenzie和 John Henry 的研究联系密切。强纲领被社会学家布鲁诺·拉图尔认为对于科学技术论有着无可比拟的的影响。主要以爱丁堡大学的学者为基础的学派阐释了，科学共同体（通过对共享范式的忠诚）紧密联结的方式，是标准科学活动的先决条件。 强纲领是对“弱”科学社会学的一种反应，弱纲领将社会学的应用限制在了“失败”或“错误”的理论，例如颅相学。 失败的理论可以用其研究者出现的偏差来解释，例如隐蔽的政治或经济利益。社会学与成功理论的相关性很小，这些理论之所以成功，是因为它们揭示了一个自然事实。 强纲领提出，对“真”和“假”的科学理论的研究都应该一视同仁，两者都是由社会因素或条件引起的，例如文化背景和自身利益。人类的一切知识，存在于于",
+   "summary": "伽利略·伽利莱（義大利語：Galileo Galilei ；1564年2月15日—1642年1月8日），義大利物理學家、數學家、天文學家及哲學家，科學革命中的重要人物。伽利略被譽為“現代觀測天文學之父”、“現代物理學之父”、科学方法之父及“現代科學之父”。 伽利略曾研究速率與速度、引力與自由落體、相对性原理、慣性與抛体运动，並在應用科學與技術領域有所建樹，描述鐘擺特性與流体静力平衡。他亦是最早發展熱成像儀的學者之一，並發明多種軍用比例規與測量儀器。透過自行改良的望远镜，伽利略觀測到银河系中的繁星、金星相位、木星最大的四顆衛星、土星環、月球陨石坑與太陽黑子等現象；此外，他亦製造出早期形式的顯微鏡。 伽利略對哥白尼日心說的支持，招致天主教會內部及部分天文學家的反對。1615年，羅馬宗教裁判所開始調查此事，並認定其觀點與當時被接受的《聖經》詮釋相牴觸。 其後，伽利略於《关于托勒密和哥白尼两大世界",
    "meta": {
     "site": "zh.wikipedia.org"
    },
@@ -3455,12 +3523,12 @@
    "title_signal": false
   },
   {
-   "id": "70780f97963a",
+   "id": "42194c0fcf28",
    "source": "wikipedia",
-   "title": "黛米·摩尔",
-   "url": "https://zh.wikipedia.org/wiki/%E9%BB%9B%E7%B1%B3%C2%B7%E6%91%A9%E5%B0%94",
+   "title": "朝鲜战争",
+   "url": "https://zh.wikipedia.org/wiki/%E6%9C%9D%E9%B2%9C%E6%88%98%E4%BA%89",
    "published": "",
-   "summary": "黛米·吉恩·摩尔（Demi Gene Moore，1962年11月11日—），前姓蓋尼斯（Guynes），美国女演员。 黛米·摩尔在20世纪80年代初于好莱坞声名鹊起，1995年，她成为世界上收入最高的女演员。她被公认为好莱坞女性同工同酬的先驱。获得的重要荣誉包括金球奖和美国演员工会奖，并获得奥斯卡金像奖、英国电影学院奖和艾美奖提名。",
+   "summary": "朝鲜战争是1950年至1953年期间朝鲜半岛发生的大規模戰爭，交戰雙方分別是朝鲜民主主义人民共和国與大韩民国。戰爭爆發後，16國組成的聯合國軍（以美軍為主力）出兵支持韓國，中华人民共和国以中国人民志愿军的名义出兵支持朝鲜，苏联则通过军事物资支援与空军支持出兵朝鲜，使战争升级为影响东亚地缘政治的区域性冲突，同时也令此战成为自中国的第二次国共内战后在冷战时期东西方阵营间的第二场代理人战争。 朝鮮人民軍在三八线发生冲突及南部发生濟州四·三事件后，於1950年6月25日跨越三八线南下与大韩民国国军作战，战争爆發。雙方隨後展開漫長的拉鋸戰，联合国军與中国人民志愿军先後參戰，最終戰線維持在三八線附近，於1953年7月27日在板门店签署《朝鲜停战协定》，並根据停战时实际控制线，建立朝韩非军事区作缓冲地带。朝鲜半岛南北双方仍有外交冲突和军事对峙，持续至今。 而美国于朝鲜战争期间部署第七舰队巡防台湾海峡，以",
    "meta": {
     "site": "zh.wikipedia.org"
    },
@@ -3475,74 +3543,14 @@
    "title_signal": false
   },
   {
-   "id": "74027bfa8d1f",
+   "id": "2b88d40ab609",
    "source": "wikipedia",
-   "title": "阿卡利木筏實驗",
-   "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%8D%A1%E5%88%A9%E6%9C%A8%E7%AD%8F%E5%AF%A6%E9%A9%97",
+   "title": "强纲领",
+   "url": "https://zh.wikipedia.org/wiki/%E5%BC%BA%E7%BA%B2%E9%A2%86",
    "published": "",
-   "summary": "阿卡利木筏實驗（Acali Experiment） ，是由墨西哥人類學家聖地牙哥舉辦的實驗，旨在调查有限空间和社会隔离条件下的人际关系。 木筏乘有5男6女，共11人。1973年5月12日，阿卡利木筏离开西班牙拉斯帕尔马斯，历时101天漂流，穿过大西洋，到达墨西哥科苏梅尔。中途於巴巴多斯作一次停留。不同聖地牙哥构想，實驗参与者表现出对侵略行为的克制，挫敗的聖地牙哥於實驗中尝试制造冲突，并曾一次控制木筏領導權。尽管聖地牙哥努力製造衝突，參與者仍然保持和平相處。",
+   "summary": "强纲领（英語：Strong programme），是科学知识社会学（SSK）的一支，它尤其与大衛·布魯爾、巴里·巴恩斯、哈里·柯林斯、Donald A. MacKenzie和 John Henry 的研究联系密切。强纲领被社会学家布鲁诺·拉图尔认为对于科学技术论有着无可比拟的的影响。主要以爱丁堡大学的学者为基础的学派阐释了，科学共同体（通过对共享范式的忠诚）紧密联结的方式，是标准科学活动的先决条件。 强纲领是对“弱”科学社会学的一种反应，弱纲领将社会学的应用限制在了“失败”或“错误”的理论，例如颅相学。 失败的理论可以用其研究者出现的偏差来解释，例如隐蔽的政治或经济利益。社会学与成功理论的相关性很小，这些理论之所以成功，是因为它们揭示了一个自然事实。 强纲领提出，对“真”和“假”的科学理论的研究都应该一视同仁，两者都是由社会因素或条件引起的，例如文化背景和自身利益。人类的一切知识，存在于于",
    "meta": {
     "site": "zh.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 66,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
-   "id": "95daaaf86db7",
-   "source": "wikipedia",
-   "title": "Door-in-the-face technique",
-   "url": "https://en.wikipedia.org/wiki/Door-in-the-face_technique",
-   "published": "",
-   "summary": "The door-in-the-face technique is a compliance method commonly studied in social psychology. The persuader attempts to convince the respondent to comply by making a large request that the respondent will most likely turn down, much like a metaphorical slamming of a door in the persuader's face. The respondent is then more likely to agree to a second, more reasonable request, than if that same requ",
-   "meta": {
-    "site": "en.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 66,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
-   "id": "d3a003a34d23",
-   "source": "wikipedia",
-   "title": "Foot-in-the-door technique",
-   "url": "https://en.wikipedia.org/wiki/Foot-in-the-door_technique",
-   "published": "",
-   "summary": "Foot-in-the-door (FITD) technique is a compliance tactic that aims at getting a person to agree to a large request by having them agree to a modest request first. If a smaller request is granted, then the person who is agreeing feels like they are obligated to keep agreeing to larger requests. The saying originates from door to door salesmen who keep the door from shutting with their foot, giving",
-   "meta": {
-    "site": "en.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 66,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
-   "id": "6b7326a1de2b",
-   "source": "wikipedia",
-   "title": "Kuleshov effect",
-   "url": "https://en.wikipedia.org/wiki/Kuleshov_effect",
-   "published": "",
-   "summary": "The Kuleshov effect (Russian: Эффект Кулешова) is a film editing (montage) effect demonstrated by Russian filmmaker Lev Kuleshov in the 1910s and 1920s. It is a cognitive phenomenon by which viewers derive more meaning from the interaction of two sequential shots than from a single shot in isolation. Prior to the 1960s, the phenomenon was sometimes known as the Pudovkin effect and the Mozzhukhin e",
-   "meta": {
-    "site": "en.wikipedia.org"
    },
    "targeted": true,
    "score": 66,
