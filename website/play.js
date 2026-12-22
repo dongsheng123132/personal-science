@@ -29,6 +29,8 @@
     tap.textContent=idle;
     tap.disabled=false;
     result.textContent=message;
+    const toneBtn=box.querySelector('[data-tone-play]');
+    if(toneBtn) toneBtn.textContent='播放';
   }
   reset.onclick=()=>clear();
   document.addEventListener('visibilitychange',()=>{
@@ -214,6 +216,47 @@
       echoMs: echo>0?(echo-peakIdx)/sr*1000:0,
       distance: echo>0?343*((echo-peakIdx)/sr)/2:0,
       t20
+    };
+  }
+  // 单音发生器：给驻波、频响这类实验一个稳定的声源
+  const tonePlay=box.querySelector('[data-tone-play]');
+  if(tonePlay){
+    const freqInput=box.querySelector('[data-tone-freq]');
+    const valueOut=box.querySelector('[data-tone-value]');
+    const label=()=>{ if(valueOut&&freqInput) valueOut.textContent=freqInput.value+' Hz'; };
+    label();
+    if(freqInput) freqInput.addEventListener('input',()=>{
+      label();
+      if(audio&&audio.state==='running'){
+        audio.close().catch(()=>{});
+        audio=null;
+      }
+      tonePlay.textContent='播放';
+    });
+    tonePlay.onclick=async()=>{
+      if(audio&&audio.state==='running'){
+        silence();
+        tonePlay.textContent='播放';
+        result.textContent='已停止';
+        return;
+      }
+      clear();
+      const current=run;
+      try {
+        audio=new AudioContext();
+        await audio.resume();
+        if(run!==current) return;
+        const osc=audio.createOscillator(), gain=audio.createGain();
+        osc.frequency.value=Number(freqInput?freqInput.value:440);
+        gain.gain.value=0.15;
+        osc.connect(gain).connect(audio.destination);
+        osc.start();
+        tonePlay.textContent='停止';
+        if(cue) cue.textContent='正在播放 '+(freqInput?freqInput.value:'440')+' Hz，拖动滑块可改频率。';
+        stopAt=setTimeout(()=>{ if(run===current){ clear('已自动停止（60 秒上限），需要就再点播放。'); } },60000);
+      } catch {
+        if(run===current) clear('浏览器没能播放声音，检查静音开关或换外放。');
+      }
     };
   }
   // 取色器：读照片里某一点的 RGB，用来比较颜色与亮度

@@ -106,3 +106,8 @@ body:has(.picker) main{padding-top:32px}
 .grouphead h2{margin:0;font-size:22px}
 .grouphead h2 a{color:inherit;text-decoration:none}
 .grouphead h2 a:hover{color:#2057bd}
+
+.play input[type=range]{width:min(100%,220px);vertical-align:middle;accent-color:#2057bd}
+.play output{display:inline-block;min-width:4.5em}
+
+.play [data-tone-value]{font-variant-numeric:tabular-nums;color:#184ca9;font-weight:600}
