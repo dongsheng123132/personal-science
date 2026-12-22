@@ -95,3 +95,8 @@ body:has(.picker) main{padding-top:32px}
 .play .colorlist{list-style:none;padding:0;margin:10px 0 0;text-align:left;font-variant-numeric:tabular-nums}
 .play .colorlist li{background:#fff;border:1px solid #d5dfea;border-radius:8px;padding:8px 10px;margin-bottom:6px;font-size:14px}
 .play input[type=file]{font:inherit;font-size:14px;max-width:100%}
+
+.rrow{border:1px solid #dbe2ec;border-radius:12px;background:#fff;padding:16px;margin:12px 0}
+.rrow h3{margin:4px 0 8px;font-size:18px}
+.rtable{width:100%;border-collapse:collapse;font-size:14px;margin-top:8px}
+.rtable th,.rtable td{border:1px solid #dbe2ec;padding:6px 8px;text-align:left}

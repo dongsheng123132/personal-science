@@ -33,7 +33,10 @@ const refs={
   pace:['步行','Walking'],ceiling:['回声','Echo'],
   colorconst:['颜色恒常性','Color_constancy'],friction:['摩擦','Friction'],
   papertensile:['抗张强度','Tensile_strength'],magnet:['磁铁','Magnet'],
-  screenpixels:['每英寸像素','Pixels_per_inch'],balance:['天平','Weighing_scale']
+  screenpixels:['每英寸像素','Pixels_per_inch'],balance:['天平','Weighing_scale'],
+  glow:['磷光','Phosphorescence'],afterimage:['后像','Afterimage'],
+  flicker:['滚动快门','Rolling_shutter'],inertia:['惯性','Inertia'],
+  centripetal:['向心力','Centripetal_force'],diffusion:['扩散','Diffusion']
 };
 const icons={
   phone:'<rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 18h4M11 5h2"/>',
@@ -94,6 +97,7 @@ export function buildScenes({page,read,esc,items,repo}) {
       ${s.tool?game(s):''}${sheet(s,repo)}<h2>怎么算</h2><p class="meta">以下数字仅为演算示例。</p><p>${s.readout}</p>
       <h2>能归因给什么？</h2><p>${s.limit}</p><h2>再换一个条件</h2><p>${s.next}</p>
       <p>原理参考　<a href="${url.startsWith('https:')?url:'https://en.wikipedia.org/wiki/'+url}">${label} ↗</a>。轮次与对照为本站建议。</p>
+      <p><a href="/records/">看看别人做了什么 →</a></p>
       <hr><h2>同一场景，还能试试</h2>${related.map(i=>`<p><a href="${path(i.id)}">${i.title}</a></p>`).join('')}</article>`);
   }
 }
