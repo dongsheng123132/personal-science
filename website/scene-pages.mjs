@@ -13,7 +13,10 @@ const refs={
   gpio:['乐鑫 GPIO 文档','https://docs.espressif.com/projects/arduino-esp32/en/latest/api/gpio.html'],
   moon:['角直径','Angular_diameter'],noon:['太阳时与时差','Solar_time'],
   penumbra:['本影与半影','Umbra,_penumbra_and_antumbra'],beats:['拍（声学）','Beat_(acoustics)'],
-  chair:['角动量','Angular_momentum'],floors:['气压高度公式','Barometric_formula']
+  chair:['角动量','Angular_momentum'],floors:['气压高度公式','Barometric_formula'],
+  pinhole:['小孔成像','Pinhole_camera'],bottle:['亥姆霍兹共振','Helmholtz_resonance'],
+  parallax:['视差','Parallax'],pendulum:['单摆','Pendulum'],
+  reaction:['反应时间','Reaction_time'],airplane:['纸飞机','Paper_plane']
 };
 const icons={
   phone:'<rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 18h4M11 5h2"/>',
@@ -34,7 +37,8 @@ function sheet(s) {
 }
 function game(s) {
   const beats=s.tool==='beat'?'<button data-count="13">有声 · 13 拍</button><button data-count="4">静音 · 只响前 4 拍</button><p class="meta" data-cue>选一组，听四拍，从第五拍开始点。</p>'
-    :s.tool==='beats'?'<button data-start-beat="0">同频对照</button><button data-start-beat="random">随机差频</button><p class="meta" data-cue>等响度起伏，每听到一次最响就点一下大按钮，共 5 下。</p>':'';
+    :s.tool==='beats'?'<button data-start-beat="0">同频对照</button><button data-start-beat="random">随机差频</button><p class="meta" data-cue>等响度起伏，每听到一次最响就点一下大按钮，共 5 下。</p>'
+    :s.tool==='pitch'?'<button data-start-pitch>开始听音</button><p class="meta" data-cue>点“开始听音”，再对着麦克风敲杯子或吹瓶口。</p><p class="meta">需要允许麦克风权限；声音只在本机处理，不上传。</p>':'';
   return `<div class="play" data-play="${s.tool}" hidden>${beats}<button class="hit" type="button"></button><output aria-live="polite"></output><button type="button" data-reset>重新开始</button></div><script src="/play.js" defer></script><noscript>本页计时需要启用 JavaScript。</noscript>`;
 }
 function hardware(s,read,esc) {
