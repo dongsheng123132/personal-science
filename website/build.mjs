@@ -87,8 +87,9 @@ page('','什么实验值得做？',picker(entries,reviewByTarget,signoffs,critOf
 page('experiments/','实验清单',picker(entries,reviewByTarget,signoffs,critOf,esc,false));
 fs.copyFileSync(path.join(import.meta.dirname,'picker.js'),path.join(out,'picker.js'));
 import { buildLab } from './lab.mjs';
-buildLab({page,read,markdown,esc});
+buildLab({page,read,markdown,esc,repo});
 fs.copyFileSync(path.join(import.meta.dirname,'play.js'),path.join(out,'play.js'));
+fs.copyFileSync(path.join(import.meta.dirname,'record.js'),path.join(out,'record.js'));
 for (const id of ['bounce','duet','curtain','espnoise','drift']) {
   const file=`lab/${id}/${id}.ino`;
   fs.copyFileSync(path.join(import.meta.dirname,file),path.join(out,file));

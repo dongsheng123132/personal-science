@@ -27,7 +27,10 @@ const refs={
   bubble:['肥皂泡','Soap_bubble'],drift:['晶体振荡器','Crystal_oscillator'],
   coupon:['集卡问题','Coupon_collector%27s_problem'],noise:['声压级','Sound_pressure_level'],
   inverse:['平方反比定律','Inverse-square_law'],grains:['颗粒尺寸','Particle_size'],
-  puddle:['蒸发','Evaporation']
+  puddle:['蒸发','Evaporation'],
+  drops:['表面张力','Surface_tension'],repose:['休止角','Angle_of_repose'],
+  icelevel:['浮力','Buoyancy'],handwidth:['身体图式','Body_schema'],
+  pace:['步行','Walking'],ceiling:['回声','Echo']
 };
 const icons={
   phone:'<rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 18h4M11 5h2"/>',
@@ -39,12 +42,16 @@ export function chooser(current='') {
   return `<section class="routes" aria-label="按器材或场景选实验"><div>${equipment.map((id,n)=>link(id,`<svg viewBox="0 0 24 24" aria-hidden="true">${icons[id]}</svg><span>${groups[id][0]}<small>${['拍照、计时、录音','标帧、微距、声振','接线、代码、读数'][n]}</small></span>`)).join('')}</div>
   <div>${activities.map(id=>link(id,groups[id][0])).join('')}<a href="/lab/">全部专题 →</a></div></section>`;
 }
-function sheet(s) {
+function sheet(s,repo) {
   const rows=Array.from({length:s.rows},()=>s.columns.map(()=>''));
   const csv=[s.columns,...rows].map(r=>r.join(',')).join('\r\n');
-  return `<h2>原始记录</h2><a download="${s.id}.csv" href="data:text/csv;charset=utf-8,${encodeURIComponent('\ufeff'+csv+'\r\n')}">下载空白记录表（CSV）</a>
-  ${s.tool?'<p>每人记四行。只用代号，换人前抄下结果。网页不会保存成绩。</p>':''}
-  <div class="rawsheet" tabindex="0"><table><thead><tr>${s.columns.map(x=>`<th>${x}</th>`).join('')}</tr></thead><tbody>${rows.map(row=>`<tr>${row.map(()=>'<td>　</td>').join('')}</tr>`).join('')}</tbody></table></div>`;
+  const issue=(repo&&s.title)?`<a href="${repo}/issues/new?template=result-report.md&title=${encodeURIComponent('结果：'+s.title)}">回传结果到 GitHub ↗</a>`:'';
+  return `<h2>原始记录</h2>
+  <p><a download="${s.id}.csv" href="data:text/csv;charset=utf-8,${encodeURIComponent('\ufeff'+csv+'\r\n')}">下载空白表格（CSV）</a>　<button type="button" data-record-copy>复制记录（Markdown）</button>　${issue}</p>
+  <p class="meta" data-record-status>点格子就能直接填。填完点“复制记录”，粘到 issue 或 RESULTS 里。</p>
+  <div class="rawsheet" tabindex="0"><table><thead><tr>${s.columns.map(x=>`<th>${x}</th>`).join('')}</tr></thead><tbody>${rows.map(row=>`<tr>${row.map(()=>'<td contenteditable="true" inputmode="text"></td>').join('')}</tr>`).join('')}</tbody></table></div>
+  <textarea id="record-fallback" hidden rows="8" aria-label="记录文本"></textarea>
+  <script src="/record.js" defer></script>`;
 }
 function game(s) {
   const beats=s.tool==='beat'?'<button data-count="13">有声 · 13 拍</button><button data-count="4">静音 · 只响前 4 拍</button><p class="meta" data-cue>选一组，听四拍，从第五拍开始点。</p>'
@@ -61,7 +68,7 @@ function hardware(s,read,esc) {
     <p>在 Arduino IDE 安装 Espressif 的 esp32 板包，选择 ESP32 Dev Module 和对应端口。将本题文件放入同名文件夹，单独编译上传，串口监视器选 115200 波特。上传会覆盖板上已有程序，请用空闲开发板。</p>
     <a href="/lab/${s.id}/${s.id}.ino" download>下载 Arduino 程序</a><details><summary>展开源码</summary><pre><code>${esc(code)}</code></pre></details><p class="meta">Arduino-ESP32 3.3.7 编译通过，未接实物测试。</p>`;
 }
-export function buildScenes({page,read,esc,items}) {
+export function buildScenes({page,read,esc,items,repo}) {
   const cards=[...scenes,...items.map(i=>({...i,tags:i.id==='gray-pair'?['desk','phone']:['desk']}))];
   const card=s=>`<a class="fieldcard" href="${path(s.id)}"><small>${groups[s.tags[0]][0]}　·　${s.people?s.people+'　·　'+s.time+' 分钟':s.time}</small><strong>${s.title}</strong><span>${s.note}</span><b>${s.tool?'打开即玩':s.wire?'附接线和程序':s.app?'含 ForAI 拍法':s.tag||'手机相机'} ↗</b></a>`;
   for(const id of ['',...activities,...equipment]) {
@@ -80,7 +87,7 @@ export function buildScenes({page,read,esc,items}) {
       <p><b>准备好</b>　${s.kit}</p>
       ${s.app?`<div class="notice"><b>iPhone · ForAI 相机</b><p>${s.app}</p><small>按 1.8 项目版本说明。只拍目标，录音先征得同意。分享前检查画面、声音、定位和备注。</small></div>`:''}
       ${s.wire?hardware(s,read,esc):''}<h2>怎么做</h2><ol>${s.steps.map(t=>`<li>${t}</li>`).join('')}</ol>
-      ${s.tool?game(s):''}${sheet(s)}<h2>怎么算</h2><p class="meta">以下数字仅为演算示例。</p><p>${s.readout}</p>
+      ${s.tool?game(s):''}${sheet(s,repo)}<h2>怎么算</h2><p class="meta">以下数字仅为演算示例。</p><p>${s.readout}</p>
       <h2>能归因给什么？</h2><p>${s.limit}</p><h2>再换一个条件</h2><p>${s.next}</p>
       <p>原理参考　<a href="${url.startsWith('https:')?url:'https://en.wikipedia.org/wiki/'+url}">${label} ↗</a>。轮次与对照为本站建议。</p>
       <hr><h2>同一场景，还能试试</h2>${related.map(i=>`<p><a href="${path(i.id)}">${i.title}</a></p>`).join('')}</article>`);

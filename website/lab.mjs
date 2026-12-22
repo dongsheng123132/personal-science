@@ -17,7 +17,7 @@ const comparison = `<fieldset class="gray-test">
   <details><summary>查看色值</summary>两块中央方块都指定为 #888888。背景分别为 #222222 和 #eeeeee，统一后均为 #bbbbbb。</details>
 </fieldset>`;
 
-export function buildLab({page,read,markdown,esc}) {
+export function buildLab({page,read,markdown,esc,repo}) {
   const items = topics.map(([id,tag,note])=>{
     const src=`website/lab/${id}.md`;
     const text=read(src);
@@ -26,7 +26,7 @@ export function buildLab({page,read,markdown,esc}) {
     return {id,tag,note,src,text,title,time};
   });
   const link=i=>`<a href="/lab/${i.id}/">${esc(i.title)}</a>`;
-  buildScenes({page,read,esc,items});
+  buildScenes({page,read,esc,items,repo});
   items.forEach((i,n)=>{
     const body=markdown(i.text,i.src);
     const rows=i.text.split('### 原始记录')[1].split('## AI')[0].trim().split('\n');
