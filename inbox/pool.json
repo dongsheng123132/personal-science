@@ -1,33 +1,34 @@
 {
- "updated_at": "2026-12-14T09:59:07+00:00",
+ "updated_at": "2026-12-22T03:19:46+00:00",
  "count": 150,
  "items": [
   {
-   "id": "308731dfa5fb",
+   "id": "ba46d7490930",
    "source": "hackaday",
-   "title": "ESP32 Helps Keep IKEA Air Quality Monitor on Track",
-   "url": "https://hackaday.com/2026/12/13/esp32-helps-keep-ikea-air-quality-monitor-on-track",
-   "published": "2026-12-13",
-   "summary": "The IKEA ALPSTUGA is an affordable environmental monitor that can detect the current temperature, humidity, and carbon dioxide levels in the room. It can even count particles in the air, …read more",
+   "title": "Making an Electron Source for your DIY Electron Microscope",
+   "url": "https://hackaday.com/2026/12/19/making-an-electron-source-for-your-diy-electron-microscope",
+   "published": "2026-12-19",
+   "summary": "Fundamentally, an electron microscope is a simple device, requiring just a vacuum, a source of electrons, and a sensor for the electrons after they have interacted with the sample. The …read more",
    "meta": {
-    "query": "air quality"
+    "query": "microscope"
    },
    "targeted": true,
-   "score": 97,
+   "score": 100,
    "why": "",
    "obj_hits": [
-    "air quality",
-    "temperature",
-    "humidity"
+    "microscope",
+    "sensor"
    ],
-   "per_hits": [],
+   "per_hits": [
+    "diy"
+   ],
    "modern_hits": [
-    "esp32"
+    "sensor"
    ],
    "hits": [
-    "air quality",
-    "temperature",
-    "humidity"
+    "microscope",
+    "sensor",
+    "diy"
    ],
    "title_signal": true
   },
@@ -189,6 +190,35 @@
    "title_signal": false
   },
   {
+   "id": "308731dfa5fb",
+   "source": "hackaday",
+   "title": "ESP32 Helps Keep IKEA Air Quality Monitor on Track",
+   "url": "https://hackaday.com/2026/12/13/esp32-helps-keep-ikea-air-quality-monitor-on-track",
+   "published": "2026-12-13",
+   "summary": "The IKEA ALPSTUGA is an affordable environmental monitor that can detect the current temperature, humidity, and carbon dioxide levels in the room. It can even count particles in the air, …read more",
+   "meta": {
+    "query": "air quality"
+   },
+   "targeted": true,
+   "score": 93,
+   "why": "",
+   "obj_hits": [
+    "air quality",
+    "temperature",
+    "humidity"
+   ],
+   "per_hits": [],
+   "modern_hits": [
+    "esp32"
+   ],
+   "hits": [
+    "air quality",
+    "temperature",
+    "humidity"
+   ],
+   "title_signal": true
+  },
+  {
    "id": "2bed04fd5894",
    "source": "classic",
    "title": "迈克尔逊-莫雷实验（1887）",
@@ -288,6 +318,64 @@
    "title_signal": true
   },
   {
+   "id": "350c03930595",
+   "source": "hackaday",
+   "title": "3D Printing the FDM Version of Wax Audio Cylinders",
+   "url": "https://hackaday.com/2026/12/21/3d-printing-the-fdm-version-of-wax-audio-cylinders",
+   "published": "2026-12-21",
+   "summary": "Before the era of flat disc shellac and vinyl records, the go-to format for audio recording and playback involved phonograph cylinders, as invented by [Thomas Edison] in the late 19th …read more",
+   "meta": {
+    "query": "air quality"
+   },
+   "targeted": true,
+   "score": 91,
+   "why": "",
+   "obj_hits": [
+    "ph "
+   ],
+   "per_hits": [
+    "3d print"
+   ],
+   "modern_hits": [
+    "3d print"
+   ],
+   "hits": [
+    "ph ",
+    "3d print",
+    "3d print"
+   ],
+   "title_signal": true
+  },
+  {
+   "id": "c090e0783de0",
+   "source": "hackaday",
+   "title": "Camera Lens Changes Shape to Adjust Focus",
+   "url": "https://hackaday.com/2026/12/20/camera-lens-changes-shape-to-adjust-focus",
+   "published": "2026-12-20",
+   "summary": "The human eye is a remarkable piece of optical equipment, accomplishing with two organic lenses what generally takes a camera lens four or more precision-made elements to achieve. A healthy …read more",
+   "meta": {
+    "query": "sensor"
+   },
+   "targeted": true,
+   "score": 91,
+   "why": "",
+   "obj_hits": [
+    "camera"
+   ],
+   "per_hits": [
+    "made"
+   ],
+   "modern_hits": [
+    "camera"
+   ],
+   "hits": [
+    "camera",
+    "made",
+    "camera"
+   ],
+   "title_signal": true
+  },
+  {
    "id": "5709284f87cd",
    "source": "hackaday",
    "title": "AstroNav Puts RP2350 in the Nose of a Rocket",
@@ -315,35 +403,6 @@
     "camera"
    ],
    "title_signal": false
-  },
-  {
-   "id": "e5540e21d5e5",
-   "source": "hackaday",
-   "title": "Making CO₂ Sensors Fail Visibly, Not Silently",
-   "url": "https://hackaday.com/2026/11/14/making-co%e2%82%82-sensors-fail-visibly-not-silently",
-   "published": "2026-11-14",
-   "summary": "CO₂ buildup in a living area can be a serious problem, and a sensor that fails quietly cannot be relied upon. [William Collis] addressed this important issue by creating CO₂ monitors …read more",
-   "meta": {
-    "query": "sensor"
-   },
-   "targeted": true,
-   "score": 91,
-   "why": "",
-   "obj_hits": [
-    "sensor"
-   ],
-   "per_hits": [
-    "build"
-   ],
-   "modern_hits": [
-    "sensor"
-   ],
-   "hits": [
-    "sensor",
-    "build",
-    "sensor"
-   ],
-   "title_signal": true
   },
   {
    "id": "fc201e2e94a3",
@@ -465,6 +524,58 @@
    "title_signal": true
   },
   {
+   "id": "a5c195573cb4",
+   "source": "hackaday",
+   "title": "Teardown of a TDS Water Quality Meter",
+   "url": "https://hackaday.com/2026/12/20/teardown-of-a-tds-water-quality-meter",
+   "published": "2026-12-20",
+   "summary": "Recently [electronupdate] came across a delightfully cheap water quality meter on a popular online retailer’s website and figured that it’d make for a nice teardown and analysis video. Total Dissolved …read more",
+   "meta": {
+    "query": "water quality"
+   },
+   "targeted": true,
+   "score": 88,
+   "why": "",
+   "obj_hits": [
+    "water quality"
+   ],
+   "per_hits": [
+    "cheap"
+   ],
+   "modern_hits": [],
+   "hits": [
+    "water quality",
+    "cheap"
+   ],
+   "title_signal": true
+  },
+  {
+   "id": "9fe6b83938fb",
+   "source": "hackaday",
+   "title": "The Best Paper For Toner Transfer",
+   "url": "https://hackaday.com/2026/12/16/the-best-paper-for-toner-transfer",
+   "published": "2026-12-16",
+   "summary": "We’ve all no doubt heard of toner transfer as a means to make PCBs, in which an overprinted laser print is heated over a piece of PCB material, causing the …read more",
+   "meta": {
+    "query": "water quality"
+   },
+   "targeted": true,
+   "score": 87,
+   "why": "",
+   "obj_hits": [
+    "laser"
+   ],
+   "per_hits": [],
+   "modern_hits": [
+    "laser"
+   ],
+   "hits": [
+    "laser",
+    "laser"
+   ],
+   "title_signal": false
+  },
+  {
    "id": "c73d940a7ed8",
    "source": "hackaday",
    "title": "New Project Brings Nifty Features to SteamVR Lighthouse Trackers",
@@ -518,32 +629,6 @@
     "3d print"
    ],
    "title_signal": true
-  },
-  {
-   "id": "484322c2ccd5",
-   "source": "hackaday",
-   "title": "LiDAR Glasses For the Visually Impaired",
-   "url": "https://hackaday.com/2026/11/21/lidar-glasses-for-the-visually-impaired",
-   "published": "2026-11-21",
-   "summary": "The human brain has a fairly remarkable ability to take any sensory input and convert it into another type. Most notably, those with vision impairments can use systems that produce …read more",
-   "meta": {
-    "query": "sensor"
-   },
-   "targeted": true,
-   "score": 87,
-   "why": "",
-   "obj_hits": [
-    "sensor"
-   ],
-   "per_hits": [],
-   "modern_hits": [
-    "sensor"
-   ],
-   "hits": [
-    "sensor",
-    "sensor"
-   ],
-   "title_signal": false
   },
   {
    "id": "7163ac279e60",
@@ -630,32 +715,6 @@
    "title_signal": false
   },
   {
-   "id": "1e800ac3d6c6",
-   "source": "wikipedia",
-   "title": "计算物理学",
-   "url": "https://zh.wikipedia.org/wiki/%E8%AE%A1%E7%AE%97%E7%89%A9%E7%90%86%E5%AD%A6",
-   "published": "",
-   "summary": "計算物理學（英語：Computational physics）是研究如何使用數值方法分析可以量化的物理学問題的学科。 历史上，计算物理学是计算机的第一项应用；目前计算物理学被视为计算科学的分支。 计算物理有时也被视为理论物理的分支学科或子问题，但也有人认为计算物理与理论物理与实验物理联系紧密，又相对独立，是物理学第三大分支。",
-   "meta": {
-    "site": "zh.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 86,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [
-    "physics",
-    "实验"
-   ],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [
-    "physics",
-    "实验"
-   ],
-   "title_signal": false
-  },
-  {
    "id": "2aaa7d3b0145",
    "source": "wikipedia",
    "title": "自然科学",
@@ -678,6 +737,32 @@
    "hits": [
     "实验",
     "测量"
+   ],
+   "title_signal": false
+  },
+  {
+   "id": "1e800ac3d6c6",
+   "source": "wikipedia",
+   "title": "计算物理学",
+   "url": "https://zh.wikipedia.org/wiki/%E8%AE%A1%E7%AE%97%E7%89%A9%E7%90%86%E5%AD%A6",
+   "published": "",
+   "summary": "計算物理學（英語：Computational physics）是研究如何使用數值方法分析可以量化的物理学問題的学科。 历史上，计算物理学是计算机的第一项应用；目前计算物理学被视为计算科学的分支。 计算物理有时也被视为理论物理的分支学科或子问题，但也有人认为计算物理与理论物理与实验物理联系紧密，又相对独立，是物理学第三大分支。",
+   "meta": {
+    "site": "zh.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 86,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [
+    "physics",
+    "实验"
+   ],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [
+    "physics",
+    "实验"
    ],
    "title_signal": false
   },
@@ -760,48 +845,74 @@
    "title_signal": false
   },
   {
-   "id": "daa6f7cbd4c1",
+   "id": "3919a0dd8095",
    "source": "hackaday",
-   "title": "Roman Space Telescope Opens Eyes, Starts New Era",
-   "url": "https://hackaday.com/2026/12/10/roman-space-telescope-opens-eyes-starts-new-era",
-   "published": "2026-12-10",
-   "summary": "On Monday NASA released the first images taken by the Nancy Grace Roman Space Telescope, the space agency’s latest deep-space observatory. Even though the telescope technically hasn’t finished its commissioning …read more",
+   "title": "LoRA Module? How about NoRA — MeshCore on the LibreSDR",
+   "url": "https://hackaday.com/2026/12/21/lora-module-how-about-nora-meshcore-on-the-libresdr",
+   "published": "2026-12-21",
+   "summary": "Mesh networks are great, and LoRA is a great vehicle for them. Usually that means adding a dedicated LoRa radio to your project, but [KD2NFC] had other ideas, he’s using …read more",
    "meta": {
-    "query": "telescope"
+    "query": "calibration"
    },
    "targeted": true,
    "score": 84,
    "why": "",
    "obj_hits": [
-    "telescope"
+    "radio"
    ],
    "per_hits": [],
    "modern_hits": [],
    "hits": [
-    "telescope"
+    "radio"
    ],
-   "title_signal": true
+   "title_signal": false
   },
   {
-   "id": "8c0049d9ca85",
+   "id": "367bdad6b387",
    "source": "hackaday",
-   "title": "Single Atom Nuclear Magnetic Resonance With a Local Probe",
-   "url": "https://hackaday.com/2026/12/07/single-atom-nuclear-magnetic-resonance-with-a-local-probe",
-   "published": "2026-12-07",
-   "summary": "Sensing and manipulating the nuclear spins of atoms has been done for decades now, mostly through techniques like nuclear magnetic resonance which underlie the very commonly used (nuclear) magnetic resonance …read more",
+   "title": "This Week In Security: MediaTek Wi-Fi, Dirty Wrap, NemesIIS Fallout, AI Hulud",
+   "url": "https://hackaday.com/2026/12/18/this-week-in-security-mediatek-wi-fi-dirty-wrap-nemesiis-fallout-ai-hulud",
+   "published": "2026-12-18",
+   "summary": "If you have a router running stock firmware with a MediaTek Wi-Fi chipset, there’s a decent chance anyone in radio range can join your network without the password. [Mohammed al-Ramadany] …read more",
    "meta": {
-    "query": "microscope"
+    "query": "air quality"
    },
    "targeted": true,
    "score": 84,
    "why": "",
    "obj_hits": [
-    "magnet"
+    "radio"
    ],
    "per_hits": [],
    "modern_hits": [],
    "hits": [
-    "magnet"
+    "radio"
+   ],
+   "title_signal": false
+  },
+  {
+   "id": "63f910f637f8",
+   "source": "hackaday",
+   "title": "Cheap Hotplate Gets Brain Transplant, New Enclosure",
+   "url": "https://hackaday.com/2026/12/14/cheap-hotplate-gets-brain-transplant-new-enclosure",
+   "published": "2026-12-14",
+   "summary": "There’s no shortage of cheap hot plates on Amazon and AliExpress, and for the price, they’re handy enough tools to have around for basic reflowing tasks or to quickly strip …read more",
+   "meta": {
+    "query": "DIY lab"
+   },
+   "targeted": true,
+   "score": 84,
+   "why": "",
+   "obj_hits": [
+    "plant"
+   ],
+   "per_hits": [
+    "cheap"
+   ],
+   "modern_hits": [],
+   "hits": [
+    "plant",
+    "cheap"
    ],
    "title_signal": true
   },
@@ -879,32 +990,6 @@
    "hits": [
     "camera",
     "camera"
-   ],
-   "title_signal": false
-  },
-  {
-   "id": "5b518652fb9f",
-   "source": "hackaday",
-   "title": "Handheld Motor Cancels Out Every Twist and Turn",
-   "url": "https://hackaday.com/2026/11/18/handheld-motor-cancels-out-every-twist-and-turn",
-   "published": "2026-11-18",
-   "summary": "It’s one thing to know that input from a motion sensor can steer a motor. It’s another to see and feel the two cancelling out the other in real-time, right …read more",
-   "meta": {
-    "query": "DIY lab"
-   },
-   "targeted": true,
-   "score": 83,
-   "why": "",
-   "obj_hits": [
-    "sensor"
-   ],
-   "per_hits": [],
-   "modern_hits": [
-    "sensor"
-   ],
-   "hits": [
-    "sensor",
-    "sensor"
    ],
    "title_signal": false
   },
@@ -1029,6 +1114,31 @@
    "title_signal": false
   },
   {
+   "id": "49b2bdfc82ec",
+   "source": "hackaday",
+   "title": "A Private, Self-Hosted 5G Network On Consumer Hardware",
+   "url": "https://hackaday.com/2026/12/19/a-private-self-hosted-5g-network-on-consumer-hardware",
+   "published": "2026-12-19",
+   "summary": "Over the last few decades, cellular networks have allowed a large percentage of humanity to have always-on access to the world’s information. Generally, these networks are built and run by …read more",
+   "meta": {
+    "query": "sensor"
+   },
+   "targeted": true,
+   "score": 82,
+   "why": "",
+   "obj_hits": [],
+   "per_hits": [
+    "built",
+    "self"
+   ],
+   "modern_hits": [],
+   "hits": [
+    "built",
+    "self"
+   ],
+   "title_signal": true
+  },
+  {
    "id": "f501286a5c58",
    "source": "hackaday",
    "title": "Building a Self-Contained Paperclip-Weight Flying Robot",
@@ -1076,6 +1186,75 @@
    "hits": [
     "build",
     "esp32"
+   ],
+   "title_signal": true
+  },
+  {
+   "id": "00d2bb02cf48",
+   "source": "hackaday",
+   "title": "Metallurgical Microscope with Auto Stage for Gigapixel Images",
+   "url": "https://hackaday.com/2026/12/14/metallurgical-microscope-with-auto-stage-for-gigapixel-images",
+   "published": "2026-12-14",
+   "summary": "We’ve seen quite a few IC die shots from [electronupdate], with now the exact microscope setup that he uses to create those shots covered in great detail in a new …read more",
+   "meta": {
+    "query": "microscope"
+   },
+   "targeted": true,
+   "score": 80,
+   "why": "",
+   "obj_hits": [
+    "microscope"
+   ],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [
+    "microscope"
+   ],
+   "title_signal": true
+  },
+  {
+   "id": "daa6f7cbd4c1",
+   "source": "hackaday",
+   "title": "Roman Space Telescope Opens Eyes, Starts New Era",
+   "url": "https://hackaday.com/2026/12/10/roman-space-telescope-opens-eyes-starts-new-era",
+   "published": "2026-12-10",
+   "summary": "On Monday NASA released the first images taken by the Nancy Grace Roman Space Telescope, the space agency’s latest deep-space observatory. Even though the telescope technically hasn’t finished its commissioning …read more",
+   "meta": {
+    "query": "telescope"
+   },
+   "targeted": true,
+   "score": 80,
+   "why": "",
+   "obj_hits": [
+    "telescope"
+   ],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [
+    "telescope"
+   ],
+   "title_signal": true
+  },
+  {
+   "id": "8c0049d9ca85",
+   "source": "hackaday",
+   "title": "Single Atom Nuclear Magnetic Resonance With a Local Probe",
+   "url": "https://hackaday.com/2026/12/07/single-atom-nuclear-magnetic-resonance-with-a-local-probe",
+   "published": "2026-12-07",
+   "summary": "Sensing and manipulating the nuclear spins of atoms has been done for decades now, mostly through techniques like nuclear magnetic resonance which underlie the very commonly used (nuclear) magnetic resonance …read more",
+   "meta": {
+    "query": "microscope"
+   },
+   "targeted": true,
+   "score": 80,
+   "why": "",
+   "obj_hits": [
+    "magnet"
+   ],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [
+    "magnet"
    ],
    "title_signal": true
   },
@@ -1147,29 +1326,6 @@
     "weather"
    ],
    "title_signal": true
-  },
-  {
-   "id": "cdab6f91c559",
-   "source": "hackaday",
-   "title": "Binocular Chair Lets You Stargaze in Comfort",
-   "url": "https://hackaday.com/2026/11/16/binocular-chair-lets-you-stargaze-in-comfort",
-   "published": "2026-11-16",
-   "summary": "Telescopes are great, but sometimes binoculars are the right tool for stargazing. Holding them in front of your face for a long night of observation can get onerous though, so …read more",
-   "meta": {
-    "query": "telescope"
-   },
-   "targeted": true,
-   "score": 80,
-   "why": "",
-   "obj_hits": [
-    "telescope"
-   ],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [
-    "telescope"
-   ],
-   "title_signal": false
   },
   {
    "id": "9094207ea8eb",
@@ -1435,14 +1591,83 @@
    "title_signal": false
   },
   {
-   "id": "5c29d26a4b48",
+   "id": "4abd3fe40c20",
    "source": "hackaday",
-   "title": "Careful Cuts Hack the SwitchBot Dashboard",
-   "url": "https://hackaday.com/2026/12/08/careful-cuts-hack-the-switchbot-dashboard",
-   "published": "2026-12-08",
-   "summary": "The SwitchBot Home Dashboard is a simple and relatively affordable way to get pertinent information up on a 7.5 inch electronic paper display. But like so many gadgets these days …read more",
+   "title": "Building the Smallest 3D-Printed Seven-Segment Display",
+   "url": "https://hackaday.com/2026/12/21/building-the-smallest-3d-printed-seven-segment-display",
+   "published": "2026-12-21",
+   "summary": "A seven-segment LED display is one of the simplest ways to add a numerical display to a project. Still, it has a few disadvantages, a constant power draw and limited …read more",
    "meta": {
-    "query": "DIY lab"
+    "query": "sensor"
+   },
+   "targeted": true,
+   "score": 78,
+   "why": "",
+   "obj_hits": [],
+   "per_hits": [
+    "build"
+   ],
+   "modern_hits": [],
+   "hits": [
+    "build"
+   ],
+   "title_signal": true
+  },
+  {
+   "id": "1c4de4fa9ef6",
+   "source": "hackaday",
+   "title": "Line Follower Uses Reinforcement Learning",
+   "url": "https://hackaday.com/2026/12/18/line-follower-uses-reinforcement-learning",
+   "published": "2026-12-18",
+   "summary": "Line followers have been a popular project since the analog electronics days, through now in the digital era microcontrollers have largely taken the job over. Recently, [PeithonKing] set about building …read more",
+   "meta": {
+    "query": "sensor"
+   },
+   "targeted": true,
+   "score": 78,
+   "why": "",
+   "obj_hits": [],
+   "per_hits": [
+    "build"
+   ],
+   "modern_hits": [],
+   "hits": [
+    "build"
+   ],
+   "title_signal": false
+  },
+  {
+   "id": "1735b08f4a68",
+   "source": "hackaday",
+   "title": "Random Bits From Nuclear Decay Made Publicly Available",
+   "url": "https://hackaday.com/2026/12/17/random-bits-from-nuclear-decay-made-publicly-available",
+   "published": "2026-12-17",
+   "summary": "There are plenty of ways to get pseudo-random numbers out of your computer. If you want something truly random, though, you probably want to go ahead and rely on some …read more",
+   "meta": {
+    "query": "geiger counter"
+   },
+   "targeted": true,
+   "score": 78,
+   "why": "",
+   "obj_hits": [],
+   "per_hits": [
+    "made"
+   ],
+   "modern_hits": [],
+   "hits": [
+    "made"
+   ],
+   "title_signal": true
+  },
+  {
+   "id": "9f0325c1811b",
+   "source": "hackaday",
+   "title": "An Automated Wildfire Defense System",
+   "url": "https://hackaday.com/2026/12/17/an-automated-wildfire-defense-system",
+   "published": "2026-12-17",
+   "summary": "Wildfires are a difficult problem for homeowners in certain areas, particularly in the hotter, drier parts of Australia. Often, it’s desirable to try and defend a home to some degree, …read more",
+   "meta": {
+    "query": "sensor"
    },
    "targeted": true,
    "score": 78,
@@ -1791,12 +2016,12 @@
    "title_signal": false
   },
   {
-   "id": "5147d7c8f6d0",
+   "id": "aae5697d6b0f",
    "source": "wikipedia",
-   "title": "罗森汉恩实验",
-   "url": "https://zh.wikipedia.org/wiki/%E7%BD%97%E6%A3%AE%E6%B1%89%E6%81%A9%E5%AE%9E%E9%AA%8C",
+   "title": "辉格史",
+   "url": "https://zh.wikipedia.org/wiki/%E8%BE%89%E6%A0%BC%E5%8F%B2",
    "published": "",
-   "summary": "罗森汉恩实验（Rosenhan Experiment）是1973年美国心理学家大卫·罗森汉恩关于检验美国精神病患鉴定标准的一项著名实验，并当年发布在《科学》杂志上。这项研究被认为是对精神病患鉴定标准的重要批判。",
+   "summary": "辉格史（英語：Whig history），亦称辉格史学，是历史学的一个流派。该学派认为人类文明不可逆转地从落后向先进、从愚昧到开蒙，将历史呈现为从压迫和不明的过去走向「辉煌的现在」的旅程。这个学派得名源自辉格党（Whig），辉格党是目前英国自由党的前身。辉格党得益于1688年光荣革命带来的政治变化，它于1714年之后长期支配英国政治。辉格史学派的历史学家对历史的解释往往从今天的角度出发，来判断历史事件的价值。在科学史中，这个术语也常用来表示研究得出当今科学观点的「成功的」理论与实验的史学史派别。",
    "meta": {
     "site": "zh.wikipedia.org"
    },
@@ -1812,7 +2037,7 @@
    "hits": [
     "实验"
    ],
-   "title_signal": true
+   "title_signal": false
   },
   {
    "id": "3548437df952",
@@ -1911,6 +2136,30 @@
    "title_signal": false
   },
   {
+   "id": "5147d7c8f6d0",
+   "source": "wikipedia",
+   "title": "罗森汉恩实验",
+   "url": "https://zh.wikipedia.org/wiki/%E7%BD%97%E6%A3%AE%E6%B1%89%E6%81%A9%E5%AE%9E%E9%AA%8C",
+   "published": "",
+   "summary": "罗森汉恩实验（Rosenhan Experiment）是1973年美国心理学家大卫·罗森汉恩关于检验美国精神病患鉴定标准的一项著名实验，并当年发布在《科学》杂志上。这项研究被认为是对精神病患鉴定标准的重要批判。",
+   "meta": {
+    "site": "zh.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 76,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [
+    "实验"
+   ],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [
+    "实验"
+   ],
+   "title_signal": true
+  },
+  {
    "id": "757b5ba04fda",
    "source": "wikipedia",
    "title": "Standing wave",
@@ -1959,12 +2208,12 @@
    "title_signal": false
   },
   {
-   "id": "d9b96a577ba3",
+   "id": "bb1408b8b499",
    "source": "wikipedia",
-   "title": "Double-slit experiment",
-   "url": "https://en.wikipedia.org/wiki/Double-slit_experiment",
+   "title": "Bohr–Einstein debates",
+   "url": "https://en.wikipedia.org/wiki/Bohr%E2%80%93Einstein_debates",
    "published": "",
-   "summary": "In modern physics, the double-slit experiment demonstrates that light and matter can exhibit behavior associated with both classical particles and classical waves. This type of experiment was first described by Thomas Young in 1801 when making his case for the wave behavior of visible light. In 1927, Davisson and Germer and, independently, George Paget Thomson and his research student Alexander R",
+   "summary": "The Bohr–Einstein debates were a series of public disputes about quantum mechanics between Albert Einstein and Niels Bohr. Their debates are remembered because of their importance to the philosophy of science, insofar as the disagreements—and the outcome of Bohr's version of quantum mechanics becoming the prevalent view—form the root of the modern understanding of physics. Most of Bohr's version o",
    "meta": {
     "site": "en.wikipedia.org"
    },
@@ -1989,6 +2238,30 @@
    "url": "https://en.wikipedia.org/wiki/Goldhaber_experiment",
    "published": "",
    "summary": "The Goldhaber experiment, also known as the Goldhaber–Grodzins–Sunyar experiment, was a particle physics experiment conducted in 1957 at Brookhaven National Laboratory by Maurice Goldhaber, Lee Grodzins, and Andrew Sunyar. It was the first experiment to measure the helicity of the neutrino. The helicity or \"handedness\" of a particle is the projection of its spin along its direction of motion, with",
+   "meta": {
+    "site": "en.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 76,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [
+    "physics"
+   ],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [
+    "physics"
+   ],
+   "title_signal": false
+  },
+  {
+   "id": "d9b96a577ba3",
+   "source": "wikipedia",
+   "title": "Double-slit experiment",
+   "url": "https://en.wikipedia.org/wiki/Double-slit_experiment",
+   "published": "",
+   "summary": "In modern physics, the double-slit experiment demonstrates that light and matter can exhibit behavior associated with both classical particles and classical waves. This type of experiment was first described by Thomas Young in 1801 when making his case for the wave behavior of visible light. In 1927, Davisson and Germer and, independently, George Paget Thomson and his research student Alexander R",
    "meta": {
     "site": "en.wikipedia.org"
    },
@@ -2123,30 +2396,6 @@
    "modern_hits": [],
    "hits": [
     "实验"
-   ],
-   "title_signal": false
-  },
-  {
-   "id": "bb1408b8b499",
-   "source": "wikipedia",
-   "title": "Bohr–Einstein debates",
-   "url": "https://en.wikipedia.org/wiki/Bohr%E2%80%93Einstein_debates",
-   "published": "",
-   "summary": "The Bohr–Einstein debates were a series of public disputes about quantum mechanics between Albert Einstein and Niels Bohr. Their debates are remembered because of their importance to the philosophy of science, insofar as the disagreements—and the outcome of Bohr's version of quantum mechanics becoming the prevalent view—form the root of the modern understanding of physics. Most of Bohr's version o",
-   "meta": {
-    "site": "en.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 76,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [
-    "physics"
-   ],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [
-    "physics"
    ],
    "title_signal": false
   },
@@ -2295,6 +2544,120 @@
    "title_signal": false
   },
   {
+   "id": "bf19f30be5a1",
+   "source": "hackaday",
+   "title": "Hobbyist-Level 3D Scanning and the Curse of Learning Curves",
+   "url": "https://hackaday.com/2026/12/21/hobbyist-level-3d-scanning-and-the-curse-of-learning-curves",
+   "published": "2026-12-21",
+   "summary": "When we had previously left off, we had just taken an initial gander at 3D scanning within a hobbyist budget – being about $1,500 – with the photogrammetry 3D scanning …read more",
+   "meta": {
+    "query": "sensor"
+   },
+   "targeted": true,
+   "score": 74,
+   "why": "",
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
+   "id": "7b49ae18145e",
+   "source": "hackaday",
+   "title": "Sharing Your Music With the World Silently",
+   "url": "https://hackaday.com/2026/12/21/sharing-your-music-with-the-world-silently",
+   "published": "2026-12-21",
+   "summary": "We get it. You like your music. You want everyone to hear how awesome it is. But walking around with your boombox blaring on a train or in an airport …read more",
+   "meta": {
+    "query": "sensor"
+   },
+   "targeted": true,
+   "score": 74,
+   "why": "",
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
+   "id": "9c0b764686eb",
+   "source": "hackaday",
+   "title": "Hackaday Links: December 20, 2026",
+   "url": "https://hackaday.com/2026/12/20/hackaday-links-december-20-2026",
+   "published": "2026-12-20",
+   "summary": "While not a fun way to start off this week’s roundup post, it does seem important enough to lead with the news that Black & Decker has announced a recall …read more",
+   "meta": {
+    "query": "weather station"
+   },
+   "targeted": true,
+   "score": 74,
+   "why": "",
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
+   "id": "6b1afe7917e7",
+   "source": "hackaday",
+   "title": "A Bluetooth Bridge For Google Stadia Controllers",
+   "url": "https://hackaday.com/2026/12/17/a-bluetooth-bridge-for-google-stadia-controllers",
+   "published": "2026-12-17",
+   "summary": "Google is notorious for bailing on products which aren’t performing they way they hoped, so the news that they would be shuttering their Stadia game streaming service back in 2023 …read more",
+   "meta": {
+    "query": "air quality"
+   },
+   "targeted": true,
+   "score": 74,
+   "why": "",
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
+   "id": "30ef0f7cafe2",
+   "source": "hackaday",
+   "title": "Ultrasound-Based Continuous Heart-Rate Monitoring on a Wrist-Worn Device",
+   "url": "https://hackaday.com/2026/12/16/ultrasound-based-continuous-heart-rate-monitoring-on-a-wrist-worn-device",
+   "published": "2026-12-16",
+   "summary": "Generally heart-rate monitoring on wrist-mounted devices including smart watches is done optically, but in a 2025 paper by [Marco Giordiano] et al. they describe using ultrasound for this purpose instead. …read more",
+   "meta": {
+    "query": "sensor"
+   },
+   "targeted": true,
+   "score": 74,
+   "why": "",
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
+   "id": "bc28fb2b7402",
+   "source": "hackaday",
+   "title": "Better Firmware For Your Chinese Scopemeter",
+   "url": "https://hackaday.com/2026/12/15/better-firmware-for-your-chinese-scopemeter",
+   "published": "2026-12-15",
+   "summary": "The appeal of Chinese instruments generally lies in their price, but it’s fair to say that sometimes the experience can be a little compromised by a lack of refinement. The …read more",
+   "meta": {
+    "query": "oscilloscope"
+   },
+   "targeted": true,
+   "score": 74,
+   "why": "",
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
    "id": "dc2fb8e35150",
    "source": "hackaday",
    "title": "RP2040 Fills in For Webcam",
@@ -2371,6 +2734,29 @@
    "title_signal": false
   },
   {
+   "id": "5c29d26a4b48",
+   "source": "hackaday",
+   "title": "Careful Cuts Hack the SwitchBot Dashboard",
+   "url": "https://hackaday.com/2026/12/08/careful-cuts-hack-the-switchbot-dashboard",
+   "published": "2026-12-08",
+   "summary": "The SwitchBot Home Dashboard is a simple and relatively affordable way to get pertinent information up on a 7.5 inch electronic paper display. But like so many gadgets these days …read more",
+   "meta": {
+    "query": "DIY lab"
+   },
+   "targeted": true,
+   "score": 74,
+   "why": "",
+   "obj_hits": [],
+   "per_hits": [
+    "home"
+   ],
+   "modern_hits": [],
+   "hits": [
+    "home"
+   ],
+   "title_signal": false
+  },
+  {
    "id": "a434d76d57c7",
    "source": "hackaday",
    "title": "Drone Tracks Scents With Silk Moth Antenna Detector",
@@ -2379,44 +2765,6 @@
    "summary": "Although insects do not have noses, they still possess a sense of smell using their antennae. A good example of this is found with everyone’s favorite flying insect: the humble …read more",
    "meta": {
     "query": "sensor"
-   },
-   "targeted": true,
-   "score": 74,
-   "why": "",
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
-   "id": "af1f91301361",
-   "source": "hackaday",
-   "title": "100 Years Of Public Research At CSIRO",
-   "url": "https://hackaday.com/2026/12/07/100-years-of-public-research-at-csiro",
-   "published": "2026-12-07",
-   "summary": "A surprising amount of the modern world has roots in one Australian government lab. The plastic banknotes in wallets around the world and the grainy TV pictures of the first …read more",
-   "meta": {
-    "query": "telescope"
-   },
-   "targeted": true,
-   "score": 74,
-   "why": "",
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
-   "id": "da107e874314",
-   "source": "hackaday",
-   "title": "Tabletop Arcade Flips For Vertical Shooters",
-   "url": "https://hackaday.com/2026/12/07/tabletop-arcade-flips-for-vertical-shooters",
-   "published": "2026-12-07",
-   "summary": "[ST] wrote in to let us know about [Davide Gatti]’s amazing Galagone arcade game emulator cabinet. See, playing retro arcade games has always had a showstopper problem: some games were …read more",
-   "meta": {
-    "query": "calibration"
    },
    "targeted": true,
    "score": 74,
@@ -2580,17 +2928,17 @@
    "title_signal": false
   },
   {
-   "id": "18901218705f",
+   "id": "af1f91301361",
    "source": "hackaday",
-   "title": "DIVINER: Occult Synth Firmware for the Cardputer",
-   "url": "https://hackaday.com/2026/11/14/diviner-occult-synth-firmware-for-the-cardputer",
-   "published": "2026-11-14",
-   "summary": "We see some strange software around these parts, but this is probably the strangest. DIVINER is a firmware for the M5 Cardputer, which is an interesting device in its own …read more",
+   "title": "100 Years Of Public Research At CSIRO",
+   "url": "https://hackaday.com/2026/12/07/100-years-of-public-research-at-csiro",
+   "published": "2026-12-07",
+   "summary": "A surprising amount of the modern world has roots in one Australian government lab. The plastic banknotes in wallets around the world and the grainy TV pictures of the first …read more",
    "meta": {
-    "query": "sensor"
+    "query": "telescope"
    },
    "targeted": true,
-   "score": 74,
+   "score": 70,
    "why": "",
    "obj_hits": [],
    "per_hits": [],
@@ -2599,26 +2947,22 @@
    "title_signal": false
   },
   {
-   "id": "1d1f037aac76",
+   "id": "da107e874314",
    "source": "hackaday",
-   "title": "ESP32 Drives MDA Display For Wireless Terminal",
-   "url": "https://hackaday.com/2026/11/21/esp32-drives-mda-display-for-wireless-terminal",
-   "published": "2026-11-21",
-   "summary": "Don’t you miss the days where you had to point a particle accelerator at your face for a full shift? Well, maybe not when we think of it that way, …read more",
+   "title": "Tabletop Arcade Flips For Vertical Shooters",
+   "url": "https://hackaday.com/2026/12/07/tabletop-arcade-flips-for-vertical-shooters",
+   "published": "2026-12-07",
+   "summary": "[ST] wrote in to let us know about [Davide Gatti]’s amazing Galagone arcade game emulator cabinet. See, playing retro arcade games has always had a showstopper problem: some games were …read more",
    "meta": {
-    "query": "oscilloscope"
+    "query": "calibration"
    },
    "targeted": true,
-   "score": 73,
+   "score": 70,
    "why": "",
    "obj_hits": [],
    "per_hits": [],
-   "modern_hits": [
-    "esp32"
-   ],
-   "hits": [
-    "esp32"
-   ],
+   "modern_hits": [],
+   "hits": [],
    "title_signal": false
   },
   {
@@ -2717,120 +3061,6 @@
    "title_signal": false
   },
   {
-   "id": "9e62bb8c46d3",
-   "source": "hackaday",
-   "title": "Serial: The Port That Won’t Die",
-   "url": "https://hackaday.com/2026/11/18/serial-the-port-that-wont-die",
-   "published": "2026-11-18",
-   "summary": "Computers have changed quite a bit over the last 60 years. Good luck plugging in an old MFM disk into your modern computer. Plugging in a parallel printer is difficult, …read more",
-   "meta": {
-    "query": "oscilloscope"
-   },
-   "targeted": true,
-   "score": 70,
-   "why": "",
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
-   "id": "97a6ae48cc4e",
-   "source": "hackaday",
-   "title": "How Hough Transforms Enable Computers to See",
-   "url": "https://hackaday.com/2026/11/18/how-hough-transforms-enable-computers-to-see",
-   "published": "2026-11-18",
-   "summary": "Although identifying what we can see with our eyes feels like the most natural thing in the world, the responsible cognitive processes running on our brain’s wetware are quite a …read more",
-   "meta": {
-    "query": "sensor"
-   },
-   "targeted": true,
-   "score": 70,
-   "why": "",
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
-   "id": "5fe9a6e86225",
-   "source": "hackaday",
-   "title": "Newer Rigol Scopes Get a Custom Linux Firmware",
-   "url": "https://hackaday.com/2026/11/17/newer-rigol-scopes-get-a-custom-linux-firmware",
-   "published": "2026-11-17",
-   "summary": "Electronics test equipment is a topic near and dear to many Hackaday readers. The average reader of this article is most likely within 50 feet of a multimeter, and it …read more",
-   "meta": {
-    "query": "oscilloscope"
-   },
-   "targeted": true,
-   "score": 70,
-   "why": "",
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
-   "id": "296b2306ff03",
-   "source": "hackaday",
-   "title": "Making an Affordable Two-Axis Solar Tracker",
-   "url": "https://hackaday.com/2026/11/17/making-an-affordable-two-axis-solar-tracker",
-   "published": "2026-11-17",
-   "summary": "Setting up a photovoltaic panel is simple, but you lose a lot of potential power if you merely bolt said panel into place. With a tracker the panel will instead …read more",
-   "meta": {
-    "query": "sensor"
-   },
-   "targeted": true,
-   "score": 70,
-   "why": "",
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
-   "id": "de6c2635fecd",
-   "source": "hackaday",
-   "title": "On-Demand Development Boards With Remote Access Methods",
-   "url": "https://hackaday.com/2026/11/16/on-demand-development-boards-with-remote-access-methods",
-   "published": "2026-11-16",
-   "summary": "In an increasingly digitally connected world, it can be easy to forget sometimes how much work still relies on specific pieces of hardware, especially in the field of hardware development. …read more",
-   "meta": {
-    "query": "oscilloscope"
-   },
-   "targeted": true,
-   "score": 70,
-   "why": "",
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
-   "id": "dc20ae75c7eb",
-   "source": "hackaday",
-   "title": "Can’t Get the Right Cassette Mechanism? Have a Go at Making Your Own!",
-   "url": "https://hackaday.com/2026/11/16/cant-get-the-right-cassette-mechanism-have-a-go-at-making-your-own",
-   "published": "2026-11-16",
-   "summary": "In the world of cassette tape enthusiasts, it’s an oft-repeated factoid that there is only one tape deck mechanism still being manufactured. The truth may be a tiny bit murky …read more",
-   "meta": {
-    "query": "sensor"
-   },
-   "targeted": true,
-   "score": 70,
-   "why": "",
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
    "id": "afdcf27e39ca",
    "source": "wikipedia",
    "title": "沙丘 (2021年電影)",
@@ -2909,6 +3139,26 @@
    "url": "https://zh.wikipedia.org/wiki/%E7%89%A9%E7%90%86%E5%AF%B9%E8%B1%A1",
    "published": "",
    "summary": "物理对象（英语：physical object）其范畴包括“物体”，但定义更广，指在时空中占据位置，且具有物理属性（如：质量、能量、动量、电荷、自旋等）的实体或现象。物理对象含盖所有符合物理定律的实体、场与能量形态，例如：光子、电子、电磁场、引力波、时空本身。 物理实体（physical entity）相当于物理对象，但其更強調“本体存在”（本体论）；物理对象则可以是一个抽象的物理系统（认识论）。例如：「理想气体」是一个研究的物理对象，但它不是一个真实的物理实体，因其在现实中不存在，是个简化后的模型。再如：在量子力学中，波函数也是我们研究的物理对象，但它本身可能不是一个物理实体，可能只是一个机率描述。 在物理学裡，物体（material object，object，body）被认定为独一的、聚集的一群物质；物体为宏观实体，具有明确边界、静止质量不为零的特征。例如，棒球可以被认为是一个物体；",
+   "meta": {
+    "site": "zh.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 66,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
+   "id": "9aa8dfe5a597",
+   "source": "wikipedia",
+   "title": "相对论",
+   "url": "https://zh.wikipedia.org/wiki/%E7%9B%B8%E5%AF%B9%E8%AE%BA",
+   "published": "",
+   "summary": "相對論（英語：Theory of relativity）是关于时空和引力的理论，主要由爱因斯坦创立，依其研究对象的不同可分为狭义相对论和广义相对论。相对论和量子力学的提出给物理学带来了革命性的变化，它们共同奠定了现代物理学的基础。相对论极大地改变了人类对宇宙和自然的“常识性”观念，提出了“同时的相对性”、“四维时空”、“弯曲时空”等全新的概念。不过近年来，人们对于物理理论的分类有了一种新的认识——以其理论是否是决定论的来划分经典与非经典的物理学，即“非古典的＝量子的”。在这个意义下，相对论仍然是一种经典的理论。 該理論取代了200年前主要由艾薩克·牛頓創立的力學理論，從而改變了20世紀的理論物理學和天文學，它引入的概念，包括時空、同時性之相對性、運動學、重力時間膨脹和勞侖茲收縮。在物理學領域，相對論改善了基本粒子的科學以及它們的基本相互作用，以及迎來核子時代。 另外，藉由相對論，物理宇宙學",
    "meta": {
     "site": "zh.wikipedia.org"
    },
@@ -3063,12 +3313,12 @@
    "title_signal": false
   },
   {
-   "id": "94f50f979098",
+   "id": "e7af2a5ae059",
    "source": "wikipedia",
-   "title": "冷战",
-   "url": "https://zh.wikipedia.org/wiki/%E5%86%B7%E6%88%98",
+   "title": "威斯康星大学麦迪逊分校",
+   "url": "https://zh.wikipedia.org/wiki/%E5%A8%81%E6%96%AF%E5%BA%B7%E6%98%9F%E5%A4%A7%E5%AD%A6%E9%BA%A6%E8%BF%AA%E9%80%8A%E5%88%86%E6%A0%A1",
    "published": "",
-   "summary": "冷戰（英語：Cold War，俄語：Холодная война）是指第二次世界大战后以美國為首的资本主义阵营及其盟國（西方陣營）與以蘇聯為首的社会主义阵营及其盟國（東歐集團）間长达近半世纪的政治經濟和区域军事對抗。 一般来说，冷战开始于1947年“杜鲁门主义”的提出，结束于1991年的蘇聯解體。在二戰結束後，原先對抗由德國、意大利、日本領導的軸心國的美國和蘇聯随即成為两个争夺世界意识形态和政治经济体制霸权的超級大國。因美蘇所持的大量核武器可以為对方帶來相互保證毀滅的能力，双方未正式开战，因此这段历史时期被称为冷战时期。在此期间，美苏关系的紧张程度和对抗的激烈程度也在不断变化，一些重大历史事件包括第二次國共內戰（1947年—1949年）、柏林封鎖（1948年—1949年）、朝鲜战争（1950年—1953年）、越南战争（1955年—1975年）、第二次中東戰爭（1956年）、古巴飛彈危機（1",
+   "summary": "威斯康星大学麦迪逊分校（英語：University of Wisconsin–Madison, 简称UW–Madison，UW，或Madison）是一所位于美国威斯康星州麦迪逊市的公立赠地研究型大学，也是威斯康星大学系统的旗舰校区。学校成立于1848年，与威斯康星州成为美国联邦的一部分为同一年。校区占地约378公顷，坐落于门多塔湖畔；此外，大学还在校区以南约6.4公里处拥有并运营着一个占地约486公顷的植物园。 威斯康星大学是美国大学协会的创始成员，也是“公立常春藤”之一，被归类为R1级研究型大学。威斯康星大学是“威斯康星学派”的发源地。根据美国国家科学基金会的数据，2025年该校在全美大学科研经费支出中排名第七。 截至2026年10月 (2026-10)，麦迪逊师生共赢得过23次诺贝尔奖、学校共诞生了43位普利策奖得主、1位菲尔兹奖得主以及1位图灵奖得主。该校同时也培育了大量富布赖特学者",
    "meta": {
     "site": "zh.wikipedia.org"
    },
@@ -3123,6 +3373,26 @@
    "title_signal": false
   },
   {
+   "id": "42194c0fcf28",
+   "source": "wikipedia",
+   "title": "朝鲜战争",
+   "url": "https://zh.wikipedia.org/wiki/%E6%9C%9D%E9%B2%9C%E6%88%98%E4%BA%89",
+   "published": "",
+   "summary": "朝鲜战争是1950年至1953年期间朝鲜半岛发生的大規模戰爭，交戰雙方分別是朝鲜民主主义人民共和国與大韩民国。戰爭爆發後，16國組成的聯合國軍（以美軍為主力）出兵支持韓國，中华人民共和国以中国人民志愿军的名义出兵支持朝鲜，苏联则通过军事物资支援与空军支持出兵朝鲜，使战争升级为影响东亚地缘政治的区域性冲突，同时也令此战成为自中国的第二次国共内战后在冷战时期东西方阵营间的第二场代理人战争。 朝鮮人民軍在三八线发生冲突及南部发生濟州四·三事件后，於1950年6月25日跨越三八线南下与大韩民国国军作战，战争爆發。雙方隨後展開漫長的拉鋸戰，联合国军與中国人民志愿军先後參戰，最終戰線維持在三八線附近，於1953年7月27日在板门店签署《朝鲜停战协定》，並根据停战时实际控制线，建立朝韩非军事区作缓冲地带。朝鲜半岛南北双方仍有外交冲突和军事对峙，持续至今。 而美国于朝鲜战争期间部署第七舰队巡防台湾海峡，以",
+   "meta": {
+    "site": "zh.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 66,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
    "id": "925998e1f52f",
    "source": "wikipedia",
    "title": "朱迪斯·贾维斯·汤姆逊",
@@ -3163,26 +3433,6 @@
    "title_signal": false
   },
   {
-   "id": "74027bfa8d1f",
-   "source": "wikipedia",
-   "title": "阿卡利木筏實驗",
-   "url": "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%8D%A1%E5%88%A9%E6%9C%A8%E7%AD%8F%E5%AF%A6%E9%A9%97",
-   "published": "",
-   "summary": "阿卡利木筏實驗（Acali Experiment） ，是由墨西哥人類學家聖地牙哥舉辦的實驗，旨在调查有限空间和社会隔离条件下的人际关系。 木筏乘有5男6女，共11人。1973年5月12日，阿卡利木筏离开西班牙拉斯帕尔马斯，历时101天漂流，穿过大西洋，到达墨西哥科苏梅尔。中途於巴巴多斯作一次停留。不同聖地牙哥构想，實驗参与者表现出对侵略行为的克制，挫敗的聖地牙哥於實驗中尝试制造冲突，并曾一次控制木筏領導權。尽管聖地牙哥努力製造衝突，參與者仍然保持和平相處。",
-   "meta": {
-    "site": "zh.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 66,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
    "id": "f2e60dbc49a7",
    "source": "wikipedia",
    "title": "非火箭航天发射",
@@ -3203,12 +3453,12 @@
    "title_signal": false
   },
   {
-   "id": "2b88d40ab609",
+   "id": "6a392e8abd30",
    "source": "wikipedia",
-   "title": "强纲领",
-   "url": "https://zh.wikipedia.org/wiki/%E5%BC%BA%E7%BA%B2%E9%A2%86",
+   "title": "伽利略·伽利莱",
+   "url": "https://zh.wikipedia.org/wiki/%E4%BC%BD%E5%88%A9%E7%95%A5%C2%B7%E4%BC%BD%E5%88%A9%E8%8E%B1",
    "published": "",
-   "summary": "强纲领（英語：Strong programme），是科学知识社会学（SSK）的一支，它尤其与大衛·布魯爾、巴里·巴恩斯、哈里·柯林斯、Donald A. MacKenzie和 John Henry 的研究联系密切。强纲领被社会学家布鲁诺·拉图尔认为对于科学技术论有着无可比拟的的影响。主要以爱丁堡大学的学者为基础的学派阐释了，科学共同体（通过对共享范式的忠诚）紧密联结的方式，是标准科学活动的先决条件。 强纲领是对“弱”科学社会学的一种反应，弱纲领将社会学的应用限制在了“失败”或“错误”的理论，例如颅相学。 失败的理论可以用其研究者出现的偏差来解释，例如隐蔽的政治或经济利益。社会学与成功理论的相关性很小，这些理论之所以成功，是因为它们揭示了一个自然事实。 强纲领提出，对“真”和“假”的科学理论的研究都应该一视同仁，两者都是由社会因素或条件引起的，例如文化背景和自身利益。人类的一切知识，存在于于",
+   "summary": "伽利略·伽利莱（義大利語：Galileo Galilei ；1564年2月15日—1642年1月8日），義大利物理學家、數學家、天文學家及哲學家，科學革命中的重要人物。伽利略被譽為“現代觀測天文學之父”、“現代物理學之父”、科学方法之父及“現代科學之父”。 伽利略曾研究速率與速度、引力與自由落體、相对性原理、慣性與抛体运动，並在應用科學與技術領域有所建樹，描述鐘擺特性與流体静力平衡。他亦是最早發展熱成像儀的學者之一，並發明多種軍用比例規與測量儀器。透過自行改良的望远镜，伽利略觀測到银河系中的繁星、金星相位、木星最大的四顆衛星、土星環、月球陨石坑與太陽黑子等現象；此外，他亦製造出早期形式的顯微鏡。 伽利略對哥白尼日心說的支持，招致天主教會內部及部分天文學家的反對。1615年，羅馬宗教裁判所開始調查此事，並認定其觀點與當時被接受的《聖經》詮釋相牴觸。 其後，伽利略於《关于托勒密和哥白尼两大世界",
    "meta": {
     "site": "zh.wikipedia.org"
    },
@@ -3321,223 +3571,6 @@
    "modern_hits": [],
    "hits": [],
    "title_signal": false
-  },
-  {
-   "id": "502974008e73",
-   "source": "wikipedia",
-   "title": "History of Nankai University",
-   "url": "https://en.wikipedia.org/wiki/History_of_Nankai_University",
-   "published": "",
-   "summary": "Nankai University is located in Tianjin, People's Republic of China. It was co-founded by prominent modern Chinese educators Yan Xiu and Zhang Boling, originating from the establishment of Nankai School in 1904. In 1919, the university division of Nankai School was formally established. On September 25, 1919, the university division of Nankai School held its first opening ceremony, marking the off",
-   "meta": {
-    "site": "en.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 66,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
-   "id": "9aa8dfe5a597",
-   "source": "wikipedia",
-   "title": "相对论",
-   "url": "https://zh.wikipedia.org/wiki/%E7%9B%B8%E5%AF%B9%E8%AE%BA",
-   "published": "",
-   "summary": "相對論（英語：Theory of relativity）是关于时空和引力的理论，主要由爱因斯坦创立，依其研究对象的不同可分为狭义相对论和广义相对论。相对论和量子力学的提出给物理学带来了革命性的变化，它们共同奠定了现代物理学的基础。相对论极大地改变了人类对宇宙和自然的“常识性”观念，提出了“同时的相对性”、“四维时空”、“弯曲时空”等全新的概念。不过近年来，人们对于物理理论的分类有了一种新的认识——以其理论是否是决定论的来划分经典与非经典的物理学，即“非古典的＝量子的”。在这个意义下，相对论仍然是一种经典的理论。 該理論取代了200年前主要由艾薩克·牛頓創立的力學理論，從而改變了20世紀的理論物理學和天文學，它引入的概念，包括時空、同時性之相對性、運動學、重力時間膨脹和勞侖茲收縮。在物理學領域，相對論改善了基本粒子的科學以及它們的基本相互作用，以及迎來核子時代。 另外，藉由相對論，物理宇宙學",
-   "meta": {
-    "site": "zh.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 66,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
-   "id": "109ee3b55506",
-   "source": "wikipedia",
-   "title": "汪達幻視",
-   "url": "https://zh.wikipedia.org/wiki/%E6%B1%AA%E9%81%94%E5%B9%BB%E8%A6%96",
-   "published": "",
-   "summary": "《旺达幻视》（英語：WandaVision，香港译《温黛与幻视》，台湾译《汪达幻视》）是一部美國超級英雄類型的網路劇集，改編自漫威漫畫的角色「緋紅女巫」汪達·麥西莫夫和幻視，由潔克·薛佛主創並擔當首席編劇，麥特·夏克曼執導影集。該電視劇是漫威影業開發製作的漫威電影宇宙的首部電視劇作品，與漫威電影宇宙系列電影處於同一架空世界和共同世界，於線上串流媒體平台Disney+首播。 伊莉莎白·歐森和保羅·彼特尼繼續分別飾演在漫威電影宇宙系列電影中的角色汪達·麥西莫夫和幻視。主演還包括黛博拉·喬·拉普、弗雷德·邁拉麥德、凱薩琳·哈恩、泰娜·帕麗斯、藍道爾·朴、凱特·丹寧絲和伊凡·彼得斯。2018年9月，漫威影業宣佈為華特迪士尼公司旗下的在線上串流平台Disney+開發數個電視劇，並以漫威電影宇宙中的「二級核心」人物為主角，比如「緋紅女巫」汪達·麥西莫夫和幻視，伊莉莎白·歐森和保羅·彼特尼有望回歸繼續出",
-   "meta": {
-    "site": "zh.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 66,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
-   "id": "cee5ba259b88",
-   "source": "wikipedia",
-   "title": "印第安電單車",
-   "url": "https://zh.wikipedia.org/wiki/%E5%8D%B0%E7%AC%AC%E5%AE%89%E9%9B%BB%E5%96%AE%E8%BB%8A",
-   "published": "",
-   "summary": "印地安電單車（英語：Indian Motorcycle）是美國的電單車品牌。它以生产大排量V型双气缸发动机的摩托车而闻名。印地安摩托车公司生产的著名摩托车型号有Scouts、Cheif、Chieftan和Roadmaster等。",
-   "meta": {
-    "site": "zh.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 66,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
-   "id": "42194c0fcf28",
-   "source": "wikipedia",
-   "title": "朝鲜战争",
-   "url": "https://zh.wikipedia.org/wiki/%E6%9C%9D%E9%B2%9C%E6%88%98%E4%BA%89",
-   "published": "",
-   "summary": "朝鲜战争是1950年至1953年期间朝鲜半岛发生的大規模戰爭，交戰雙方分別是朝鲜民主主义人民共和国與大韩民国。戰爭爆發後，16國組成的聯合國軍（以美軍為主力）出兵支持韓國，中华人民共和国以中国人民志愿军的名义出兵支持朝鲜，苏联则通过军事物资支援与空军支持出兵朝鲜，使战争升级为影响东亚地缘政治的区域性冲突，同时也令此战成为自中国的第二次国共内战后在冷战时期东西方阵营间的第二场代理人战争。 朝鮮人民軍在三八线发生冲突及南部发生濟州四·三事件后，於1950年6月25日跨越三八线南下与大韩民国国军作战，战争爆發。雙方隨後展開漫長的拉鋸戰，联合国军與中国人民志愿军先後參戰，最終戰線維持在三八線附近，於1953年7月27日在板门店签署《朝鲜停战协定》，並根据停战时实际控制线，建立朝韩非军事区作缓冲地带。朝鲜半岛南北双方仍有外交冲突和军事对峙，持续至今。 而美国于朝鲜战争期间部署第七舰队巡防台湾海峡，以",
-   "meta": {
-    "site": "zh.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 66,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
-   "id": "e2f65195a4c9",
-   "source": "wikipedia",
-   "title": "Army Academy of Armored Forces",
-   "url": "https://en.wikipedia.org/wiki/Army_Academy_of_Armored_Forces",
-   "published": "",
-   "summary": "People's Liberation Army Army Academy of Armored Forces, usually called the Army Academy of Armored Forces (MOE 91006) is the primary academic training institution for officers and NCOs of the armored forces of the PLAGF. Its largest campus is located in Bengbu, and its NCO School is located in Changchun.",
-   "meta": {
-    "site": "en.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 66,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
-   "id": "16dfa34f1419",
-   "source": "wikipedia",
-   "title": "Institute for the History of Natural Sciences",
-   "url": "https://en.wikipedia.org/wiki/Institute_for_the_History_of_Natural_Sciences",
-   "published": "",
-   "summary": "The Institute for the History of Natural Sciences (IHNS CAS; Chinese: 中国科学院自然科学史研究所; pinyin: Zhōngguó Kēxuéyuàn Zìrán Kēxuéshǐ Yánjiūsuǒ) is a leading research institution in China dedicated to the study of the history of science, technology, and medicine. It is affiliated with the Chinese Academy of Sciences (CAS).",
-   "meta": {
-    "site": "en.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 66,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
-   "id": "9cbf99cde736",
-   "source": "hn",
-   "title": "Infisical Free Homelab License",
-   "url": "https://infisical.com/blog/infisical-homelab-license",
-   "published": "2026-12-11",
-   "summary": "",
-   "meta": {
-    "points": 5,
-    "comments": 0
-   },
-   "targeted": false,
-   "score": 62,
-   "why": "",
-   "obj_hits": [],
-   "per_hits": [
-    "home"
-   ],
-   "modern_hits": [],
-   "hits": [
-    "home"
-   ],
-   "title_signal": true
-  },
-  {
-   "id": "31785bae1b69",
-   "source": "hn",
-   "title": "Saving money moving homelab CI runners to AWS",
-   "url": "https://blog.mattsbit.co.uk/2026/12/04/hetzner-to-aws",
-   "published": "2026-12-04",
-   "summary": "",
-   "meta": {
-    "points": 4,
-    "comments": 0
-   },
-   "targeted": false,
-   "score": 58,
-   "why": "",
-   "obj_hits": [],
-   "per_hits": [
-    "home"
-   ],
-   "modern_hits": [],
-   "hits": [
-    "home"
-   ],
-   "title_signal": true
-  },
-  {
-   "id": "b08951a35036",
-   "source": "hn",
-   "title": "Show HN: unLAB.run – homelab in a tab using unkernel",
-   "url": "https://unlab.run/",
-   "published": "2026-11-28",
-   "summary": "To add to the fun with unkernel.dev ( https://news.ycombinator.com/item?id=50674218 ), here's a project I've been building this week https://unlab.run . Run an entire network of linux machines with a virtualized switch right in your browser tab. Open source at https://github.com/gregbell/unlab , contributions welcome!",
-   "meta": {
-    "points": 21,
-    "comments": 3
-   },
-   "targeted": false,
-   "score": 50,
-   "why": "",
-   "obj_hits": [],
-   "per_hits": [
-    "build",
-    "home"
-   ],
-   "modern_hits": [
-    "open source"
-   ],
-   "hits": [
-    "build",
-    "home",
-    "open source"
-   ],
-   "title_signal": true
   }
  ]
 }
