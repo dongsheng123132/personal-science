@@ -89,7 +89,7 @@ fs.copyFileSync(path.join(import.meta.dirname,'picker.js'),path.join(out,'picker
 import { buildLab } from './lab.mjs';
 buildLab({page,read,markdown,esc});
 fs.copyFileSync(path.join(import.meta.dirname,'play.js'),path.join(out,'play.js'));
-for (const id of ['bounce','duet','curtain','espnoise']) {
+for (const id of ['bounce','duet','curtain','espnoise','drift']) {
   const file=`lab/${id}/${id}.ino`;
   fs.copyFileSync(path.join(import.meta.dirname,file),path.join(out,file));
 }
