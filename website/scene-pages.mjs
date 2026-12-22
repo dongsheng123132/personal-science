@@ -1,0 +1,66 @@
+import {groups,scenes} from './scenes.mjs';
+
+const activities=['party','home','motion','bench','desk'];
+const equipment=['phone','forai','esp32'];
+const path=id=>`/lab/${id}/`;
+const tag=id=>`<a href="${path(id)}">${groups[id][0]}</a>`;
+const refs={
+  timing:['浏览器的单调计时','https://developer.mozilla.org/en-US/docs/Web/API/Performance/now'],
+  resonance:['共振','Resonance'],light:['斜入射照明','Oblique_illumination'],
+  perspective:['透视与拍摄距离','Perspective_distortion'],speed:['速率与距离','Speed'],
+  spin:['每分钟转数','Revolutions_per_minute'],angle:['倾角计','Inclinometer'],
+  adc:['乐鑫 ADC 文档','https://docs.espressif.com/projects/arduino-esp32/en/latest/api/adc.html'],
+  gpio:['乐鑫 GPIO 文档','https://docs.espressif.com/projects/arduino-esp32/en/latest/api/gpio.html']
+};
+const icons={
+  phone:'<rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 18h4M11 5h2"/>',
+  forai:'<path d="M2 8Q2 6 4 6H7L9 3H15L17 6H20Q22 6 22 8V18Q22 20 20 20H4Q2 20 2 18Z"/><circle cx="12" cy="13" r="4"/>',
+  esp32:'<rect x="5" y="5" width="14" height="14" rx="2"/><path d="M9 2v3m6 0V2M2 9h3m0 6H2m17-6h3m0 6h-3M9 19v3m6 0v-3M9 9h6v6H9z"/>'
+};
+export function chooser(current='') {
+  const link=(id,inner)=>`<a href="${path(id)}" ${current===id?'aria-current="page"':''}>${inner}</a>`;
+  return `<section class="routes" aria-label="按器材或场景选实验"><div>${equipment.map((id,n)=>link(id,`<svg viewBox="0 0 24 24" aria-hidden="true">${icons[id]}</svg><span>${groups[id][0]}<small>${['拍照、计时、录音','标帧、微距、声振','接线、代码、读数'][n]}</small></span>`)).join('')}</div>
+  <div>${activities.map(id=>link(id,groups[id][0])).join('')}<a href="/lab/">全部专题 →</a></div></section>`;
+}
+function sheet(s) {
+  const rows=Array.from({length:s.rows},()=>s.columns.map(()=>''));
+  const csv=[s.columns,...rows].map(r=>r.join(',')).join('\r\n');
+  return `<h2>原始记录</h2><a download="${s.id}.csv" href="data:text/csv;charset=utf-8,${encodeURIComponent('\ufeff'+csv+'\r\n')}">下载空白记录表（CSV）</a>
+  ${s.tool?'<p>每人记四行。只用代号，换人前抄下结果。网页不会保存成绩。</p>':''}
+  <div class="rawsheet" tabindex="0"><table><thead><tr>${s.columns.map(x=>`<th>${x}</th>`).join('')}</tr></thead><tbody>${rows.map(row=>`<tr>${row.map(()=>'<td>　</td>').join('')}</tr>`).join('')}</tbody></table></div>`;
+}
+function game(s) {
+  const beats=s.tool==='beat'?'<button data-count="13">有声 · 13 拍</button><button data-count="4">静音 · 只响前 4 拍</button><p class="meta" data-cue>选一组，听四拍，从第五拍开始点。</p>':'';
+  return `<div class="play" data-play="${s.tool}" hidden>${beats}<button class="hit" type="button"></button><output aria-live="polite"></output><button type="button" data-reset>重新开始</button></div><script src="/play.js" defer></script><noscript>本页计时需要启用 JavaScript。</noscript>`;
+}
+function hardware(s,read,esc) {
+  const code=read(`website/lab/${s.id}/${s.id}.ino`);
+  return `<h2>接线与程序</h2><p>只按经典 ESP32 Dev Module 的 GPIO 编号接线。C3、S3 等型号的引脚不同。拔下 USB 再接线，核对后只用 USB 供电，GPIO 不接 5V。</p><p><b>${s.wire}</b></p>
+    <p>在 Arduino IDE 安装 Espressif 的 esp32 板包，选择 ESP32 Dev Module 和对应端口。将本题文件放入同名文件夹，单独编译上传，串口监视器选 115200 波特。上传会覆盖板上已有程序，请用空闲开发板。</p>
+    <a href="/lab/${s.id}/${s.id}.ino" download>下载 Arduino 程序</a><details><summary>展开源码</summary><pre><code>${esc(code)}</code></pre></details><p class="meta">Arduino-ESP32 3.3.7 编译通过，未接实物测试。</p>`;
+}
+export function buildScenes({page,read,esc,items}) {
+  const cards=[...scenes,...items.map(i=>({...i,tags:i.id==='gray-pair'?['desk','phone']:['desk']}))];
+  const card=s=>`<a class="fieldcard" href="${path(s.id)}"><small>${groups[s.tags[0]][0]}　·　${s.people?s.people+'　·　'+s.time+' 分钟':s.time}</small><strong>${s.title}</strong><span>${s.note}</span><b>${s.tool?'打开即玩':s.wire?'附接线和程序':s.app?'含 ForAI 拍法':s.tag||'手机相机'} ↗</b></a>`;
+  for(const id of ['',...activities,...equipment]) {
+    const list=id?cards.filter(s=>s.tags.includes(id)):cards;
+    const [title,desc]=groups[id]||['今天，在哪儿做实验？','聚会时把手机传一圈，在家试着换个角度拍，或者给开发板接上两颗按钮。'];
+    page(id?`lab/${id}/`:'lab/',title,`<section class="fieldguide"><p class="breadcrumbs"><a href="/">首页</a> / <a href="/lab/">场景实验</a></p><h1>${title}</h1><p>${desc}</p>${chooser(id)}
+    <p class="meta">${list.length} 篇 AI 草稿 · 待人工复核与实测 · 可按器材或场景切换</p>
+    <div class="fieldgrid">${list.map(card).join('')}</div>
+    <p>做完先写下改变了什么、哪些条件没变，再看有没有别的解释。<a href="/results/">看记录怎么写 →</a></p></section>`);
+  }
+  for(const s of scenes) {
+    const [label,url]=refs[s.ref];
+    const related=scenes.filter(i=>i.id!==s.id&&i.tags.includes(s.tags[0])).slice(0,2);
+    page(`lab/${s.id}/`,s.title,`<div class="breadcrumbs"><a href="/lab/">场景实验</a> / ${s.tags.map(tag).join(' · ')}</div><article>
+      <h1>${s.title}</h1><p>${s.note}</p><p class="meta">${s.people} · 约 ${s.time} 分钟 · AI 草稿，尚未实测</p>
+      <p><b>准备好</b>　${s.kit}</p>
+      ${s.app?`<div class="notice"><b>iPhone · ForAI 相机</b><p>${s.app}</p><small>按 1.8 项目版本说明。只拍目标，录音先征得同意。分享前检查画面、声音、定位和备注。</small></div>`:''}
+      ${s.wire?hardware(s,read,esc):''}<h2>怎么做</h2><ol>${s.steps.map(t=>`<li>${t}</li>`).join('')}</ol>
+      ${s.tool?game(s):''}${sheet(s)}<h2>怎么算</h2><p class="meta">以下数字仅为演算示例。</p><p>${s.readout}</p>
+      <h2>能归因给什么？</h2><p>${s.limit}</p><h2>再换一个条件</h2><p>${s.next}</p>
+      <p>原理参考　<a href="${url.startsWith('https:')?url:'https://en.wikipedia.org/wiki/'+url}">${label} ↗</a>。轮次与对照为本站建议。</p>
+      <hr><h2>同一场景，还能试试</h2>${related.map(i=>`<p><a href="${path(i.id)}">${i.title}</a></p>`).join('')}</article>`);
+  }
+}
