@@ -5,7 +5,7 @@
 A list of experiments you can do at home. No application, no review, no permission needed.
 **One person = one lab.** ([Charter](CHARTER.en.md))
 
-`21 experiments` · `each page tells you how to know it worked` · `CC0, copy freely` · `daily collection + AI-designed drafts`
+`28 experiments` · `each page tells you how to know it worked` · `CC0, copy freely` · `daily collection + AI-designed drafts`
 
 [中文](README.md) · [One-minute version](#the-one-minute-version) · [The list](#the-list) · [Growing every day](#growing-every-day) · [How to add one](#how-to-add-one) · [Manifesto](MANIFESTO.en.md) · [Charter](CHARTER.en.md)
 
@@ -13,7 +13,7 @@ A list of experiments you can do at home. No application, no review, no permissi
 
 ## The one-minute version
 
-1. **Pick one** — sorted by field below, 30 minutes to 5 days
+1. **Pick one** — sorted by field below, 20 minutes to 5 days
 2. **Follow it** — every page says what you need, how to do it, where it goes wrong, and what counts as success
 3. **Post the result** — add a line to [RESULTS.md](RESULTS.md). **Failures count too.**
 
@@ -61,7 +61,7 @@ When that works, **the individual becomes the smallest unit of research.** Scien
 | What you have | Try this | Time |
 |---|---|---|
 | A microwave and a bar of chocolate | [The speed of light, in your kitchen](experiments/microwave-speed-of-light.md) | 30 min |
-| No money at all | [Blind Coke test](experiments/blind-cola.md) — can you actually tell? | 1 hr |
+| No money at all | [Speed of sound with a clap](experiments/sound-speed.md) — one clap, one echo | 20 min |
 | A few dollars | [Battery internal resistance](experiments/battery-internal-resistance.md) — one resistor is enough | 20 min |
 | A friend in another city | [Earth's radius with shadows](experiments/eratosthenes.md) — 2,200 years old, one day | 2 days |
 
@@ -85,6 +85,11 @@ When that works, **the individual becomes the smallest unit of research.** Scien
 | [Torricelli's water barometer](experiments/torricelli-water-barometer.md) | Where the water column stops is one atmosphere | Hose, bucket, tape measure | half a day | ¥70–100 | ★★☆ |
 | [Joule's equivalent of heat](experiments/joule-equivalent.md) | Stir water with a falling weight; turn calories into joules yourself | Thermos, thermometer, weight | 3–4 hrs | ¥100–200 | ★★★ |
 | [Ohm's Law](experiments/ohm-s-law.md) | Use a battery, an adjustable resistor, and a multimeter to plot the I–V line by hand and verify V = IR. | 1.5V battery, battery holder, 10kΩ linear potentiometer | 1 weekend | ¥60–150（万用表占大头，型号价格待核实） | 未提供 |
+| [Wilson cloud chamber](experiments/wilson-cloud-chamber.md) | A thin mist over dry ice turns cosmic rays into photographs | Glass jar, dry ice, alcohol, phone | 一个下午（约 3–4 小时，含采购） | 干冰约 ¥30–60（待核实当地价）、酒精约 ¥10、容器约 ¥30–80、其余家里有 → 合计约 ¥80–150 | ★★★ |
+| [Foucault pendulum](experiments/foucault-pendulum.md) | A long string, a bed of sand, and the Earth turning underneath | String, weight, thin sand, phone | 一个下午搭建 + 至少 **1 小时**连续记录（低纬度必须 ≥ 1 小时；越长越好，2 小时以上更可信） | ¥50–150（绳 + 重物 + 沙，多数家里已有；型号与价格待核实） | ★★★ |
+| [Brownian motion](experiments/brownian-motion.md) | Phone on a microscope: catch the jitter, estimate the size of a molecule | Microscope, stage micrometer, slides, phone, Python | 一个下午到一天（含标定、装片、拍摄、追踪、算） | ¥0–200（显微镜是唯一大头；已有则几乎为零。具体价格待核实） | ★★★ |
+| [Cavendish torsion balance](experiments/cavendish-torsion-balance-measuring-g-at-home.md) | Two heavy spheres twist a thin wire — measure the order of magnitude of G | Lead spheres, thin wire, rod, small mirror, Class 2 laser | 一个周末（搭 3–4 h，调试 2–3 h，测 T 和换位各 1–2 h，含等待） | ¥100–200（球是大头，激光笔 ¥10–20，其余家里凑；型号与价格待核实） | ★★★ |
+| [Michelson–Morley, simplified](experiments/simplified-michelson-morley-experiment.md) | A laser and a beam splitter: put an upper limit on the fringe shift | Laser pointer, beam splitter, two mirrors, 1 m board, tape measure | 一个周末（搭 3–4 小时，测 2–3 小时，分析 1–2 小时） | ¥100–200（激光笔 ¥20–40、分光片 ¥30–80、镜子 ¥10–20，其余家中已有；具体价格待核实） | ★★★ |
 
 ### Electronics & hardware
 
@@ -94,6 +99,7 @@ When that works, **the individual becomes the smallest unit of research.** Scien
 | [Planck's constant from LEDs](experiments/led-planck.md) | The turn-on voltage of colored LEDs hides a quantum constant | Multimeter, potentiometer, 5 LEDs | 1 hr | ¥30 | ★★★ |
 | [Oersted's compass and current](experiments/oersted-magnetism.md) | A wire with current swings a compass needle — electricity and magnetism are one | Battery, wire, compass | 30 min | ¥10 | ★☆☆ |
 | [Faraday's induction](experiments/faraday-induction.md) | A magnet in a coil makes electricity — the principle behind every power plant | Coil, magnet, multimeter | 40 min | ¥20 | ★★☆ |
+| [Hall effect](experiments/hall-effect.md) | A Hall sensor and a magnet: measure how fast a magnetic field falls off with distance | Hall module, neodymium magnet, multimeter, 3×AA | 一个下午（约 2–3 小时，含搭电路和取 8–10 个点） | 约 ¥40–80（传感器模块 ¥5–15，磁铁 ¥5–20，万用表若已有则不计；没有万用表约 ¥30–50，**价格随渠道浮动，待核实**） | ★★☆ |
 
 ### Light & waves
 
@@ -111,6 +117,7 @@ When that works, **the individual becomes the smallest unit of research.** Scien
 | [Seed germination, light vs. dark](experiments/seed-germination.md) | Two species give two opposite answers | Seeds, paper towels, two plates | 5 days | ¥10 | ★☆☆ |
 | [Phototropism in a shoebox](experiments/plant-phototropism.md) | Watch a plant find the light, in timelapse | Small plant, shoebox, phone | 3–5 days | ¥10 | ★☆☆ |
 | [Pasteur's swan-neck flask](experiments/pasteur-swan-neck.md) | Air gets in, dust doesn't — and the broth stays clear | Bottles, tubing, broth | 7 days | ¥50–120 | ★★☆ |
+| [Mendel's peas](experiments/mendel-s-pea-experiment.md) | Grow two generations, count the 3:1, then check whether it is luck | Pea seeds, pots, potting soil, small brush | **跨季项目（约 3–4 个月），每天只需几分钟观察**：播种、套袋、去雄、授粉都是“几小时的活”，能放在周末；但豌豆从播种到结荚约 60–90 天/代，两代（P→F1→F2）就要 3–4 个月，只能等它长。这是仓库「慢的可以跨几天，但不能要天天守着」那条的延伸——**它不是一个周末能做完的项目，别按一个周末排计划** | 种子 ¥20–50，盆+土 ¥60–100，工具 ¥20，合计约 ¥100–170 | ★★★ |
 
 ### Environment & water
 
@@ -165,7 +172,7 @@ the list above
 The script is responsible for **seeing a lot**. The AI is responsible for **seeing accurately**. A human is responsible for **doing the work**.
 What enters the list is always decided by a person.
 
-> To enable AI filtering and AI-designed drafts, set a `PS_LLM_KEY` (any OpenAI-compatible endpoint works). Without it, collection and commits still run.
+> To enable AI filtering and AI-designed drafts, set a `PS_LLM_KEY` (DeepSeek by default; for another OpenAI-compatible endpoint, also set the `PS_LLM_BASE` and `PS_LLM_MODEL` repository variables — see [deploy/README.md](deploy/README.md), in Chinese). Without it, collection and commits still run.
 
 | Want to see | Look at |
 |---|---|
@@ -248,7 +255,7 @@ If something looks exciting but feels dangerous, don't do it. Open an issue firs
 ├── MANIFESTO.en.md      Manifesto (English)
 ├── CHARTER.md           Charter (Chinese)
 ├── CHARTER.en.md        Charter (English)
-├── experiments/         One page per experiment (21 pages)
+├── experiments/         One page per experiment (28 pages)
 ├── ideas.md             Idea pool
 ├── RESULTS.md           What people got (including failures)
 ├── CONTRIBUTING.en.md   How to add one (English)
