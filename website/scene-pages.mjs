@@ -18,7 +18,10 @@ const refs={
   parallax:['视差','Parallax'],pendulum:['单摆','Pendulum'],
   reaction:['反应时间','Reaction_time'],airplane:['纸飞机','Paper_plane'],
   echo:['回声','Echo'],reverb:['混响','Reverberation'],straw:['声学共振','Acoustic_resonance'],
-  polarize:['马吕斯定律','Malus%27s_law'],monty:['蒙提霍尔问题','Monty_Hall_problem'],rand20:['随机性','Randomness']
+  polarize:['马吕斯定律','Malus%27s_law'],monty:['蒙提霍尔问题','Monty_Hall_problem'],rand20:['随机性','Randomness'],
+  photogram:['针孔相机模型','Pinhole_camera_model'],treeheight:['相似三角形','Similar_triangles'],
+  birthday:['生日悖论','Birthday_problem'],smallsample:['抽样误差','Sampling_error'],
+  espnoise:['硬件随机数发生器','Hardware_random_number_generator'],localize:['声音定位','Sound_localization']
 };
 const icons={
   phone:'<rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 18h4M11 5h2"/>',
