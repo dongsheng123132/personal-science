@@ -1,5 +1,7 @@
 # How to add an experiment
 
+**English** · [中文](CONTRIBUTING.md)
+
 Three requirements. They aren't arbitrary — they are [Article 4, 5, and 6 of the charter](CHARTER.en.md), put into practice.
 
 ## 1. One person can do it at home

@@ -28,7 +28,7 @@
 
 ---
 
-## 三个上站方案
+## 四个上站方案
 
 ### A. 先不上网站（最省事）
 
@@ -102,16 +102,12 @@ jobs:
 
 1. 推到 GitHub
 2. 仓库 Settings → Actions → General，确认 workflow 有写权限
-3. （可选）启用 AI 推荐理由：
+3. （可选）启用 AI（推荐理由、AI 筛选、AI 设计草稿）：
    - Secret 加 `PS_LLM_KEY`（DeepSeek 的 key）
    - Variable 加 `PS_LLM_BASE` = `https://api.deepseek.com`，`PS_LLM_MODEL` = `deepseek-chat`
 4. 想立刻跑一次：Actions → collect → Run workflow
 
-产物会直接提交回仓库：
-
-- `inbox/raw.json` — 今天的原始池
-- `inbox/prefilter.md` — 机器排序
-- `feed/latest.json` / `latest.js` — 网页看板数据
+产物会直接提交回仓库，完整清单见 [collector/README.md](../collector/README.md) 的「产出」表。
 
 ## 备选：自己的 VPS
 
@@ -124,16 +120,18 @@ crontab -e
 ```
 
 ```cron
-17 22 * * * cd /srv/personal-science && git pull -q && /usr/bin/python3 collector/collect.py >> /var/log/ps-collect.log 2>&1 && git add -A inbox feed collector/seen.json && git commit -qm "collect: $(date -u +%F)" && git push -q
+17 22 * * * cd /srv/personal-science && git pull -q && /usr/bin/python3 collector/collect.py >> /var/log/ps-collect.log 2>&1 && /usr/bin/python3 collector/triage.py >> /var/log/ps-collect.log 2>&1 && /usr/bin/python3 collector/design.py --top 2 >> /var/log/ps-collect.log 2>&1; git add -A inbox feed collector/seen.json && git commit -qm "collect: $(date -u +\%F)" && git push -q
 ```
 
 注意：服务器时区一般是 UTC；用 deploy key 才能 push；日志在 `/var/log/ps-collect.log`。
+
+AI 筛选和草稿要用 `PS_LLM_KEY`：cron 不读 `~/.bashrc`，要在 crontab 最上面单独写一行 `PS_LLM_KEY=你的 key`。不配也能跑，triage 和 design 会自动跳过。命令里的 `\%` 是故意的：crontab 里不转义的 `%` 会把命令截断。
 
 ## 定时任务的三条纪律
 
 1. **失败不能静默。** 每个源单独 try，一个挂了不影响别的；但全挂了要能从日志看出来。
 2. **空跑要正常。** 今天没有新东西就提交空内容或不提交，别报错。
-3. **去重库要跟着走。** `collector/seen.json` 必须一起提交，不然每天都是同样的 90 条。
+3. **去重库要跟着走。** `collector/seen.json` 必须一起提交，不然每天都是同样的 120 条。
 
 ## 一句话
 

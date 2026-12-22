@@ -1,5 +1,7 @@
 # 怎么加一个实验
 
+**中文** · [English](CONTRIBUTING.en.md)
+
 只有三条要求。它们不是随便定的，是[章程](CHARTER.md)第四、五、六条的落地。
 
 ## 1. 个人在家能做完
@@ -26,8 +28,8 @@
 
 1. 复制 [experiments/_template.md](experiments/_template.md)
 2. 存成 `experiments/你的实验名.md`（英文小写连字符，比如 `microwave-speed-of-light.md`）
-3. 在 [README.md](README.md) 对应的分类表格里加一行
-4. 提 PR
+3. 在 [README.md](README.md) 对应的分类表格里加一行（能的话 [README.en.md](README.en.md) 也加一行）
+4. 提 PR。会自动跑一个叫 check 的检查；红了多半是清单表格或实验数量没同步，不会改也没关系，维护者会帮你补
 
 一次只加一个。改别人的实验，直接 PR。
 
@@ -35,8 +37,8 @@
 
 英文翻译同样收，一个文件一个 PR：
 
-- 实验页 → `experiments/<原名>.en.md`
-- 清单和章程 → 直接改 [README.en.md](README.en.md) / [CHARTER.en.md](CHARTER.en.md)
+- 实验页 → `experiments/<原名>.en.md`（从英文翻成中文就用 `.zh.md`）
+- 清单、章程和宣言 → 直接改 [README.en.md](README.en.md) / [CHARTER.en.md](CHARTER.en.md) / [MANIFESTO.en.md](MANIFESTO.en.md)
 
 不用等谁批准，也不用整批翻，翻一个是一个。
 

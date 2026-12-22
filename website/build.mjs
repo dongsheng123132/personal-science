@@ -32,7 +32,9 @@ const ZH_ORIGIN=process.env.PS_ORIGIN_ZH||'https://ps.u-claw.org.cn';
 const EN_ORIGIN=process.env.PS_ORIGIN_EN||ZH_ORIGIN;
 // 每页的 JSON-LD：站点/组织/作者三个实体始终存在，页面本身按类型给 CollectionPage 或 WebPage。
 // 之前整站没有任何结构化数据，GEO 的 schema 项直接 0/14。
-const SITE_UPDATED='2026-12-14';
+// 构建日期（按北京时间取日，避免 UTC 与北京差一天）：以前这里写死成 2026-12-14，
+// 导致站点页脚 / sitemap lastmod / llms.txt 永远显示"最后更新 2026-12-14"，看着像停更。
+const SITE_UPDATED=new Date(Date.now()+8*3600*1000).toISOString().slice(0,10);
 function ogDesc(en){return en?'Run real science experiments with everyday tools and AI. Personal Science is a list of experiments anyone can do at home, with materials, method, pitfalls and a completion criterion for each.':'用身边的工具和 AI，开始你的第一个科学实验。Personal Science 是一份一个人在家就能动手的实验清单：每页写清要什么、怎么做、坑在哪、怎么算做成。';}
 
 function ldFor(url,title,body,lang){
@@ -166,7 +168,7 @@ for (const cand of ['og-source.png','../feed/preview.png','../feed/preview.jpg']
 
 // ---- robots / sitemap / llms / AI 发现端点 ----
 const ORIGIN = ZH_ORIGIN;
-const today = '2026-12-14';
+const today = SITE_UPDATED;
 fs.writeFileSync(path.join(out,'robots.txt'), `User-agent: *
 Allow: /
 Allow: /ai/
