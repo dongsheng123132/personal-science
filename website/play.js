@@ -218,6 +218,61 @@
       t20
     };
   }
+  // 手机传感器：加速度计与陀螺仪读数，可录 6 秒做汇总
+  const sensorsStart=box.querySelector('[data-sensors-start]');
+  if(sensorsStart){
+    const live=box.querySelector('[data-sensors-live]');
+    const summary=box.querySelector('[data-sensors-summary]');
+    let last=null, samples=[], tick=null;
+    const fmt=v=>(v==null||Number.isNaN(v))?'—':v.toFixed(2);
+    const render=()=>{
+      if(!live) return;
+      if(!last){ live.textContent='还没收到数据……'; return; }
+      live.textContent=`加速度 x ${fmt(last.ax)}  y ${fmt(last.ay)}  z ${fmt(last.az)} m/s²　旋转 x ${fmt(last.rx)}  y ${fmt(last.ry)}  z ${fmt(last.rz)} °/s`;
+    };
+    let lastPaint=0;
+    const onMotion=e=>{
+      const a=e.accelerationIncludingGravity||{}, r=e.rotationRate||{};
+      // 有些环境会发出全为 null 的事件，不能让它把有效读数覆盖掉
+      if(typeof a.x!=='number'&&typeof a.y!=='number'&&typeof a.z!=='number') return;
+      last={ax:a.x,ay:a.y,az:a.z,rx:r.alpha,ry:r.beta,rz:r.gamma};
+      if(samples.length<2000) samples.push(last);
+      const now=Date.now();
+      if(now-lastPaint>100){ lastPaint=now; render(); }
+    };
+    sensorsStart.onclick=async()=>{
+      clear();
+      const current=run;
+      samples=[]; last=null;
+      // 先挂监听，再请求权限：有的浏览器 permission 会挂起很久，不能因此把读数卡住
+      window.addEventListener('devicemotion',onMotion);
+      if(typeof DeviceMotionEvent!=='undefined'&&typeof DeviceMotionEvent.requestPermission==='function'){
+        Promise.race([
+          DeviceMotionEvent.requestPermission().catch(()=>'error'),
+          new Promise(resolve=>setTimeout(()=>resolve('timeout'),3000))
+        ]).then(res=>{
+          if(run!==current) return;
+          if(res==='denied'){ clear('没有拿到传感器权限，请在弹窗里选“允许”后重试。'); }
+          else if(res==='error'){ clear('这个浏览器无法请求传感器权限（需要 HTTPS 和用户点击）。'); }
+        });
+      }
+      if(cue) cue.textContent='正在读传感器，6 秒后自动汇总。拿着手机做动作就行。';
+      tick=setInterval(render,150);
+      stopAt=setTimeout(()=>{
+        window.removeEventListener('devicemotion',onMotion);
+        clearInterval(tick); tick=null;
+        render();
+        if(!samples.length){ clear('没收到传感器数据：可能是设备或浏览器不支持，或页面不在 HTTPS 下。'); return; }
+        const axis=k=>samples.map(s=>s[k]).filter(v=>typeof v==='number');
+        const stat=arr=>arr.length?`min ${fmt(Math.min(...arr))} / max ${fmt(Math.max(...arr))} / 均值 ${fmt(arr.reduce((a,b)=>a+b,0)/arr.length)}`:'—';
+        const z=axis('az');
+        if(summary){
+          summary.textContent=`共 ${samples.length} 个样本（约 ${(samples.length/6).toFixed(0)} Hz）。x：${stat(axis('ax'))}　y：${stat(axis('ay'))}　z：${stat(z)}`;
+        }
+        if(cue) cue.textContent='这一轮读完了，可以再点一次继续。';
+      },6000);
+    };
+  }
   // 单音发生器：给驻波、频响这类实验一个稳定的声源
   const tonePlay=box.querySelector('[data-tone-play]');
   if(tonePlay){

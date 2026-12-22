@@ -45,7 +45,10 @@ const refs={
   bubblevolume:['肥皂泡','Soap_bubble'],colortemp:['色温','Color_temperature'],
   standingwave:['驻波','Standing_wave'],speakerfreq:['频率响应','Frequency_response'],
   viscosity:['黏度','Viscosity'],hooke:['胡克定律','Hooke%27s_law'],
-  bounciness:['恢复系数','Coefficient_of_restitution'],rolling:['滚动','Rolling']
+  bounciness:['恢复系数','Coefficient_of_restitution'],rolling:['滚动','Rolling'],
+  elevator:['加速度计','Accelerometer'],carsensor:['惯性参考系','Inertial_measurement_unit'],
+  steps:['加速度计','Accelerometer'],gyrospin:['陀螺仪','Gyroscope'],
+  screentilt:['倾角','Inclinometer'],swingsensor:['单摆','Pendulum']
 };
 const icons={
   phone:'<rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 18h4M11 5h2"/>',
@@ -73,6 +76,7 @@ function game(s) {
     :s.tool==='beats'?'<button data-start-beat="0">同频对照</button><button data-start-beat="random">随机差频</button><p class="meta" data-cue>等响度起伏，每听到一次最响就点一下大按钮，共 5 下。</p>'
     :s.tool==='pitch'?'<button data-start-pitch>开始听音</button><p class="meta" data-cue>点“开始听音”，再对着麦克风敲杯子或吹瓶口。</p><p class="meta">需要允许麦克风权限；声音只在本机处理，不上传。</p>'
     :s.tool==='echo'?'<button data-start-echo>录一次拍手</button><p class="meta" data-cue>点完按钮，在手机旁拍一下手。</p><p class="meta">需要允许麦克风权限；录音只在本机分析，不上传、不保存。</p>'
+    :s.tool==='sensors'?'<p><button data-sensors-start>开始读传感器</button></p><p class="meta" data-cue>点按钮，允许传感器权限后开始。</p><p class="meta" data-sensors-live>还没收到数据……</p><p class="meta" data-sensors-summary></p><p class="meta">只在 HTTPS 页面可用；读数只在本机，不上传。</p>'
     :s.tool==='tone'?'<p><input type="range" min="100" max="2400" step="1" value="440" data-tone-freq aria-label="频率"><span data-tone-value>440 Hz</span>　<button data-tone-play>播放</button></p><p class="meta" data-cue>点“播放”，拖动滑块改频率。</p><p class="meta">声音只在本机播放，不上传。</p>'
     :s.tool==='color'?'<p><input type="file" accept="image/*" data-color-file aria-label="选择一张照片"></p><canvas data-color-canvas hidden></canvas><ol class="colorlist" data-color-list></ol><p class="meta" data-cue>选一张照片，再点画面取样。</p><p class="meta">照片只在本机读取，不上传。</p>'
     :s.tool==='db'?'<button data-start-db>开始测</button><button data-db-base>以当前为 0 dB</button><p class="meta" data-cue>点“开始测”，再按页面步骤换位置。</p><p class="meta">需要允许麦克风权限；只在本机算相对分贝，不做绝对声压标定。</p>'
