@@ -6,7 +6,11 @@
   const result=box.querySelector('output'), cue=box.querySelector('[data-cue]');
   const need=ten?2:beats?5:9;
   const idle=ten?'开始盲计时':beats?'听完再点':'点下第一拍';
-  const cueIdle=beats?'等响度起伏，每听到一次最响就点一下大按钮，共 5 下。':pitch?'点“开始听音”，再对着麦克风敲或吹杯子。':'选一组，听四拍，从第五拍开始点。';
+  const cueIdle=beats?'等响度起伏，每听到一次最响就点一下大按钮，共 5 下。'
+    :pitch?'点“开始听音”，再对着麦克风敲或吹杯子。'
+    :kind==='echo'?'点“录一次拍手”，再在手机旁拍一下手。'
+    :kind==='rand'?'先自己写好 20 个数字，再点“生成 20 个”对比。'
+    :'选一组，听四拍，从第五拍开始点。';
   let taps=[], audio, run=0, secret=0, stopAt=0, mic=null;
   function silence() {
     run++;
@@ -144,6 +148,101 @@
     }
     const hz=sr/t0;
     return hz>=60 && hz<=2000 ? hz : 0;
+  }
+  // 回声与衰减：录一次拍手，找直达声与第一次回声的间隔
+  const startEcho=box.querySelector('[data-start-echo]');
+  if(startEcho) startEcho.onclick=async()=>{
+    clear();
+    const current=run;
+    cue.textContent='正在请求麦克风…';
+    try {
+      mic=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:false,noiseSuppression:false,autoGainControl:false}});
+      if(run!==current){mic.getTracks().forEach(t=>t.stop());mic=null;return;}
+      audio=new AudioContext();
+      const rec=new MediaRecorder(mic), chunks=[];
+      rec.ondataavailable=e=>{ if(e.data.size) chunks.push(e.data); };
+      rec.start();
+      cue.textContent='录音中……现在拍一下手。';
+      await new Promise(r=>setTimeout(r,1800));
+      await new Promise(r=>{ rec.onstop=r; rec.stop(); });
+      mic.getTracks().forEach(t=>t.stop()); mic=null;
+      if(!chunks.length){ clear('这次没录到数据，请重试一次。'); return; }
+      const blob=new Blob(chunks,{type:chunks[0].type});
+      const buf=await audio.decodeAudioData(await blob.arrayBuffer());
+      const a=analyseClap(buf.getChannelData(0),buf.sampleRate);
+      if(!a){ clear('这段录音没有清晰的拍手声，换安静一点的位置重试。'); return; }
+      const echo=a.echoMs>0?`回声延时 ${a.echoMs.toFixed(1)} 毫秒 · 约 ${a.distance.toFixed(1)} 米`:'没找到明显回声（房间太小或吸音太多）';
+      const decay=a.t20>0?`衰减段（−5 到 −25 dB）${a.t20.toFixed(0)} 毫秒，外推混响时间约 ${(a.t20*3/1000).toFixed(2)} 秒`:'这段录音里没测到完整衰减';
+      result.textContent=echo+' · '+decay;
+      cue.textContent='读数已出。换一个距离或房间，再录一次。';
+    } catch {
+      if(current===run) clear('没能录音。请允许麦克风权限，或换一个浏览器试试。');
+    }
+  };
+  function analyseClap(x,sr) {
+    let peak=0, peakIdx=0;
+    for(let i=0;i<x.length;i++){ const v=Math.abs(x[i]); if(v>peak){peak=v; peakIdx=i;} }
+    if(peak<0.05) return null;
+    let echo=-1;
+    for(let i=peakIdx+Math.floor(0.02*sr);i<x.length-1;i++){
+      const v=Math.abs(x[i]);
+      if(v>0.12*peak && v>=Math.abs(x[i-1]) && v>=Math.abs(x[i+1])){ echo=i; break; }
+    }
+    const frame=Math.max(1,Math.floor(0.005*sr)), env=[];
+    for(let i=0;i+frame<=x.length;i+=frame){
+      let sum=0;
+      for(let j=0;j<frame;j++) sum+=x[i+j]*x[i+j];
+      env.push([i,Math.sqrt(sum/frame)]);
+    }
+    let peakEnv=0, peakEnvIdx=0;
+    env.forEach(([,v],k)=>{ if(v>peakEnv){peakEnv=v; peakEnvIdx=k;} });
+    // 标准做法：跳过最初的直达声，取 −5 dB 到 −25 dB 这段的衰减，再外推到 −60 dB
+    const at=db=>peakEnv*Math.pow(10,db/20);
+    // 要连续三帧都在阈值以下，避免被瞬时的凹陷骗到
+    const below=(thr,k0)=>{
+      for(let k=k0;k+2<env.length;k++){
+        if(env[k][1]<=thr && env[k+1][1]<=thr && env[k+2][1]<=thr) return k;
+      }
+      return -1;
+    };
+    const from=below(at(-5),peakEnvIdx);
+    const to=from<0?-1:below(at(-25),from+1);
+    const t20=(from>=0&&to>from)?(env[to][0]-env[from][0])/sr*1000:-1;
+    return {
+      echoMs: echo>0?(echo-peakIdx)/sr*1000:0,
+      distance: echo>0?343*((echo-peakIdx)/sr)/2:0,
+      t20
+    };
+  }
+  // 随机数：和电脑生成的真随机对比
+  const randStart=box.querySelector('[data-start-rand]');
+  if(randStart){
+    const digits=box.querySelector('[data-rand-digits]'), mine=box.querySelector('[data-rand-input]');
+    const stat=str=>{
+      const d=str.replace(/\D/g,'').slice(0,20);
+      const seen=new Set(d);
+      let pairs=0, run2=1, best=1;
+      for(let i=1;i<d.length;i++){
+        if(d[i]===d[i-1]){ pairs++; run2++; if(run2>best) best=run2; } else run2=1;
+      }
+      return {d, missing:d.length===20?10-seen.size:NaN, pairs, best};
+    };
+    const show=()=>{
+      const comp=stat(digits.dataset.value||'');
+      const user=mine.value?stat(mine.value):null;
+      let text='';
+      if(comp.d) text+=`电脑：${comp.d} ｜ 缺席 ${comp.missing} 个数字、相邻重复 ${comp.pairs} 对、最长连串 ${comp.best} 位`;
+      if(user&&user.d.length===20) text+=`\n你的：${user.d} ｜ 缺席 ${user.missing} 个数字、相邻重复 ${user.pairs} 对、最长连串 ${user.best} 位`;
+      result.textContent=text||'先点“生成 20 个”，或直接输入你写的 20 个数字。';
+    };
+    randStart.onclick=()=>{
+      let out='';
+      for(let i=0;i<20;i++) out+=Math.floor(Math.random()*10);
+      digits.dataset.value=out;
+      show();
+    };
+    mine.addEventListener('input',show);
+    show();
   }
   tap.addEventListener('click',()=>{
     taps.push(performance.now());
