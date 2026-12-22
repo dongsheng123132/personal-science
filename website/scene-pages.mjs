@@ -42,7 +42,10 @@ const refs={
   waterwave:['毛细波','Capillary_wave'],declination:['磁偏角','Magnetic_declination'],
   cdspectrum:['光栅','Diffraction_grating'],rainbow:['彩虹','Rainbow'],
   kettle:['沸腾','Boiling'],shadowscale:['影子','Shadow'],
-  bubblevolume:['肥皂泡','Soap_bubble'],colortemp:['色温','Color_temperature']
+  bubblevolume:['肥皂泡','Soap_bubble'],colortemp:['色温','Color_temperature'],
+  standingwave:['驻波','Standing_wave'],speakerfreq:['频率响应','Frequency_response'],
+  viscosity:['黏度','Viscosity'],hooke:['胡克定律','Hooke%27s_law'],
+  bounciness:['恢复系数','Coefficient_of_restitution'],rolling:['滚动','Rolling']
 };
 const icons={
   phone:'<rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 18h4M11 5h2"/>',
@@ -70,6 +73,7 @@ function game(s) {
     :s.tool==='beats'?'<button data-start-beat="0">同频对照</button><button data-start-beat="random">随机差频</button><p class="meta" data-cue>等响度起伏，每听到一次最响就点一下大按钮，共 5 下。</p>'
     :s.tool==='pitch'?'<button data-start-pitch>开始听音</button><p class="meta" data-cue>点“开始听音”，再对着麦克风敲杯子或吹瓶口。</p><p class="meta">需要允许麦克风权限；声音只在本机处理，不上传。</p>'
     :s.tool==='echo'?'<button data-start-echo>录一次拍手</button><p class="meta" data-cue>点完按钮，在手机旁拍一下手。</p><p class="meta">需要允许麦克风权限；录音只在本机分析，不上传、不保存。</p>'
+    :s.tool==='tone'?'<p><input type="range" min="100" max="2400" step="1" value="440" data-tone-freq aria-label="频率"><span data-tone-value>440 Hz</span>　<button data-tone-play>播放</button></p><p class="meta" data-cue>点“播放”，拖动滑块改频率。</p><p class="meta">声音只在本机播放，不上传。</p>'
     :s.tool==='color'?'<p><input type="file" accept="image/*" data-color-file aria-label="选择一张照片"></p><canvas data-color-canvas hidden></canvas><ol class="colorlist" data-color-list></ol><p class="meta" data-cue>选一张照片，再点画面取样。</p><p class="meta">照片只在本机读取，不上传。</p>'
     :s.tool==='db'?'<button data-start-db>开始测</button><button data-db-base>以当前为 0 dB</button><p class="meta" data-cue>点“开始测”，再按页面步骤换位置。</p><p class="meta">需要允许麦克风权限；只在本机算相对分贝，不做绝对声压标定。</p>'
     :s.tool==='rand'?'<button data-start-rand>生成 20 个</button><p class="meta" data-rand-digits></p><p><input data-rand-input inputmode="numeric" maxlength="20" placeholder="输入你写的 20 个数字" aria-label="你写的 20 个数字"></p><p class="meta" data-cue>先自己写好，再输进来对比。</p>':'';
@@ -100,7 +104,7 @@ export function buildScenes({page,read,esc,items,repo}) {
     <div class="fieldgrid">${shown.map(card).join('')}</div>${list.length>shown.length?`<p class="meta">还有 ${list.length-shown.length} 篇在<a href="${path(gid)}">「${groups[gid][0]}」</a>里。</p>`:''}</section>`;
   }).join('');
   page('lab/','场景实验',`<section class="fieldguide"><p class="breadcrumbs"><a href="/">首页</a> / 场景实验</p><h1>今天，在哪儿做实验？</h1><p>聚会时把手机传一圈，在家换个角度拍，或者给开发板接上两颗按钮。按器材或场景切换都行。</p>${chooser('')}
-  <p class="meta">全站 ${cards.length} 篇 AI 草稿 · 待人工复核与实测 · 做完可以去<a href="/records/">记录墙</a>看看别人怎么记</p>
+  <p><a href="/records/">看见真实记录 →</a></p><p class="meta">全站 ${cards.length} 篇 AI 草稿 · 待人工复核与实测 · 做完可以去<a href="/records/">记录墙</a>看看别人怎么记</p>
   ${sections}
   <p>想按器材找：<a href="/lab/phone/">普通手机</a>、<a href="/lab/forai/">iPhone · ForAI</a>、<a href="/lab/esp32/">ESP32</a>。想看所有页面的原始清单，去<a href="/experiments/">实验清单</a>。</p></section>`);
   for(const s of scenes) {
