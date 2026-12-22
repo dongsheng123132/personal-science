@@ -39,7 +39,10 @@ const refs={
   centripetal:['向心力','Centripetal_force'],diffusion:['扩散','Diffusion'],
   soapfilm:['薄膜干涉','Thin-film_interference'],siphon:['虹吸','Siphon'],
   benford:['本福特定律','Benford%27s_law'],heatspoon:['热传导','Thermal_conduction'],
-  waterwave:['毛细波','Capillary_wave'],declination:['磁偏角','Magnetic_declination']
+  waterwave:['毛细波','Capillary_wave'],declination:['磁偏角','Magnetic_declination'],
+  cdspectrum:['光栅','Diffraction_grating'],rainbow:['彩虹','Rainbow'],
+  kettle:['沸腾','Boiling'],shadowscale:['影子','Shadow'],
+  bubblevolume:['肥皂泡','Soap_bubble'],colortemp:['色温','Color_temperature']
 };
 const icons={
   phone:'<rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 18h4M11 5h2"/>',
