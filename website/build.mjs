@@ -86,6 +86,8 @@ const critOf=r=>((r&&r.risk&&r.risk.findings)||[]).filter(f=>f.severity==='criti
 page('','什么实验值得做？',picker(entries,reviewByTarget,signoffs,critOf,esc,true));
 page('experiments/','实验清单',picker(entries,reviewByTarget,signoffs,critOf,esc,false));
 fs.copyFileSync(path.join(import.meta.dirname,'picker.js'),path.join(out,'picker.js'));
+import { buildLab } from './lab.mjs';
+buildLab({page,read,markdown,esc});
 function lockedSource(md){
  const parts=md.split(/\n(?=## )/);
  const head=parts[0];
