@@ -45,3 +45,13 @@ body:has(.picker) main{padding-top:32px}
  .pickhead h1{font-size:26px}.pickhead a{font-size:14px}.pickbar input{width:100%}.pickbar{gap:10px}.pickbar>div{gap:6px}
  .pickbar button{padding:6px 9px;font-size:14px}.picker li{padding:16px}.picker li>a{display:block}.picker svg{float:right;width:80px;margin:32px 0 8px 10px}.picker h2{font-size:19px}.terms{font-size:13px}.terms span{margin-left:3px}.rowfoot{clear:both}.picker>p{margin-bottom:14px}
 }
+/* Gray comparison uses a single shared fill for both center patches. */
+.gray-test{min-width:0;margin:1.5rem 0;border:1px solid #cfd8e1;border-radius:12px;padding:12px}
+.gray-test label,.gray-test summary{display:inline-block;padding:10px 4px;cursor:pointer;color:#1750ab}
+.gray-test summary{display:list-item}
+.patches{display:flex;margin:10px 0}
+.patches span{width:50%;aspect-ratio:1;display:grid;place-items:center;background:#222}
+.patches span+span,#swap:checked~.patches span:first-child{background:#eee}
+#swap:checked~.patches span+span{background:#222}
+#same:checked~.patches span{background:#bbb}
+.patches span:after{content:"";width:32%;aspect-ratio:1;background:#888}

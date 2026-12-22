@@ -41,7 +41,8 @@ export function picker(entries, reviews, signoffs, critical, esc, home) {
  };
  const filters=[[ '',home?'全部精选':'全部'],...home?[]:[['pick','精选']],['short','30 分钟内'],['cheap','20 元内'],['saved',home?'已收藏精选':'我的收藏']];
  return `<div class="picker"><div class="pickhead"><h1>${home?'什么实验值得做？':'实验清单'}</h1><a href="${home?'/experiments/':'/'}">${home?`全部 ${entries.length} 份方案`:'返回精选'} →</a></div>
- <p>${home?'先选一个想弄明白的问题。这里按器材、耗时和能观察到的变化挑选。':'含待复核和已锁定的方案。费用按页面估算，动手前请先看评审与安全说明。'}</p>
+  <p>${home?'先选一个想弄明白的问题。这里按器材、耗时和能观察到的变化挑选。':'含待复核和已锁定的方案。费用按页面估算，动手前请先看评审与安全说明。'}</p>
+  <p><a href="/lab/">桌面实验专题 · 6 篇新草稿和空白记录表 →</a></p>
  <div class="pickbar" hidden><input type="search" aria-label="搜索问题或器材" placeholder="搜问题、器材，如手机、温度计"><div>${filters.map(([key,label])=>`<button data-filter="${key}" aria-pressed="${!key}">${label}</button>`).join('')}</div></div>
  <div class="pickbody"><div><div class="pickcount" role="status"></div><ul>${shown.map(row).join('')}</ul><div class="nohit" hidden>当前没有匹配项。<button>清除筛选</button> · <a href="/experiments/">看完整清单</a></div></div>
  <aside><h2>动手之前</h2><p>精选看的是问题是否值得研究。方案可能有误，先看风险提示，步骤锁定的请勿尝试。</p><a href="/review/">查看风险公示 →</a><hr><h2>做完了吗？</h2><p>记下测量值、实验条件和意外发现。没成功也值得分享。</p><a href="/results/">看记录怎么写 →</a><hr><a href="/daily/">采集归档</a>　<a href="/candidates/">候选灵感</a><p>采集资料与 AI 草稿仅供选题。</p></aside></div></div><script src="/picker.js"></script>`;
