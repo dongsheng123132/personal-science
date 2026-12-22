@@ -1,3 +1,4 @@
+import { picker } from './picker.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { marked } from 'marked';
@@ -26,7 +27,7 @@ function markdown(text,source,lang){
  renderer.image=({text})=>`<span>${esc(text)}</span>`;
  return marked.parse(text.replace(/<!--[\s\S]*?-->/g,''),{renderer});
 }
-const nav=[['/sources/','参考资料'],['/experiments/','实验清单'],['/daily/','每日候选'],['/rules/','规则'],['/drafts/','AI 草稿'],['/review/','风险公示'],['/fix/','待修'],['/manifesto/','宣言'],['/contribute/','参与贡献']];
+const nav=[['/','值得做'],['/experiments/','实验清单'],['/sources/','参考资料'],['/daily/','采集归档'],['/rules/','规则'],['/drafts/','AI 草稿'],['/review/','风险公示'],['/fix/','待修'],['/manifesto/','宣言'],['/contribute/','参与贡献']];
 const navEn=[['/en/experiments/','Experiments'],['/en/manifesto/','Manifesto'],['/en/contribute/','Contribute'],['/en/charter/','Charter']];
 const ZH_ORIGIN=process.env.PS_ORIGIN_ZH||'https://ps.u-claw.org.cn';
 const EN_ORIGIN=process.env.PS_ORIGIN_EN||ZH_ORIGIN;
@@ -50,38 +51,41 @@ function ldFor(url,title,body,lang){
 function page(url,title,body,lang){const en=lang==='en';const canon=(en?EN_ORIGIN:ZH_ORIGIN)+'/'+(url||'');const dir=path.join(out,url);fs.mkdirSync(dir,{recursive:true});fs.writeFileSync(path.join(dir,'index.html'),`<!doctype html><html lang="${en?'en':'zh-CN'}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="${en?'Run real science experiments with everyday tools and AI. Personal Science — a list of experiments you can do at home.':'用身边的工具和 AI，开始你的第一个科学实验。Personal Science 个人科学实验清单。'}"><title>${esc(title)} · Personal Science</title><link rel="canonical" href="${canon}">${url===''||url==='en/'?'<link rel="alternate" hreflang="zh-CN" href="'+ZH_ORIGIN+'/"><link rel="alternate" hreflang="en" href="'+EN_ORIGIN+'/en/"><link rel="alternate" hreflang="x-default" href="'+ZH_ORIGIN+'/">':''}<link rel="stylesheet" href="/style.css"><meta property="og:type" content="website"><meta property="og:site_name" content="Personal Science"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(ogDesc(en))}"><meta property="og:url" content="${canon}"><meta property="og:image" content="https://ps.u-claw.org.cn/og.png"><meta name="twitter:card" content="summary_large_image"><link rel="alternate" type="application/rss+xml" title="贺去病 · 博客" href="https://www.hequbing.com/rss.xml"><script type="application/ld+json">${JSON.stringify(ldFor(url,title,body,lang))}</script></head><body><header><a class="brand" href="${en?'/en/':'/'}">Personal Science<span>${en?'one person = one lab':'个人科学'}</span></a><nav>${(en?navEn:nav).map(([u,t])=>`<a href="${u}" ${url===u.slice(1)?'aria-current="page"':''}>${t}</a>`).join('')}</nav><a class="lang-switch" href="${en?'/':'/en/'}" hreflang="${en?'zh-CN':'en'}">${en?'中文':'English'}</a><a class="github" href="${repo}">GitHub ↗</a></header><main>${body}</main><footer><div><b>${en?'One person can start exploring.':'一个人，也可以开始探索。'}</b><p>${en?'Ask a question · Measure it yourself · Let AI help analyze · Share the result':'提出问题 · 动手测量 · 让 AI 帮你分析 · 分享结果'}</p></div><div>${en?`<a href="/en/charter/">Charter</a> · <a href="/en/manifesto/">Manifesto</a> · <a href="/en/contribute/">Contribute</a> · <a href="/" hreflang="zh-CN">中文</a><p>Content CC0 · A plan is not a verified result · Updated <time datetime="${SITE_UPDATED}">${SITE_UPDATED}</time></p>`:`<a href="/charter/">章程</a> · <a href="/results/">实验记录</a> · <a href="/en/" hreflang="en">English</a><p>内容 CC0 · 实验方案不等于实测验证 · 最后更新 <time datetime="${SITE_UPDATED}">${SITE_UPDATED}</time></p>`}</div></footer></body></html>`);}
 const entries=files.map(file=>{const text=read('experiments/'+file);const field=n=>(text.match(new RegExp('\\| \\*\\*'+n+'\\*\\* \\| (.*?) \\|'))||[])[1]||'见实验页';return {file,text,title:text.split('\n')[0].replace(/^# /,''),intro:(text.match(/^> (.+)$/m)||[])[1]||'',cost:field('花费'),time:field('时间'),slug:file.slice(0,-3)};});
 const card=e=>`<a class="card" href="/experiments/${e.slug}/"><div class="meta">${esc(e.time)} <span>${esc(e.cost)}</span></div><h3>${esc(e.title)}</h3><p>${esc(e.intro)}</p><strong>看看怎么做 →</strong></a>`;
-const picks=['blind-cola','galileo-inclined-plane','polarization-tape','eratosthenes'].map(s=>entries.find(e=>e.slug===s)).filter(Boolean);
 
 // ---- 每日归档（feed/archive/*.json + inbox/candidates-archive/*.md）----
 const drafts=ls('inbox/designs').filter(n=>n.endsWith('.md')&&n!=='README.md').sort().reverse();
 const draftDate=f=>(f.match(/^(\d{4}-\d{2}-\d{2})/)||[])[1]||'';
 const latestDraft=drafts[0]||'', latestDraftDate=draftDate(latestDraft);
-const draftCount=drafts.filter(f=>draftDate(f)===latestDraftDate).length;
 const isWikiJunk=it=>/wiki/i.test(String(it.source||''))&&!it.title_signal&&!(it.obj_hits||[]).length&&!(it.per_hits||[]).length&&!(it.modern_hits||[]).length;
-const feedArch=ls('feed/archive').filter(n=>/^\d{4}-\d{2}-\d{2}\.json$/.test(n)).map(n=>{const j=readJSON('feed/archive/'+n)||{};const items=(j.items||[]).filter(it=>it&&it.title&&!isWikiJunk(it));return{date:n.slice(0,10),count:items.length,items};}).sort((a,b)=>b.date.localeCompare(a.date));
+const discovery=readJSON('website/discovery.json');
+const feedArch=ls('feed/archive').filter(n=>/^\d{4}-\d{2}-\d{2}\.json$/.test(n)).map(n=>{const j=readJSON('feed/archive/'+n)||{};// The second collection on Dec 22 overwrote the first six entries (5fb325f).
+ const earlier=n.slice(0,10)===discovery?.date?new Set(discovery.restoreIds):null;
+ const recovered=earlier?(readJSON('feed/pool-archive/'+n)?.items||[]).filter(i=>earlier.has(i.id)):[];
+ const combined=[...(j.items||[]),...recovered];
+ const items=combined.filter((it,i)=>!earlier||combined.findIndex(x=>x.url===it.url)===i).filter(it=>it&&it.title&&!isWikiJunk(it));return{date:n.slice(0,10),count:items.length,items};}).sort((a,b)=>b.date.localeCompare(a.date));
 const candArch=ls('inbox/candidates-archive').filter(n=>/^\d{4}-\d{2}-\d{2}\.md$/.test(n)).map(n=>({date:n.slice(0,10),text:read('inbox/candidates-archive/'+n)})).sort((a,b)=>b.date.localeCompare(a.date));
+if(discovery&&!candArch.some(c=>c.date===discovery.date)){
+ candArch.push(discovery);
+ candArch.sort((a,b)=>b.date.localeCompare(a.date));
+}
 const feedMap=new Map(feedArch.map(x=>[x.date,x])), candMap=new Map(candArch.map(x=>[x.date,x]));
 const allDates=[...new Set([...feedArch.map(x=>x.date),...candArch.map(x=>x.date)])].sort((a,b)=>b.localeCompare(a));
 const reviews=ls('reviews').filter(n=>n.endsWith('.json')).map(n=>readJSON('reviews/'+n)).filter(Boolean).sort((a,b)=>String(b.date).localeCompare(String(a.date)));
 const RISK_ZH={high:'高风险 · 已拦下',medium:'中风险 · 待人工',low:'低风险'};
 const statusZh=(r)=>({published:'已发布',held:'未通过自动发布，等人工处理',rejected:'已否决',retracted:'已撤回'}[r.status]||r.status||'');
 const issueMap=readJSON('reviews/issues.json')||{};
-const TRANS=readJSON('feed/translations.json')||{};
+const TRANS={...discovery?.translations,...readJSON('feed/translations.json')};
 const zhOf=t=>TRANS[String(t||'').trim()]||t;
 const humanMark=(r)=>r.human_reviewed?'<span class="humanbadge">人工复核 · 仅供参考，不作为正式推荐</span>':'';
 const countH3=md=>(md.match(/^### /gm)||[]).length;
 const candCount=md=>{const m=md.match(/筛出\s*\**\s*(\d+)\s*条/);return m?+m[1]:countH3(md)};
-const latest=readJSON('feed/latest.json')||{date:'',count:0,items:[]};
-const todayFeed=feedMap.get(latest.date), todayCand=candMap.get(latest.date);
-const todayFeedN=todayFeed?todayFeed.count:(latest.count||0), todayCandN=todayCand?candCount(todayCand.text):0;
-const todayItems=((todayFeed?todayFeed.items:latest.items)||[]).slice(0,3);
-const todayStrip=`<section class="strip today"><div><small>今日更新 · ${esc(latest.date)}</small><h2>今天抓到 ${todayFeedN} 条新发现、AI 筛出 ${todayCandN} 条候选，产出 ${draftCount} 份 AI 草稿。</h2><p class="lead" style="font-size:15px;margin:12px 0 0">每天 06:17，机器人在网上找「一个人在家能重做的实验」，AI 再按章程筛一遍。</p></div><div>${todayItems.length?`<ul class="tinylist">${todayItems.map(i=>`<li><a href="${esc(i.url)}" target="_blank" rel="noopener noreferrer">${esc(zhOf(i.title))}</a> <span class="meta">${esc(i.source||'')}</span></li>`).join('')}</ul>`:''}<p><a href="/daily/">看每一天 →</a> · <a href="/drafts/">AI 草稿 →</a> · <a href="/candidates/">今天的候选 →</a></p></div></section>`;
 
-page('','把好奇心变成实验',`<section class="hero"><div class="eyebrow">PERSONAL SCIENCE / 科研平权</div><h1>别只问为什么。<br>亲手试一试。</h1><p>可乐真的喝得出区别吗？光能被一根头发挡出条纹吗？<br>用身边的工具提出问题，让 AI 帮你设计、记录和分析。</p><div class="actions"><a class="button" href="/experiments/">找一个实验开始 →</a><a class="secondary" href="/contribute/">贡献你的好奇心</a></div><div class="stats"><span><b>${entries.length}</b> 份实验方案</span><span>年代不限，兴趣优先</span><span>手机 · AI · ESP32</span></div></section>${todayStrip}<section><div class="section-title"><h2>从一个小问题开始</h2><a href="/experiments/">查看全部 →</a></div><div class="grid">${picks.map(card).join('')}</div></section><section class="strip"><div><small>AI 在这里做什么？</small><h2>让一个人的想法，<br>多几双帮忙的手。</h2></div><div><p><b>动手前</b>　比较实验方案，梳理变量，估算需要的量程。</p><p><b>动手后</b>　从视频提取数据，写分析脚本，画图和检查误差。</p><p><b>有了结果</b>　追问还有什么解释，再设计下一次实验。</p><a href="/drafts/">看看 AI 正在设计什么 →</a></div></section><section><h2>科学的入口，可以是一张桌子。</h2><p class="lead">给好奇的上班族、老师、学生、产品经理，也给每一个想亲手验证想法的人。经典实验和生活里的小问题，都值得重新做一次。</p><div class="actions"><a class="button" href="${repo}/issues/new/choose">提一个实验点子</a><a class="secondary" href="${repo}">Star / Fork / 提 PR ↗</a></div></section>`);
-page('experiments/','实验清单',`<div class="eyebrow">EXPLORE</div><h1>今天想验证什么？</h1><p class="lead">${entries.length} 份方案。从你手边的材料开始。预算和时间是参考，动手前请先读器材、方法与安全说明。</p><label class="search">搜索实验 <input id="search" type="search" placeholder="试试：手机、光、电池、植物…"></label><h2>全部实验</h2><ul class="grid" id="cards">${entries.map(e=>'<li>'+card(e)+'</li>').join('')}</ul><p id="empty" hidden>没有匹配的实验。换个词试试，或去 GitHub 提个新点子。</p><script>document.querySelector('#search').oninput=e=>{let count=0;document.querySelectorAll('#cards .card').forEach(c=>{c.hidden=!c.textContent.toLowerCase().includes(e.target.value.toLowerCase());if(!c.hidden)count++});document.querySelector('#empty').hidden=count>0}</script>`);
 const reviewByTarget=new Map(reviews.filter(r=>r.target).map(r=>[r.target,r]));
 const signoffs=(readJSON('maintenance/signoffs.json')||{}).signoffs||{};
 const critOf=r=>((r&&r.risk&&r.risk.findings)||[]).filter(f=>f.severity==='critical').length;
+page('','什么实验值得做？',picker(entries,reviewByTarget,signoffs,critOf,esc,true));
+page('experiments/','实验清单',picker(entries,reviewByTarget,signoffs,critOf,esc,false));
+fs.copyFileSync(path.join(import.meta.dirname,'picker.js'),path.join(out,'picker.js'));
 function lockedSource(md){
  const parts=md.split(/\n(?=## )/);
  const head=parts[0];
@@ -99,14 +103,14 @@ for(const e of entries){
  const reportUrl=`${repo}/issues/new?template=result-report.md&title=${encodeURIComponent('结果：'+e.title)}`;
  page(`experiments/${e.slug}/`,e.title,`<div class="breadcrumbs"><a href="/experiments/">← 全部实验</a></div>${rbanner}${signBadge}<div class="notice">这是实验方案，尚不代表经过实测验证。请先阅读安全说明；保留原始数据，AI 的分析也需要核对。</div><article>${body}</article><div class="actions"><a class="button" href="${reportUrl}">我做了，回传结果 →</a><a class="secondary" href="${repo}/edit/main/experiments/${e.file}">改进这份方案 ↗</a></div>`);
 }
-for(const [src,slug] of Object.entries(docs)){if(src==='README.md')continue;if(!fs.existsSync(path.join(root,src)))continue;page(slug+'/',{'manifesto':'我们的宣言','charter':'项目章程','contribute':'参与贡献','results':'实验记录','candidates':'每日发现','rules':'挑选规则'}[slug],`<div class="eyebrow">PERSONAL SCIENCE</div>${slug==='candidates'?'<div class="notice">AI 筛选的候选，仅供发现灵感；不是已经核实的实验方案。下面是今天的清单，历史清单见 <a href="/daily/">每日候选</a>。</div>':''}<article>${markdown(read(src),src)}</article>`);}
+for(const [src,slug] of Object.entries(docs)){if(src==='README.md')continue;if(!fs.existsSync(path.join(root,src)))continue;page(slug+'/',{'manifesto':'我们的宣言','charter':'项目章程','contribute':'参与贡献','results':'实验记录','candidates':'每日发现','rules':'挑选规则'}[slug],`<div class="eyebrow">PERSONAL SCIENCE</div>${slug==='candidates'?'<div class="notice">AI 筛选的候选，仅供发现灵感；不是已经核实的实验方案。下面是最近一次筛选的清单，历史清单见 <a href="/daily/">每日候选</a>。</div>':''}<article>${markdown(slug==='candidates' && discovery && candArch[0]===discovery?discovery.text:read(src),src)}</article>`);}
 
 // ---- 每日候选：索引 + 按天页面 ----
-page('daily/','每日候选 · 按天看',`<div class="eyebrow">DAILY</div><h1>每天，AI 都在找新问题。</h1><p class="lead">共 ${allDates.length} 天。机器人在哪一天看到什么、AI 觉得哪几条值得做，都按天留着——这是一条能往回翻的「好奇心流水账」。</p><div class="daylist">${allDates.map((d,idx)=>{const f=feedMap.get(d),c=candMap.get(d);const fc=f?f.count:0,cc=c?candCount(c.text):0;const meta=[cc?`${cc} 条候选`:'',fc?`${fc} 条新发现`:''].filter(Boolean).join(' · ');const top=(f&&f.items&&f.items[0])?`<em>${esc(f.items[0].title)}</em>`:'';return `<a class="dayrow${idx===0?' latest':''}" href="/daily/${d}/"><b>${d}</b><span class="meta">${meta||'暂无新发现'}</span><span class="daytop">${top}</span><span class="go">→</span></a>`}).join('')}</div>`);
+page('daily/','每日候选 · 按天看',`<div class="eyebrow">DAILY</div><h1>按日期看采集与筛选记录</h1><p class="lead">共 ${allDates.length} 天。机器人在哪一天看到什么、AI 觉得哪几条值得做，都按天留着——这是一条能往回翻的「好奇心流水账」。</p><div class="daylist">${allDates.map((d,idx)=>{const f=feedMap.get(d),c=candMap.get(d);const fc=f?f.count:0,cc=c?candCount(c.text):0;const meta=[cc?`${cc} 条候选`:'',fc?`${fc} 条新发现`:''].filter(Boolean).join(' · ');const top=(f&&f.items&&f.items[0])?`<em>${esc(f.items[0].title)}</em>`:'';return `<a class="dayrow${idx===0?' latest':''}" href="/daily/${d}/"><b>${d}</b><span class="meta">${meta||'暂无新发现'}</span><span class="daytop">${top}</span><span class="go">→</span></a>`}).join('')}</div>`);
 for(const d of allDates){const f=feedMap.get(d),c=candMap.get(d);const i=allDates.indexOf(d);const prev=allDates[i+1],next=allDates[i-1];
  const candBody=c?`<article>${markdown(c.text.replace(/^# .*\n+/,''),'inbox/candidates-archive/'+d+'.md')}</article>`:'';
  const rawBody=f&&f.items.length?`<h2>那天的原始发现 <small style="font-weight:400">${f.count} 条</small></h2><ul class="rawlist">${f.items.map(it=>`<li><a href="${esc(it.url)}" target="_blank" rel="noopener noreferrer">${esc(zhOf(it.title))}</a><span class="meta">${esc(it.source||'')}${it.published?' · '+esc(it.published):''}${it.score?' · '+esc(String(it.score))+' 分':''}</span>${it.summary?`<p>${esc(it.summary)}</p>`:''}${it.why?`<p class="why">▸ ${esc(it.why)}</p>`:''}</li>`).join('')}</ul>`:'';
- page(`daily/${d}/`,`${d} 的候选`,`<div class="breadcrumbs"><a href="/daily/">← 每日候选</a></div><h1>${d}</h1><p class="lead">那天机器人抓到 ${f?f.count:0} 条新发现，AI 从候选池里筛出 ${c?candCount(c.text):0} 条候选。</p>${candBody}${rawBody}<p><a href="/pool/${d}/">看那天完整的候选池（含没入选的）→</a></p><div class="actions">${prev?`<a class="secondary" href="/daily/${prev}/">← ${prev}</a>`:''}${next?`<a class="secondary" href="/daily/${next}/">${next} →</a>`:''}</div>`);}
+ page(`daily/${d}/`,`${d} 的候选`,`<div class="breadcrumbs"><a href="/daily/">← 每日候选</a></div><h1>${d}</h1><p class="lead">那天机器人抓到 ${f?f.count:0} 条新发现。${c?`AI 筛出 ${candCount(c.text)} 条候选。`:"当天没有 AI 筛选记录。"}</p>${candBody}${rawBody}<p><a href="/pool/${d}/">看那天完整的候选池（含没入选的）→</a></p><div class="actions">${prev?`<a class="secondary" href="/daily/${prev}/">← ${prev}</a>`:''}${next?`<a class="secondary" href="/daily/${next}/">${next} →</a>`:''}</div>`);}
 
 
 // ---- 候选池：全部公开（含没入选的）+ 每条的信号 ----
@@ -158,6 +162,7 @@ const fsev=s=>({critical:'必须拦',warn:'要人看',info:'提示'}[s]||s);
 
 referencePages(page,esc);
 fs.copyFileSync(path.join(import.meta.dirname,'style.css'),path.join(out,'style.css'));
+fs.appendFileSync(path.join(out,'style.css'),'\n'+read('website/picker.css'));
 // og:image 之前指向一个不存在的 /og.png（线上 404）。用仓库里已有的 feed/preview.png（1200x1080）。
 for (const cand of ['og-source.png','../feed/preview.png','../feed/preview.jpg']) {
   if (fs.existsSync(path.join(import.meta.dirname,cand))) {
