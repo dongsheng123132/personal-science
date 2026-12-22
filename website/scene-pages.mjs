@@ -36,7 +36,10 @@ const refs={
   screenpixels:['每英寸像素','Pixels_per_inch'],balance:['天平','Weighing_scale'],
   glow:['磷光','Phosphorescence'],afterimage:['后像','Afterimage'],
   flicker:['滚动快门','Rolling_shutter'],inertia:['惯性','Inertia'],
-  centripetal:['向心力','Centripetal_force'],diffusion:['扩散','Diffusion']
+  centripetal:['向心力','Centripetal_force'],diffusion:['扩散','Diffusion'],
+  soapfilm:['薄膜干涉','Thin-film_interference'],siphon:['虹吸','Siphon'],
+  benford:['本福特定律','Benford%27s_law'],heatspoon:['热传导','Thermal_conduction'],
+  waterwave:['毛细波','Capillary_wave'],declination:['磁偏角','Magnetic_declination']
 };
 const icons={
   phone:'<rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 18h4M11 5h2"/>',
@@ -78,14 +81,25 @@ function hardware(s,read,esc) {
 export function buildScenes({page,read,esc,items,repo}) {
   const cards=[...scenes,...items.map(i=>({...i,tags:i.id==='gray-pair'?['desk','phone']:['desk']}))];
   const card=s=>`<a class="fieldcard" href="${path(s.id)}"><small>${groups[s.tags[0]][0]}　·　${s.people?s.people+'　·　'+s.time+' 分钟':s.time}</small><strong>${s.title}</strong><span>${s.note}</span><b>${s.tool?'打开即玩':s.wire?'附接线和程序':s.app?'含 ForAI 拍法':s.tag||'手机相机'} ↗</b></a>`;
-  for(const id of ['',...activities,...equipment]) {
-    const list=id?cards.filter(s=>s.tags.includes(id)):cards;
-    const [title,desc]=groups[id]||['今天，在哪儿做实验？','聚会时把手机传一圈，在家试着换个角度拍，或者给开发板接上两颗按钮。'];
-    page(id?`lab/${id}/`:'lab/',title,`<section class="fieldguide"><p class="breadcrumbs"><a href="/">首页</a> / <a href="/lab/">场景实验</a></p><h1>${title}</h1><p>${desc}</p>${chooser(id)}
+  for(const id of [...activities,...equipment]) {
+    const list=cards.filter(s=>s.tags.includes(id));
+    const [title,desc]=groups[id];
+    page(`lab/${id}/`,title,`<section class="fieldguide"><p class="breadcrumbs"><a href="/">首页</a> / <a href="/lab/">场景实验</a></p><h1>${title}</h1><p>${desc}</p>${chooser(id)}
     <p class="meta">${list.length} 篇 AI 草稿 · 待人工复核与实测 · 可按器材或场景切换</p>
     <div class="fieldgrid">${list.map(card).join('')}</div>
-    <p>做完先写下改变了什么、哪些条件没变，再看有没有别的解释。<a href="/results/">看记录怎么写 →</a></p></section>`);
+    <p>做完先写下改变了什么、哪些条件没变，再看有没有别的解释。<a href="/records/">看别人的记录 →</a>　<a href="/results/">记录怎么写 →</a></p></section>`);
   }
+  // 落地页按场景分组，避免七十多张卡平铺成一片
+  const sections=activities.map(gid=>{
+    const list=cards.filter(s=>s.tags.includes(gid));
+    const shown=list.slice(0,4);
+    return `<section class="group"><div class="grouphead"><h2><a href="${path(gid)}">${groups[gid][0]}</a></h2><span class="meta">${list.length} 篇 · <a href="${path(gid)}">看全部 →</a></span></div>
+    <div class="fieldgrid">${shown.map(card).join('')}</div>${list.length>shown.length?`<p class="meta">还有 ${list.length-shown.length} 篇在<a href="${path(gid)}">「${groups[gid][0]}」</a>里。</p>`:''}</section>`;
+  }).join('');
+  page('lab/','场景实验',`<section class="fieldguide"><p class="breadcrumbs"><a href="/">首页</a> / 场景实验</p><h1>今天，在哪儿做实验？</h1><p>聚会时把手机传一圈，在家换个角度拍，或者给开发板接上两颗按钮。按器材或场景切换都行。</p>${chooser('')}
+  <p class="meta">全站 ${cards.length} 篇 AI 草稿 · 待人工复核与实测 · 做完可以去<a href="/records/">记录墙</a>看看别人怎么记</p>
+  ${sections}
+  <p>想按器材找：<a href="/lab/phone/">普通手机</a>、<a href="/lab/forai/">iPhone · ForAI</a>、<a href="/lab/esp32/">ESP32</a>。想看所有页面的原始清单，去<a href="/experiments/">实验清单</a>。</p></section>`);
   for(const s of scenes) {
     const [label,url]=refs[s.ref];
     const related=scenes.filter(i=>i.id!==s.id&&i.tags.includes(s.tags[0])).slice(0,2);

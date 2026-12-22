@@ -100,3 +100,9 @@ body:has(.picker) main{padding-top:32px}
 .rrow h3{margin:4px 0 8px;font-size:18px}
 .rtable{width:100%;border-collapse:collapse;font-size:14px;margin-top:8px}
 .rtable th,.rtable td{border:1px solid #dbe2ec;padding:6px 8px;text-align:left}
+
+.fieldguide .group{margin:26px 0}
+.grouphead{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid #dde5ee;padding-top:16px}
+.grouphead h2{margin:0;font-size:22px}
+.grouphead h2 a{color:inherit;text-decoration:none}
+.grouphead h2 a:hover{color:#2057bd}
