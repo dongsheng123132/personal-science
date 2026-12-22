@@ -1,0 +1,47 @@
+body:has(.picker){background:#f4f6f9;color:#142f4e}
+body:has(.picker) header{gap:18px;padding:14px max(20px,calc(50vw - 548px))}
+body:has(.picker) nav{gap:16px}
+body:has(.picker) main{padding-top:32px}
+.picker [hidden]{display:none!important}
+.pickhead,.pickbar,.rowfoot,.pickbar>div{display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.pickhead h1{font-size:36px;margin:0;letter-spacing:-1px}
+.picker>p,.picker aside p{font-size:15px;color:#51647a;margin:10px 0 22px}
+.picker button,.picker input{font:inherit;color:inherit;border:1px solid #ced8e4;border-radius:8px;background:white;padding:8px 14px;font-size:15px;min-height:44px}
+.picker button{cursor:pointer}
+.picker button:hover,.picker input:hover,.picker li:hover{border-color:#7296c8}
+.picker button[aria-pressed=true]{background:#2057bd;color:white;border-color:#2057bd}
+.pickbar{justify-content:flex-start;gap:14px}
+.pickbar input{width:min(100%,340px)}
+.pickbar>div{justify-content:flex-start}
+.pickbody{display:grid;grid-template-columns:minmax(0,1fr) 272px;gap:24px;align-items:start}
+.pickcount{margin:16px 0 10px;color:#51647a;font-size:13px}
+.picker ul{list-style:none;margin:0;padding:0}
+.picker li,.picker aside,.nohit{border:1px solid #dbe2ec;border-radius:14px;background:white;padding:22px;margin-bottom:16px}
+.picker li>a{display:flex;gap:24px;color:inherit;align-items:center;text-decoration:none}
+.picker svg{width:29%;background:#e8f1ff;border-radius:10px;flex:none}
+.picker li:nth-child(2) svg{background:#e3f6f7}
+.picker li:nth-child(3) svg{background:#eff6e7}
+.picker li:nth-child(4) svg{background:#fff2de}
+.picker h2{font-size:22px;line-height:1.4;margin:9px 0 6px}
+.picker li>a:hover h2{color:#2057bd}
+.summary p{margin:4px 0;font-size:15px;color:#415673;line-height:1.55}
+.terms,.kit,.summary .tip,.rowfoot{font-size:14px}
+.terms b{color:#174eae}
+.terms span{margin-left:10px;color:#82500c;background:#fff4db;padding:3px 8px;border-radius:5px;font-size:13px;white-space:nowrap}
+.terms .warn{background:#fff0ed;color:#a03424}
+.kit{margin-top:10px;font-weight:600}
+.summary .tip{color:#685431}
+.rowfoot{margin-top:14px;padding-top:10px;border-top:1px solid #edf0f5}
+.rowfoot button{padding:5px 16px;color:#2057bd;font-size:14px}
+.picker aside{margin-top:49px;border-top:3px solid #2057bd}
+.picker aside h2{font-size:18px;margin-top:0}
+.picker aside p{margin-bottom:10px}
+.picker aside hr{border:0;border-top:1px solid #dbe2ec;margin:22px 0}
+@media(max-width:950px){.pickbody{grid-template-columns:1fr;gap:0}.picker aside{margin-top:16px}}
+@media(max-width:760px){
+ body:has(.picker) header{gap:8px 16px;padding:10px 16px;display:flex;flex-wrap:wrap}
+ body:has(.picker) .brand{margin-right:auto}body:has(.picker) nav{width:100%;order:4;flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;padding:4px 0}
+ body:has(.picker) main{padding:24px 16px}
+ .pickhead h1{font-size:26px}.pickhead a{font-size:14px}.pickbar input{width:100%}.pickbar{gap:10px}.pickbar>div{gap:6px}
+ .pickbar button{padding:6px 9px;font-size:14px}.picker li{padding:16px}.picker li>a{display:block}.picker svg{float:right;width:80px;margin:32px 0 8px 10px}.picker h2{font-size:19px}.terms{font-size:13px}.terms span{margin-left:3px}.rowfoot{clear:both}.picker>p{margin-bottom:14px}
+}
