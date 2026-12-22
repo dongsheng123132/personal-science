@@ -10,7 +10,10 @@ const refs={
   perspective:['透视与拍摄距离','Perspective_distortion'],speed:['速率与距离','Speed'],
   spin:['每分钟转数','Revolutions_per_minute'],angle:['倾角计','Inclinometer'],
   adc:['乐鑫 ADC 文档','https://docs.espressif.com/projects/arduino-esp32/en/latest/api/adc.html'],
-  gpio:['乐鑫 GPIO 文档','https://docs.espressif.com/projects/arduino-esp32/en/latest/api/gpio.html']
+  gpio:['乐鑫 GPIO 文档','https://docs.espressif.com/projects/arduino-esp32/en/latest/api/gpio.html'],
+  moon:['角直径','Angular_diameter'],noon:['太阳时与时差','Solar_time'],
+  penumbra:['本影与半影','Umbra,_penumbra_and_antumbra'],beats:['拍（声学）','Beat_(acoustics)'],
+  chair:['角动量','Angular_momentum'],floors:['气压高度公式','Barometric_formula']
 };
 const icons={
   phone:'<rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 18h4M11 5h2"/>',
@@ -30,7 +33,8 @@ function sheet(s) {
   <div class="rawsheet" tabindex="0"><table><thead><tr>${s.columns.map(x=>`<th>${x}</th>`).join('')}</tr></thead><tbody>${rows.map(row=>`<tr>${row.map(()=>'<td>　</td>').join('')}</tr>`).join('')}</tbody></table></div>`;
 }
 function game(s) {
-  const beats=s.tool==='beat'?'<button data-count="13">有声 · 13 拍</button><button data-count="4">静音 · 只响前 4 拍</button><p class="meta" data-cue>选一组，听四拍，从第五拍开始点。</p>':'';
+  const beats=s.tool==='beat'?'<button data-count="13">有声 · 13 拍</button><button data-count="4">静音 · 只响前 4 拍</button><p class="meta" data-cue>选一组，听四拍，从第五拍开始点。</p>'
+    :s.tool==='beats'?'<button data-start-beat="0">同频对照</button><button data-start-beat="random">随机差频</button><p class="meta" data-cue>等响度起伏，每听到一次最响就点一下大按钮，共 5 下。</p>':'';
   return `<div class="play" data-play="${s.tool}" hidden>${beats}<button class="hit" type="button"></button><output aria-live="polite"></output><button type="button" data-reset>重新开始</button></div><script src="/play.js" defer></script><noscript>本页计时需要启用 JavaScript。</noscript>`;
 }
 function hardware(s,read,esc) {
