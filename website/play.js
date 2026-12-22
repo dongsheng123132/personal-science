@@ -216,7 +216,42 @@
       t20
     };
   }
-  // 声级计：显示相对分贝，并可把当前读数设为 0 dB 基准
+  // 取色器：读照片里某一点的 RGB，用来比较颜色与亮度
+  const colorFile=box.querySelector('[data-color-file]');
+  if(colorFile){
+    const canvas=box.querySelector('[data-color-canvas]');
+    const list=box.querySelector('[data-color-list]');
+    const ctx=canvas.getContext('2d',{willReadFrequently:true});
+    colorFile.onchange=async()=>{
+      const file=colorFile.files&&colorFile.files[0];
+      if(!file) return;
+      let bitmap;
+      try { bitmap=await createImageBitmap(file,{imageOrientation:'from-image'}); }
+      catch { bitmap=await createImageBitmap(file); }
+      const scale=Math.min(1,1600/Math.max(bitmap.width,bitmap.height));
+      canvas.width=Math.max(1,Math.round(bitmap.width*scale));
+      canvas.height=Math.max(1,Math.round(bitmap.height*scale));
+      ctx.drawImage(bitmap,0,0,canvas.width,canvas.height);
+      canvas.hidden=false;
+      if(list) list.innerHTML='';
+      if(cue) cue.textContent='点画面任意位置取样，可以连着取好几个点。';
+    };
+    canvas.addEventListener('click',event=>{
+      const rect=canvas.getBoundingClientRect();
+      const x=Math.round((event.clientX-rect.left)*canvas.width/rect.width);
+      const y=Math.round((event.clientY-rect.top)*canvas.height/rect.height);
+      if(x<0||y<0||x>=canvas.width||y>=canvas.height) return;
+      const d=ctx.getImageData(x,y,1,1).data;
+      const hex='#'+[d[0],d[1],d[2]].map(v=>v.toString(16).padStart(2,'0')).join('');
+      const light=Math.round(0.2126*d[0]+0.7152*d[1]+0.0722*d[2]);
+      const item=document.createElement('li');
+      item.style.borderLeft='14px solid '+hex;
+      item.textContent=`${hex}　R ${d[0]}　G ${d[1]}　B ${d[2]}　亮度 ${light}`;
+      if(list) list.append(item);
+      result.textContent=`最近一次取样：${hex}（亮度 ${light}）`;
+    });
+  }
+  // 声级计：显示相对分贝，并可把当前读数设为 0 dB 基准，并可把当前读数设为 0 dB 基准
   const startDb=box.querySelector('[data-start-db]');
   if(startDb){
     const baseBtn=box.querySelector('[data-db-base]');
