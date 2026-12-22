@@ -24,7 +24,10 @@ const refs={
   espnoise:['硬件随机数发生器','Hardware_random_number_generator'],localize:['声音定位','Sound_localization'],
   mirrors:['万花筒成像','Kaleidoscope'],soundmap:['回声定位','Echo'],
   absorb:['吸声','Absorption_(acoustics)'],gambler:['赌徒谬误','Gambler%27s_fallacy'],
-  bubble:['肥皂泡','Soap_bubble'],drift:['晶体振荡器','Crystal_oscillator']
+  bubble:['肥皂泡','Soap_bubble'],drift:['晶体振荡器','Crystal_oscillator'],
+  coupon:['集卡问题','Coupon_collector%27s_problem'],noise:['声压级','Sound_pressure_level'],
+  inverse:['平方反比定律','Inverse-square_law'],grains:['颗粒尺寸','Particle_size'],
+  puddle:['蒸发','Evaporation']
 };
 const icons={
   phone:'<rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 18h4M11 5h2"/>',
@@ -48,6 +51,7 @@ function game(s) {
     :s.tool==='beats'?'<button data-start-beat="0">同频对照</button><button data-start-beat="random">随机差频</button><p class="meta" data-cue>等响度起伏，每听到一次最响就点一下大按钮，共 5 下。</p>'
     :s.tool==='pitch'?'<button data-start-pitch>开始听音</button><p class="meta" data-cue>点“开始听音”，再对着麦克风敲杯子或吹瓶口。</p><p class="meta">需要允许麦克风权限；声音只在本机处理，不上传。</p>'
     :s.tool==='echo'?'<button data-start-echo>录一次拍手</button><p class="meta" data-cue>点完按钮，在手机旁拍一下手。</p><p class="meta">需要允许麦克风权限；录音只在本机分析，不上传、不保存。</p>'
+    :s.tool==='db'?'<button data-start-db>开始测</button><button data-db-base>以当前为 0 dB</button><p class="meta" data-cue>点“开始测”，再按页面步骤换位置。</p><p class="meta">需要允许麦克风权限；只在本机算相对分贝，不做绝对声压标定。</p>'
     :s.tool==='rand'?'<button data-start-rand>生成 20 个</button><p class="meta" data-rand-digits></p><p><input data-rand-input inputmode="numeric" maxlength="20" placeholder="输入你写的 20 个数字" aria-label="你写的 20 个数字"></p><p class="meta" data-cue>先自己写好，再输进来对比。</p>':'';
   return `<div class="play" data-play="${s.tool}" hidden>${beats}<button class="hit" type="button"></button><output aria-live="polite"></output><button type="button" data-reset>重新开始</button></div><script src="/play.js" defer></script><noscript>本页计时需要启用 JavaScript。</noscript>`;
 }

@@ -11,6 +11,8 @@
     :kind==='echo'?'点“录一次拍手”，再在手机旁拍一下手。'
     :kind==='rand'?'先自己写好 20 个数字，再点“生成 20 个”对比。'
     :'选一组，听四拍，从第五拍开始点。';
+  const usesTap=ten||beats||kind==='beat';
+  if(!usesTap) tap.hidden=true;
   let taps=[], audio, run=0, secret=0, stopAt=0, mic=null;
   function silence() {
     run++;
@@ -212,6 +214,47 @@
       echoMs: echo>0?(echo-peakIdx)/sr*1000:0,
       distance: echo>0?343*((echo-peakIdx)/sr)/2:0,
       t20
+    };
+  }
+  // 声级计：显示相对分贝，并可把当前读数设为 0 dB 基准
+  const startDb=box.querySelector('[data-start-db]');
+  if(startDb){
+    const baseBtn=box.querySelector('[data-db-base]');
+    let base=null, smooth=null;
+    baseBtn.onclick=()=>{
+      if(smooth===null){ result.textContent='还没开始测，先点“开始测”。'; return; }
+      base=smooth;
+      result.textContent=`基准已设为 ${base.toFixed(1)} dBFS。之后的读数都会显示与它的差。`;
+    };
+    startDb.onclick=async()=>{
+      clear();
+      const current=run;
+      cue.textContent='正在请求麦克风…';
+      try {
+        mic=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:false,noiseSuppression:false,autoGainControl:false}});
+        if(run!==current){ mic.getTracks().forEach(t=>t.stop()); mic=null; return; }
+        audio=new AudioContext();
+        const analyser=audio.createAnalyser();
+        analyser.fftSize=2048;
+        audio.createMediaStreamSource(mic).connect(analyser);
+        const buf=new Float32Array(analyser.fftSize);
+        cue.textContent='正在测。保持手机朝向和距离不变，读数会平滑更新。';
+        const loop=()=>{
+          if(run!==current) return;
+          analyser.getFloatTimeDomainData(buf);
+          let sum=0;
+          for(let i=0;i<buf.length;i++) sum+=buf[i]*buf[i];
+          const rms=Math.sqrt(sum/buf.length);
+          const level=20*Math.log10(rms+1e-9);
+          smooth=smooth===null?level:smooth*0.8+level*0.2;
+          const rel=base===null?'':` · 相对基准 ${(smooth-base).toFixed(1)} dB`;
+          result.textContent=`${smooth.toFixed(1)} dBFS${rel}`;
+          requestAnimationFrame(loop);
+        };
+        requestAnimationFrame(loop);
+      } catch {
+        if(current===run) clear('没能打开麦克风。请允许麦克风权限，或用外部声级 App。');
+      }
     };
   }
   // 随机数：和电脑生成的真随机对比
