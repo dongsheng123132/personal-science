@@ -1,3 +1,4 @@
+import {cameraLinks} from './camera.mjs';
 // AI⁴ Science 教学概念图及图注的使用范围见 NOTICE.md。
 const blocks=[
  ['light','光','光敏元件','curtain','窗帘拉上了，为什么照片看着还亮？',
@@ -25,7 +26,7 @@ export function buildBlocks(page){
  const choices=blocks.map(([id,name,sensor],i)=>`<label><input type="radio" name="block" value="${id}" ${i===0?'checked':''}><span>${name}</span></label>`).join('');
  const lessons=blocks.map(([id,name,sensor,slug,title,now,future,record])=>`<section class="blocklesson" data-kind="${id}">
  <div><small>${name}积木 · ${sensor}构想</small><h2>${title}</h2><p>${now}</p><a class="button" href="/lab/${slug}/">用现有器材做实验 →</a></div>
- <div><h3>积木能补充什么？</h3><p>${future}</p><h3>留给下一组的证据</h3><p>${record}</p></div></section>`).join('');
+ <div><h3>积木能补充什么？</h3><p>${future}</p><h3>留给下一组的证据</h3><p>${record}</p>${cameraLinks(slug)}</div></section>`).join('');
  page('blocks/','AI⁴ Science 个人科学积木',`<section class="fieldguide blockguide"><p class="breadcrumbs"><a href="/lab/">场景实验</a> / <a href="/atlas/">图解课堂</a> / 第二辑</p>
  <h1>AI⁴ Science 个人科学积木</h1><p>先用相机拍下变化，再想一想，照片里还缺哪个读数？</p>
  <p class="meta">外观概念图 · 尚无样机。下面五堂课可用现有器材探索。</p>

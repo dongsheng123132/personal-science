@@ -27,7 +27,7 @@ function markdown(text,source,lang){
  renderer.image=({text})=>`<span>${esc(text)}</span>`;
  return marked.parse(text.replace(/<!--[\s\S]*?-->/g,''),{renderer});
 }
-const nav=[['/','值得做'],['/lab/','场景实验'],['/records/','记录墙'],['/experiments/','实验清单'],['/sources/','参考资料'],['/daily/','采集归档'],['/rules/','规则'],['/drafts/','AI 草稿'],['/review/','风险公示'],['/fix/','待修'],['/manifesto/','宣言'],['/contribute/','参与贡献']];
+const nav=[['/','值得做'],['/lab/','场景实验'],['/camera/','相机实验台'],['/records/','记录墙'],['/experiments/','实验清单'],['/sources/','参考资料'],['/daily/','采集归档'],['/rules/','规则'],['/drafts/','AI 草稿'],['/review/','风险公示'],['/fix/','待修'],['/manifesto/','宣言'],['/contribute/','参与贡献']];
 const navEn=[['/en/experiments/','Experiments'],['/en/manifesto/','Manifesto'],['/en/contribute/','Contribute'],['/en/charter/','Charter']];
 const ZH_ORIGIN=process.env.PS_ORIGIN_ZH||'https://ps.u-claw.org.cn';
 const EN_ORIGIN=process.env.PS_ORIGIN_EN||ZH_ORIGIN;
@@ -96,6 +96,9 @@ for(const id of [...Object.keys(pictures),'blocks','blockset']){
 page('rights/','版权与教学使用',`<article>${markdown(read('website/atlas/NOTICE.md'),'website/atlas/NOTICE.md')}</article>`);
 import { buildLab } from './lab.mjs';
 import { buildBlocks } from './atlas/blocks.mjs';
+import { cameraPage } from './atlas/camera.mjs';
+for(const name of ['frame-table.mjs','camera-client.mjs']) fs.copyFileSync(path.join(import.meta.dirname,'atlas',name),path.join(out,name));
+cameraPage(page);
 buildBlocks(page);
 buildLab({page,read,markdown,esc,repo});
 fs.copyFileSync(path.join(import.meta.dirname,'play.js'),path.join(out,'play.js'));

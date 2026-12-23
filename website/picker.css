@@ -170,3 +170,32 @@ body:has(.picker) main{padding-top:32px}
  .blockguide fieldset:has([value=air]:checked) [data-kind=air]{display:grid}
 }
 @media(max-width:740px){.blocklesson{grid-template-columns:1fr;gap:20px;padding:16px}.blockguide h1{font-size:26px}}
+.camera{max-width:960px;margin:auto}
+.camera [hidden]{display:none!important}
+.camshortcuts{margin-top:16px}
+.camshortcuts small{font-size:14px;color:#475e78}
+.camera .meta{color:#475e78;font-size:14px}
+.camera details ol{padding-left:1.5em}
+.camera details li{margin-bottom:10px}
+.camera h2{margin:0 0 12px;font-size:22px}
+.camera p{margin:10px 0}
+.camwork,.camentry{padding:clamp(14px,3vw,30px);border:1px solid #d3e3f5;border-radius:16px;margin:22px 0;scroll-margin-top:12px;background:white}
+.camentry{display:grid;grid-template-columns:1.2fr 1fr;gap:26px;background:#f0f6fe}
+.camentry>div>a{display:block;padding:9px 0;border-bottom:1px solid #d6e3f3;text-decoration:none;font-weight:600}
+.camentry a span{color:#475e78;font-weight:400;font-size:14px;margin-left:12px}
+.camlinks,.camactions{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0;align-items:center}
+.camlinks a,.camactions button,.camfile{border:1px solid #b8d1ee;color:#164e99;background:white;border-radius:10px;cursor:pointer;font:inherit;font-weight:550;font-size:15px;padding:9px 13px;line-height:24px;text-decoration:none}
+.camlinks a:hover,.camactions button:hover{background:#e4effd}
+.camactions .camfile,.camlinks a[href^="superscan://scan"],#camcopy{position:relative;color:white;background:#1956ae;border-color:#1956ae}
+.camfile input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+.camfile:focus-within{outline:3px solid #20364a;outline-offset:3px}
+.camactions button:disabled{opacity:.5;cursor:default}
+.camfields{display:grid;grid-template-columns:1fr 1fr 1.25fr;gap:16px}
+.camfields label{min-width:0;font-size:15px;font-weight:600}
+.camfields input,#camtext{box-sizing:border-box;background:white;width:100%;font:inherit;font-size:16px;padding:10px;border:1px solid #a2bfdc;color:#153a60;margin:5px 0;border-radius:8px}
+.camfields span,.camstrip div{font-size:14px;font-weight:400;color:#445976}
+.camstrip canvas{display:block;width:100%;height:62px}
+.camstrip div{display:flex;justify-content:space-between;gap:4px}
+#camresult{display:block;white-space:pre-line;background:#edf5ff;color:#164983;line-height:1.8;padding:18px;border-radius:10px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+#camresult::first-line{font-size:clamp(16px,4.4vw,19px);font-weight:650}
+@media(max-width:760px){.camentry{grid-template-columns:1fr;gap:12px}.camera h1{font-size:29px}.camfields{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.camfields label:last-child{grid-column:1/-1}.camstrip div{font-size:12px}.camlinks a,.camactions button,.camfile{padding:9px 10px}.camentry a span{display:block;margin:0}.camfields span{overflow-wrap:anywhere}}

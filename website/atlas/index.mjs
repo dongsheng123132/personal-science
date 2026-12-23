@@ -12,7 +12,7 @@ export const reviewNotes={
  magnet:'小磁铁和金属件有误吞风险。',bottle:'玻璃容器需要先评估破裂与卫生风险。'
 };
 export const history=`<figure class="history"><a href="/horse.jpg"><img src="/horse.jpg" alt="迈布里奇的十二格马匹连续摄影，画面中有水平地线和竖直参照线" width="1440" height="892"></a><figcaption>历史照片 · Eadweard Muybridge，1878 年《运动中的马》。<a href="https://commons.wikimedia.org/wiki/File:The_Horse_in_Motion.jpg">原图及公有领域说明 ↗</a></figcaption></figure>`;
-export const compare=`<section class="compare"><h2>如果晚选一帧，速度会变多少？</h2><p>用原视频的时间戳。先试演算示例，再换成自己的读数。只在本页计算。</p>
+export const compare=`<section class="compare" id="manual"><h2>如果晚选一帧，速度会变多少？</h2><p>用原视频的时间戳。先试演算示例，再换成自己的读数。只在本页计算。</p>
 <form data-framecalc><div>${[['标线距离（厘米）',50],['起点（秒）','0.00'],['终点（秒）','0.40'],['下一帧（秒）','0.42']].map(([name,v])=>`<label>${name}<input inputmode="decimal" type="number" min="0" step="any" required value="${v}"></label>`).join('')}</div>
 <output aria-live="polite"></output><button type="reset">恢复示例</button></form></section><script src="/framecalc.js" defer></script>`;
 export function atlas(page,scenes){
@@ -20,6 +20,7 @@ export function atlas(page,scenes){
  const group=(title,list)=>`<h2>${title}</h2><div class="fieldgrid">${list.map(id=>`<a class="fieldcard" href="/lab/${id}/">${picture(id,true)||plate(id,true)}<strong>${byId.get(id).title}</strong><span>${byId.get(id).people} · ${byId.get(id).time} 分钟</span></a>`).join('')}</div>`;
  page('atlas/','看图做实验',`<section class="fieldguide atlas"><p class="breadcrumbs"><a href="/lab/">场景实验</a> / 图解课堂</p>
  <h1>车头过线，<span>就开始计时吗？</span></h1>
+ <p><a href="/camera/">打开 ForAI 相机实验台，试试帧表对照 →</a></p>
  <div class="lessoncover">${picture('speed')}<div><h2>你会盯着哪个点？</h2><p>和同学约定好，在起点和终点都盯着同一个位置。试试前轮的轴心，它比车头的弧线更容易找准。</p><a class="button" href="/lab/speed/">拍一段，逐帧测速 →</a><p><a href="#lessons">看其余九幅插画 ↓</a></p></div></div>
  <a class="photolesson" href="/blocks/"><img src="/plates/blockset.webp" width="1500" height="360" alt="五色传感器积木外观概念图"><span><small>第二辑 · AI 概念图，尚无样机</small><strong>相机拍不到的，积木能测吗？</strong>选一块个人科学积木 →</span></a>
  <h2>回到 1878 年，哪一帧四只蹄子都离地了？</h2><p>先看蹄子和地面之间的空隙。挑出一格，指给同学看。点图可放大。</p>
