@@ -5,7 +5,7 @@
 A list of experiments you can do at home. No application, no review, no permission needed.
 **One person = one lab.** ([Charter](CHARTER.en.md))
 
-`28 experiments` · `each page tells you how to know it worked` · `CC0, copy freely` · `daily collection + AI-designed drafts`
+`28 experiments` · `each page tells you how to know it worked` · [CC0 plans and separate illustration terms](website/atlas/NOTICE.md) · `daily collection + AI-designed drafts`
 
 [中文](README.md) · [One-minute version](#the-one-minute-version) · [The list](#the-list) · [Growing every day](#growing-every-day) · [How to add one](#how-to-add-one) · [Manifesto](MANIFESTO.en.md) · [Charter](CHARTER.en.md)
 
@@ -29,7 +29,7 @@ No scores, no certificates, no "professional vs. amateur". Only what you produce
 | One person's measurements | A journal paper |
 | Successes *and* failures | Only the pretty results |
 | Open to any PR | A moderated community |
-| Free, copyable, CC0 | A course / certificate / paid group |
+| Free, copyable CC0 plans | A course / certificate / paid group |
 
 **For**: someone with a desk, some curiosity, and no idea where to start.
 **Not for**: people who want conclusions handed to them, badges to collect, or authority to lean on.
@@ -279,4 +279,4 @@ If something looks exciting but feels dangerous, don't do it. Open an issue firs
 
 ---
 
-Content is [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Copy it, remix it, no attribution needed.
+Experiment plans remain [CC0](https://creativecommons.org/publicdomain/zero/1.0/). The new, separately marked AI⁴ Science teaching illustrations have a [limited educational license](website/atlas/NOTICE.md). Reuse of these protected illustrations in competing products requires separate permission.

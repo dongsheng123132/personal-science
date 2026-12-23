@@ -117,4 +117,21 @@ body:has(.picker) main{padding-top:32px}
 [data-record-copy]{font:inherit;cursor:pointer;padding:8px;border-radius:8px;background:white;color:#184ca9;border:1px solid #c3d2e4}
 .match .hit{height:50px;font-size:17px}
 .match output{display:block}
+.aplate,.history,.photolesson,.compare{margin:22px 0;padding:16px;border:1px solid #d7e4f3;border-radius:15px;background:white;color:#153858}
+.aplate svg,.fieldcard>svg{margin:12px auto;display:block;width:100%;max-width:520px;border-radius:10px;background:#f0f6ff;font-family:inherit}
+.aplate small,.history figcaption,.photolesson small{display:block;color:#51647a;font-size:14px;margin-top:8px}
+.photolesson,.compare form>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:center}
+.photolesson img,.history img{display:block;width:100%;height:auto;border-radius:8px}
+.photolesson strong{display:block;margin:6px 0 14px;font-size:clamp(20px,2vw,28px);line-height:1.35;color:#12365c}
+.photolesson{text-decoration:none;color:#1b60c8}
+.atlas details summary{cursor:pointer;color:#1b60c8}
+.atlas h1{text-wrap:balance}
+.atlas .notice{background:#eff6ff;border-color:#d7e4f3}
+.archiveclip{margin:26px 0;padding:16px;background:#fff;border:1px solid #d7e4f3;border-radius:15px}
+.archiveclip video{display:block;width:100%;max-width:580px;aspect-ratio:4/3;background:#153858;margin:auto}
+@media(min-width:760px){.atlas .fieldgrid:has(>:nth-child(4)){grid-template-columns:repeat(2,minmax(0,1fr))}}
+.compare h2{margin-top:0}
+.compare input,.compare button{width:100%;box-sizing:border-box;font:inherit;border-radius:7px;border:1px solid #b8cde5;background:white;color:#143e80;padding:8px;min-height:44px}
+.compare output{display:block;margin:16px 0;font-weight:600;color:#164995;font-variant-numeric:tabular-nums}
+@media(max-width:620px){.photolesson{grid-template-columns:1fr;gap:4px}.compare label{font-size:14px}.compare input{font-size:16px}.aplate{padding:10px}.aplate figcaption{font-size:15px}}
 .fieldguide summary{cursor:pointer;color:#1854a8;padding:10px 0}
