@@ -1,5 +1,7 @@
 import {groups,scenes as base} from './scenes.mjs';
 import {vision,matching} from './vision.mjs';
+import {atlas,linkAtlas,history,compare,reviewNotes} from './atlas/index.mjs';
+import {plate} from './atlas/plates.mjs';
 const scenes=[...vision,...base];
 
 const activities=['party','home','motion','bench','desk'];
@@ -84,7 +86,7 @@ function game(s) {
     :s.tool==='color'?'<p><input type="file" accept="image/*" data-color-file aria-label="选择一张照片"></p><canvas data-color-canvas hidden></canvas><ol class="colorlist" data-color-list></ol><p class="meta" data-cue>选一张照片，再点画面取样。</p><p class="meta">照片只在本机读取，不上传。</p>'
     :s.tool==='db'?'<button data-start-db>开始测</button><button data-db-base>以当前为 0 dB</button><p class="meta" data-cue>点“开始测”，再按页面步骤换位置。</p><p class="meta">需要允许麦克风权限；只在本机算相对分贝，不做绝对声压标定。</p>'
     :s.tool==='rand'?'<button data-start-rand>生成 20 个</button><p class="meta" data-rand-digits></p><p><input data-rand-input inputmode="numeric" maxlength="20" placeholder="输入你写的 20 个数字" aria-label="你写的 20 个数字"></p><p class="meta" data-cue>先自己写好，再输进来对比。</p>':'';
-  return `<div class="play" data-play="${s.tool}" hidden>${beats}<button class="hit" type="button"></button><output aria-live="polite"></output><button type="button" data-reset>重新开始</button></div><script src="/play.js" defer></script><noscript>本页计时需要启用 JavaScript。</noscript>`;
+  return `<div class="play" data-play="${s.tool}" hidden>${beats}<button class="hit" type="button"></button><output aria-live="polite"></output><button type="button" data-reset>重新开始</button></div><script src="/play.js" defer></script><noscript>本页互动工具需要启用 JavaScript。</noscript>`;
 }
 function hardware(s,read,esc) {
   const code=read(`website/lab/${s.id}/${s.id}.ino`);
@@ -93,6 +95,7 @@ function hardware(s,read,esc) {
     <a href="/lab/${s.id}/${s.id}.ino" download>下载 Arduino 程序</a><details><summary>展开源码</summary><pre><code>${esc(code)}</code></pre></details><p class="meta">Arduino-ESP32 3.3.7 编译通过，未接实物测试。</p>`;
 }
 export function buildScenes({page,read,esc,items,repo}) {
+  atlas(page,scenes);
   const records=JSON.parse(read('website/results.json')).entries;
   const cards=[...scenes,...items.map(i=>({...i,tags:i.id==='gray-pair'?['desk','phone']:['desk']}))];
   if(new Set(cards.map(s=>s.id)).size!==cards.length) throw Error('Duplicate lab id');
@@ -101,7 +104,9 @@ export function buildScenes({page,read,esc,items,repo}) {
     const list=cards.filter(s=>s.tags.includes(id));
     const [title,desc]=groups[id];
     page(`lab/${id}/`,title,`<section class="fieldguide"><p class="breadcrumbs"><a href="/">首页</a> / <a href="/lab/">场景实验</a></p><h1>${title}</h1><p>${desc}</p>${chooser(id)}
-    <p class="meta">${list.length} 篇 AI 草稿 · 待人工复核与实测 · 可按器材或场景切换</p>
+    <p class="meta">${list.length} 篇 AI 草稿 · 待人工复核与实测 · ${linkAtlas}</p>
+    ${id==='forai'?'<p>在 ForAI 相机里点「拍照 → AI⁴ 科学」。随手玩科学可以从挥手画波浪开始。标线测速等测量工具仍在「更多」。下方按本地项目版本说明，功能以所用版本为准。</p>':''}
+    ${id==='esp32'?'<p><a href="/atlas/#blocks">科学积木构想 · 用照片和光敏读数一起看窗帘 →</a></p>':''}
     <div class="fieldgrid">${list.map(card).join('')}</div>
     <p>做完先写下改变了什么、哪些条件没变，再看有没有别的解释。<a href="/records/">看别人的记录 →</a>　<a href="/results/">记录怎么写 →</a></p></section>`);
   }
@@ -113,6 +118,7 @@ export function buildScenes({page,read,esc,items,repo}) {
     <div class="fieldgrid">${shown.map(card).join('')}</div>${list.length>shown.length?`<p class="meta">还有 ${list.length-shown.length} 篇在<a href="${path(gid)}">「${groups[gid][0]}」</a>里。</p>`:''}</section>`;
   }).join('');
   page('lab/','场景实验',`<section class="fieldguide"><p class="breadcrumbs"><a href="/">首页</a> / 场景实验</p><h1>今天，在哪儿做实验？</h1><p>聚会时把手机传一圈，在家换个角度拍，或者给开发板接上两颗按钮。按器材或场景切换都行。</p>${chooser('')}
+  <a class="photolesson" href="/atlas/"><img src="/horse.jpg" width="1440" height="892" alt="1878 年迈布里奇的马匹连续摄影"><span><small>图解课堂 · 12 张示意图</small><strong>哪一帧，四只蹄子都离地了？</strong>从老照片到手机测速 →</span></a>
   <p class="meta">${cards.length} 篇场景实验草稿 · 待人工复核与实测 · <a href="/records/">看实验记录 →</a></p>
   <details><summary>按标题查看全部 ${cards.length} 篇</summary><ol>${cards.map(s=>`<li><a href="${path(s.id)}">${esc(s.title)}</a></li>`).join('')}</ol></details>
   ${sections}
@@ -122,11 +128,18 @@ export function buildScenes({page,read,esc,items,repo}) {
     const related=(s.tool==='vision'?vision:base).filter(i=>i.id!==s.id&&i.tags.includes(s.tags[0])).slice(0,3);
     page(`lab/${s.id}/`,s.title,`<div class="breadcrumbs"><a href="/lab/">场景实验</a> / ${s.tags.map(tag).join(' · ')}</div><article>
       <h1>${s.title}</h1><p>${s.note}</p><p class="meta">${s.people} · 约 ${s.time} 分钟 · AI 草稿，尚未实测</p>
+      ${reviewNotes[s.id]?`<aside class="notice"><b>课堂暂缓操作 · 待复核</b><p>${reviewNotes[s.id]}仅作讨论，请勿照做。可先看<a href="/atlas/">历史影像与图解</a>。</p></aside><details><summary>仅供审阅 · 展开原稿与记录表</summary>`:''}
       <p><b>准备好</b>　${s.kit}</p>
-      ${s.app?`<div class="notice"><b>iPhone · ForAI 相机</b><p>${s.app}</p><small>按 1.8 项目版本说明。只拍目标，录音先征得同意。分享前检查画面、声音、定位和备注。</small></div>`:''}
+      ${plate(s.id)}
+      ${s.id==='cup'?'<p>每档录两段，每段只敲一次。没有应用时也可只记录听众猜测和秤重，应用一栏填“未使用”。</p>':''}
+      ${s.id==='floors'?'<p>没有气压水印时，可同时抄录同一台手机气压计的时间和读数。请勿在楼梯行走时读屏。</p>':''}
+      ${s.app?`<div class="notice"><b>iPhone · ForAI 相机</b><p>${s.app}</p><small>参考 1.12（40）开发版及此前版本，入口以所用版本为准。只拍目标，录音先征得同意。分享前检查画面、声音、定位和备注。</small></div>`:''}
+      ${s.id==='bounciness'?'<p>想用另一种方法对照？在 ForAI 相机「AI⁴ 科学」中搜「听球声测反弹高度」，核对波峰是否对应落地时刻。只用一部手机时可另做一轮，记清两次拍摄条件。</p>':''}
       ${s.wire?hardware(s,read,esc):''}<h2>怎么做</h2><ol>${s.steps.map(t=>`<li>${t}</li>`).join('')}</ol>
-      ${s.tool?game(s):''}${sheet(s,repo)}<h2>怎么算</h2><p class="meta">以下数字仅为演算示例。</p><p>${s.readout}</p>
+      ${s.id==='speed'?compare:''}${s.tool?game(s):''}${sheet(s,repo)}<h2>怎么算</h2><p class="meta">以下数字仅为演算示例。</p><p>${s.readout}</p>
+      ${s.id==='speed'?history:''}
       <h2>能归因给什么？</h2><p>${s.limit}</p><h2>再换一个条件</h2><p>${s.next}</p>
+      ${reviewNotes[s.id]?'</details>':''}
       <p>原理参考　<a href="${url.startsWith('https:')?url:'https://en.wikipedia.org/wiki/'+url}">${label} ↗</a>。轮次与对照为本站建议。</p>
       ${s.extra?`<p><a href="${s.extra}">对照 The Illusions Index 的原理图 ↗</a></p>`:''}
       <p><a href="/records/">本题收录 ${records.filter(r=>r.slug===s.id).length} 条 · 查看记录墙 →</a></p>

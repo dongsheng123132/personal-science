@@ -48,7 +48,7 @@ function ldFor(url,title,body,lang){
  const page={"@type":"WebPage","@id":canon+'#page',"url":canon,"name":title,"inLanguage":en?'en':'zh-CN',"isPartOf":{"@id":site['@id']},"author":{"@id":person['@id']},"dateModified":SITE_UPDATED,"description":en?'Run real science experiments with everyday tools and AI.':'用身边的工具和 AI，开始你的第一个科学实验。'};
  return {"@context":"https://schema.org","@graph":[site,org,person,page]};
 }
-function page(url,title,body,lang){const en=lang==='en';const canon=(en?EN_ORIGIN:ZH_ORIGIN)+'/'+(url||'');const dir=path.join(out,url);fs.mkdirSync(dir,{recursive:true});fs.writeFileSync(path.join(dir,'index.html'),`<!doctype html><html lang="${en?'en':'zh-CN'}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="${en?'Run real science experiments with everyday tools and AI. Personal Science — a list of experiments you can do at home.':'用身边的工具和 AI，开始你的第一个科学实验。Personal Science 个人科学实验清单。'}"><title>${esc(title)} · Personal Science</title><link rel="canonical" href="${canon}">${url===''||url==='en/'?'<link rel="alternate" hreflang="zh-CN" href="'+ZH_ORIGIN+'/"><link rel="alternate" hreflang="en" href="'+EN_ORIGIN+'/en/"><link rel="alternate" hreflang="x-default" href="'+ZH_ORIGIN+'/">':''}<link rel="stylesheet" href="/style.css"><meta property="og:type" content="website"><meta property="og:site_name" content="Personal Science"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(ogDesc(en))}"><meta property="og:url" content="${canon}"><meta property="og:image" content="https://ps.u-claw.org.cn/og.png"><meta name="twitter:card" content="summary_large_image"><link rel="alternate" type="application/rss+xml" title="贺去病 · 博客" href="https://www.hequbing.com/rss.xml"><script type="application/ld+json">${JSON.stringify(ldFor(url,title,body,lang))}</script></head><body><header><a class="brand" href="${en?'/en/':'/'}">Personal Science<span>${en?'one person = one lab':'个人科学'}</span></a><nav>${(en?navEn:nav).map(([u,t])=>`<a href="${u}" ${url===u.slice(1)?'aria-current="page"':''}>${t}</a>`).join('')}</nav><a class="lang-switch" href="${en?'/':'/en/'}" hreflang="${en?'zh-CN':'en'}">${en?'中文':'English'}</a><a class="github" href="${repo}">GitHub ↗</a></header><main>${body}</main><footer><div><b>${en?'One person can start exploring.':'一个人，也可以开始探索。'}</b><p>${en?'Ask a question · Measure it yourself · Let AI help analyze · Share the result':'提出问题 · 动手测量 · 让 AI 帮你分析 · 分享结果'}</p></div><div>${en?`<a href="/en/charter/">Charter</a> · <a href="/en/manifesto/">Manifesto</a> · <a href="/en/contribute/">Contribute</a> · <a href="/" hreflang="zh-CN">中文</a><p>Content CC0 · A plan is not a verified result · Updated <time datetime="${SITE_UPDATED}">${SITE_UPDATED}</time></p>`:`<a href="/charter/">章程</a> · <a href="/results/">实验记录</a> · <a href="/en/" hreflang="en">English</a><p>内容 CC0 · 实验方案不等于实测验证 · 最后更新 <time datetime="${SITE_UPDATED}">${SITE_UPDATED}</time></p>`}</div></footer></body></html>`);}
+function page(url,title,body,lang){const en=lang==='en';const canon=(en?EN_ORIGIN:ZH_ORIGIN)+'/'+(url||'');const dir=path.join(out,url);fs.mkdirSync(dir,{recursive:true});fs.writeFileSync(path.join(dir,'index.html'),`<!doctype html><html lang="${en?'en':'zh-CN'}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="${en?'Run real science experiments with everyday tools and AI. Personal Science — a list of experiments you can do at home.':'用身边的工具和 AI，开始你的第一个科学实验。Personal Science 个人科学实验清单。'}"><title>${esc(title)} · Personal Science</title><link rel="canonical" href="${canon}">${url===''||url==='en/'?'<link rel="alternate" hreflang="zh-CN" href="'+ZH_ORIGIN+'/"><link rel="alternate" hreflang="en" href="'+EN_ORIGIN+'/en/"><link rel="alternate" hreflang="x-default" href="'+ZH_ORIGIN+'/">':''}<link rel="stylesheet" href="/style.css"><meta property="og:type" content="website"><meta property="og:site_name" content="Personal Science"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(ogDesc(en))}"><meta property="og:url" content="${canon}"><meta property="og:image" content="https://ps.u-claw.org.cn/og.png"><meta name="twitter:card" content="summary_large_image"><link rel="alternate" type="application/rss+xml" title="贺去病 · 博客" href="https://www.hequbing.com/rss.xml"><script type="application/ld+json">${JSON.stringify(ldFor(url,title,body,lang))}</script></head><body><header><a class="brand" href="${en?'/en/':'/'}">Personal Science<span>${en?'one person = one lab':'个人科学'}</span></a><nav>${(en?navEn:nav).map(([u,t])=>`<a href="${u}" ${url===u.slice(1)?'aria-current="page"':''}>${t}</a>`).join('')}</nav><a class="lang-switch" href="${en?'/':'/en/'}" hreflang="${en?'zh-CN':'en'}">${en?'中文':'English'}</a><a class="github" href="${repo}">GitHub ↗</a></header><main>${body}</main><footer><div><b>${en?'One person can start exploring.':'一个人，也可以开始探索。'}</b><p>${en?'Ask a question · Measure it yourself · Let AI help analyze · Share the result':'提出问题 · 动手测量 · 让 AI 帮你分析 · 分享结果'}</p></div><div>${en?`<a href="/en/charter/">Charter</a> · <a href="/en/manifesto/">Manifesto</a> · <a href="/en/contribute/">Contribute</a> · <a href="/" hreflang="zh-CN">中文</a><p>CC0 plans · A plan is not a verified result · Updated <time datetime="${SITE_UPDATED}">${SITE_UPDATED}</time></p>`:`<a href="/charter/">章程</a> · <a href="/results/">实验记录</a> · <a href="/en/" hreflang="en">English</a><p>实验文稿 CC0 · 实验方案不等于实测验证 · 最后更新 <time datetime="${SITE_UPDATED}">${SITE_UPDATED}</time></p>`}</div><div><a href="/rights/">${en?'Illustration terms &amp; brands':'图解教学许可与品牌'}</a></div></footer></body></html>`);}
 const entries=files.map(file=>{const text=read('experiments/'+file);const field=n=>(text.match(new RegExp('\\| \\*\\*'+n+'\\*\\* \\| (.*?) \\|'))||[])[1]||'见实验页';return {file,text,title:text.split('\n')[0].replace(/^# /,''),intro:(text.match(/^> (.+)$/m)||[])[1]||'',cost:field('花费'),time:field('时间'),slug:file.slice(0,-3)};});
 const card=e=>`<a class="card" href="/experiments/${e.slug}/"><div class="meta">${esc(e.time)} <span>${esc(e.cost)}</span></div><h3>${esc(e.title)}</h3><p>${esc(e.intro)}</p><strong>看看怎么做 →</strong></a>`;
 
@@ -86,6 +86,8 @@ const critOf=r=>((r&&r.risk&&r.risk.findings)||[]).filter(f=>f.severity==='criti
 page('','什么实验值得做？',picker(entries,reviewByTarget,signoffs,critOf,esc,true));
 page('experiments/','实验清单',picker(entries,reviewByTarget,signoffs,critOf,esc,false));
 fs.copyFileSync(path.join(import.meta.dirname,'picker.js'),path.join(out,'picker.js'));
+for(const asset of ['horse.jpg','framecalc.js']) fs.copyFileSync(path.join(root,'website/atlas',asset),path.join(out,asset));
+page('rights/','版权与教学使用',`<article>${markdown(read('website/atlas/NOTICE.md'),'website/atlas/NOTICE.md')}</article>`);
 import { buildLab } from './lab.mjs';
 buildLab({page,read,markdown,esc,repo});
 fs.copyFileSync(path.join(import.meta.dirname,'play.js'),path.join(out,'play.js'));
@@ -243,7 +245,7 @@ Contact: hefangsheng@gmail.com
 const expList = entries.map(e => ({ slug: e.slug, title: e.title, url: `${ORIGIN}/experiments/${e.slug}/`, time: e.time, cost: e.cost }));
 fs.writeFileSync(path.join(out,'ai','summary.json'), JSON.stringify({
   name: 'Personal Science · 科研平权',
-  description: '一个人在家就能做的科学实验清单：每页写清要什么、怎么做、坑在哪、怎么算做成；失败的也收，内容 CC0。',
+  description: '一个人在家就能做的科学实验清单：每页写清要什么、怎么做、坑在哪、怎么算做成；失败的也收，实验文稿 CC0。',
   url: ORIGIN + '/',
   language: ['zh-CN','en'],
   updated: today,
@@ -258,14 +260,14 @@ fs.writeFileSync(path.join(out,'ai','summary.json'), JSON.stringify({
   boundaries: [
     '实验方案不等于实测验证；页面自己会标注状态。',
     'AI 草稿未经人工核对，不能直接当操作指南。',
-    '内容 CC0，可自由复制修改。'
+    '实验文稿 CC0，可自由复制修改。另标的图解限教学使用。'
   ]
 }, null, 2) + '\n');
 fs.writeFileSync(path.join(out,'ai','faq.json'), JSON.stringify({ faqs: [
   { question: '什么是 Personal Science（科研平权）？', answer: '一份一个人在家就能动手的实验清单：不用申请、不用审核、不用等批准，每页写清要什么、怎么做、坑在哪、怎么算做成。' },
   { question: '这些实验安全吗？可以直接照做吗？', answer: '不是所有页面都能直接照做。被 AI 复核判定存在必须拦的问题的实验，会在「待修清单」和「风险公示」里标出来，并链接到 GitHub issue。动手前请先看该页的安全与材料部分。' },
   { question: 'AI 在这里做什么？', answer: '比较实验方案、梳理变量、估算量程，以及从视频提取数据、写分析脚本、画图与检查误差；草稿由 AI 提出，人来核对。' },
-  { question: '内容可以转载吗？', answer: '可以。内容使用 CC0，随便抄，不用署名。' }
+  { question: '内容可以转载吗？', answer: '可以。实验文稿适用 CC0。另标教学许可的图解和外部资料请见 /rights/。' }
 ]}, null, 2) + '\n');
 fs.writeFileSync(path.join(out,'ai','service.json'), JSON.stringify({
   name: 'Personal Science',
@@ -286,7 +288,7 @@ fs.writeFileSync(path.join(out, INDEXNOW_KEY + '.txt'), INDEXNOW_KEY + '\n');
 
 const llmsBody = `# Personal Science（科研平权）
 
-> 一个人在家就能动手的科学实验清单。不用申请、不用审核、不用等批准；每页写清要什么、怎么做、坑在哪、怎么算做成。失败的也收，内容 CC0。当前 ${entries.length} 份实验方案、${drafts.length} 份 AI 草稿。
+> 一个人在家就能动手的科学实验清单。不用申请、不用审核、不用等批准；每页写清要什么、怎么做、坑在哪、怎么算做成。失败的也收，实验文稿 CC0。当前 ${entries.length} 份实验方案、${drafts.length} 份 AI 草稿。
 
 - 入口：${ORIGIN}/
 - 实验清单：${ORIGIN}/experiments/

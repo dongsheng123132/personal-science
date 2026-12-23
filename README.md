@@ -9,7 +9,7 @@
 一个人在家就能做的实验清单。不用申请、不用审核、不用等人批准。
 **一个人 = 一个实验室。**（[章程](CHARTER.md)）
 
-`28 个实验` · `每页写清怎么做成` · `CC0 随便抄` · `每天自动收集 + 自动设计候选方案`
+`28 个实验` · `每页写清怎么做成` · [实验方案 CC0，教学图解另有许可](website/atlas/NOTICE.md) · `每天自动收集 + 自动设计候选方案`
 
 [![collect](https://github.com/dongsheng123132/personal-science/actions/workflows/collect.yml/badge.svg)](https://github.com/dongsheng123132/personal-science/actions/workflows/collect.yml)
 
@@ -35,7 +35,7 @@
 | 一个人的测量记录 | 期刊论文 |
 | 成功和失败都收 | 只收漂亮结果 |
 | 谁都能提 PR | 要审核的社区 |
-| 免费、可抄、CC0 | 课程 / 证书 / 付费社群 |
+| 实验方案免费、CC0 | 课程 / 证书 / 付费社群 |
 
 **适合**：有一张桌子、有点好奇心、想动手但不知道从哪开始的人。
 **不适合**：想要现成结论的、想攒证书的、想找"权威背书"的。
@@ -280,7 +280,7 @@ inbox/designs/（草稿，标注未核对）
 
 ---
 
-内容 [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.zh) · 随便抄，不用署名
+实验文稿与方案沿用 [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.zh-hans)，允许商用。新标识的 AI⁴ Science 教学图解禁止未经授权复制用于相机、传感器积木等竞品。详见[图解教学许可与品牌声明](website/atlas/NOTICE.md)。
 
 <!-- xlink:related -->
 
