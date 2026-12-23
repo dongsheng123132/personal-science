@@ -145,3 +145,28 @@ body:has(.picker) main{padding-top:32px}
 .compare output{display:block;margin:16px 0;font-weight:600;color:#164995;font-variant-numeric:tabular-nums}
 @media(max-width:620px){.photolesson{grid-template-columns:1fr;gap:4px}.compare label{font-size:14px}.compare input{font-size:16px}.aplate{padding:10px}.aplate figcaption{font-size:15px}}
 .fieldguide summary{cursor:pointer;color:#1854a8;padding:10px 0}
+.blockguide fieldset{border:0;min-width:0;padding:0;margin:24px 0}
+.blockguide legend,.blocklesson small{color:#1854a8;font-weight:600;font-size:15px}
+.blockchoices{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin:10px 0 18px}
+.blockchoices img{grid-area:1/1/2/6;width:100%;height:auto;border-radius:16px}
+.blockchoices label{position:relative;cursor:pointer;grid-row:1;align-self:stretch;display:flex;align-items:end;justify-content:center;padding-top:136.67%;color:#24466b}
+.blockchoices label:nth-of-type(1){grid-column:1}.blockchoices label:nth-of-type(2){grid-column:2}.blockchoices label:nth-of-type(3){grid-column:3}.blockchoices label:nth-of-type(4){grid-column:4}.blockchoices label:nth-of-type(5){grid-column:5}
+.blockchoices img{align-self:start}
+.blockchoices input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer;margin:0}
+.blockchoices span{margin-top:6px;padding:7px 0;border-radius:24px;text-align:center;width:85%;font-weight:650}
+.blockchoices label:hover span{background:#e6effd}
+.blockchoices input:checked+span{background:#1956b1;color:white}
+.blockchoices input:focus-visible+span{outline:3px solid #11355f;outline-offset:3px}
+.blocklesson{padding:24px;display:grid;grid-template-columns:1fr 1fr;gap:36px;border:1px solid #d7e4f3;background:white;border-radius:16px}
+.blocklesson h2{margin:10px 0;font-size:clamp(22px,2.2vw,30px)}
+.blocklesson h3{font-size:18px;margin:0}
+.blocklesson p{margin:6px 0 16px}
+@supports selector(:has(*)){
+ .blockguide fieldset:has(input:checked) .blocklesson{display:none}
+ .blockguide fieldset:has([value=light]:checked) [data-kind=light],
+ .blockguide fieldset:has([value=sound]:checked) [data-kind=sound],
+ .blockguide fieldset:has([value=motion]:checked) [data-kind=motion],
+ .blockguide fieldset:has([value=heat]:checked) [data-kind=heat],
+ .blockguide fieldset:has([value=air]:checked) [data-kind=air]{display:grid}
+}
+@media(max-width:740px){.blocklesson{grid-template-columns:1fr;gap:20px;padding:16px}.blockguide h1{font-size:26px}}

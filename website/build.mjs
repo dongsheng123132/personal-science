@@ -89,12 +89,14 @@ fs.copyFileSync(path.join(import.meta.dirname,'picker.js'),path.join(out,'picker
 for(const asset of ['horse.jpg','framecalc.js']) fs.copyFileSync(path.join(root,'website/atlas',asset),path.join(out,asset));
 import {pictures} from './atlas/pictures.mjs';
 fs.mkdirSync(path.join(out,'plates'),{recursive:true});
-for(const id of Object.keys(pictures)){
+for(const id of [...Object.keys(pictures),'blocks','blockset']){
   const name=id+'.webp';
   fs.copyFileSync(path.join(root,'website/atlas/art',name),path.join(out,'plates',name));
 }
 page('rights/','版权与教学使用',`<article>${markdown(read('website/atlas/NOTICE.md'),'website/atlas/NOTICE.md')}</article>`);
 import { buildLab } from './lab.mjs';
+import { buildBlocks } from './atlas/blocks.mjs';
+buildBlocks(page);
 buildLab({page,read,markdown,esc,repo});
 fs.copyFileSync(path.join(import.meta.dirname,'play.js'),path.join(out,'play.js'));
 fs.copyFileSync(path.join(import.meta.dirname,'record.js'),path.join(out,'record.js'));
