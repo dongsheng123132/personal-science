@@ -90,6 +90,7 @@ import { buildLab } from './lab.mjs';
 buildLab({page,read,markdown,esc,repo});
 fs.copyFileSync(path.join(import.meta.dirname,'play.js'),path.join(out,'play.js'));
 fs.copyFileSync(path.join(import.meta.dirname,'record.js'),path.join(out,'record.js'));
+fs.copyFileSync(path.join(import.meta.dirname,'match.js'),path.join(out,'match.js'));
 import { buildRecords } from './records.mjs';
 buildRecords({page,esc,readJSON,repo});
 for (const id of ['bounce','duet','curtain','espnoise','drift']) {

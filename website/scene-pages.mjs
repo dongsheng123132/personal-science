@@ -1,4 +1,6 @@
-import {groups,scenes} from './scenes.mjs';
+import {groups,scenes as base} from './scenes.mjs';
+import {vision,matching} from './vision.mjs';
+const scenes=[...vision,...base];
 
 const activities=['party','home','motion','bench','desk'];
 const equipment=['phone','forai','esp32'];
@@ -60,18 +62,19 @@ export function chooser(current='') {
   return `<section class="routes" aria-label="按器材或场景选实验"><div>${equipment.map((id,n)=>link(id,`<svg viewBox="0 0 24 24" aria-hidden="true">${icons[id]}</svg><span>${groups[id][0]}<small>${['拍照、计时、录音','标帧、微距、声振','接线、代码、读数'][n]}</small></span>`)).join('')}</div>
   <div>${activities.map(id=>link(id,groups[id][0])).join('')}<a href="/lab/">全部专题 →</a></div></section>`;
 }
-function sheet(s,repo) {
-  const rows=Array.from({length:s.rows},()=>s.columns.map(()=>''));
+export function sheet(s,repo) {
+  const rows=s.initial || Array.from({length:s.rows},()=>s.columns.map(()=>''));
   const csv=[s.columns,...rows].map(r=>r.join(',')).join('\r\n');
   const issue=(repo&&s.title)?`<a href="${repo}/issues/new?template=result-report.md&title=${encodeURIComponent('结果：'+s.title)}">回传结果到 GitHub ↗</a>`:'';
   return `<h2>原始记录</h2>
   <p><a download="${s.id}.csv" href="data:text/csv;charset=utf-8,${encodeURIComponent('\ufeff'+csv+'\r\n')}">下载空白表格（CSV）</a>　<button type="button" data-record-copy>复制记录（Markdown）</button>　${issue}</p>
-  <p class="meta" data-record-status>点格子就能直接填。填完点“复制记录”，粘到 issue 或 RESULTS 里。</p>
-  <div class="rawsheet" tabindex="0"><table><thead><tr>${s.columns.map(x=>`<th>${x}</th>`).join('')}</tr></thead><tbody>${rows.map(row=>`<tr>${row.map(()=>'<td contenteditable="true" inputmode="text"></td>').join('')}</tr>`).join('')}</tbody></table></div>
+  <p class="meta" data-record-status>点格子填写，刷新前请复制。数据只留在本页，提交到 GitHub 后会公开。</p>
+  <div class="rawsheet" tabindex="0"><table><thead><tr>${s.columns.map(x=>`<th>${x}</th>`).join('')}</tr></thead><tbody>${rows.map(row=>`<tr>${row.map(v=>v?`<td data-label>${v}</td>`:'<td contenteditable="plaintext-only" inputmode="text"></td>').join('')}</tr>`).join('')}</tbody></table></div>
   <textarea id="record-fallback" hidden rows="8" aria-label="记录文本"></textarea>
   <script src="/record.js" defer></script>`;
 }
 function game(s) {
+  if(s.tool==='vision') return matching(s.id);
   const beats=s.tool==='beat'?'<button data-count="13">有声 · 13 拍</button><button data-count="4">静音 · 只响前 4 拍</button><p class="meta" data-cue>选一组，听四拍，从第五拍开始点。</p>'
     :s.tool==='beats'?'<button data-start-beat="0">同频对照</button><button data-start-beat="random">随机差频</button><p class="meta" data-cue>等响度起伏，每听到一次最响就点一下大按钮，共 5 下。</p>'
     :s.tool==='pitch'?'<button data-start-pitch>开始听音</button><p class="meta" data-cue>点“开始听音”，再对着麦克风敲杯子或吹瓶口。</p><p class="meta">需要允许麦克风权限；声音只在本机处理，不上传。</p>'
@@ -90,8 +93,10 @@ function hardware(s,read,esc) {
     <a href="/lab/${s.id}/${s.id}.ino" download>下载 Arduino 程序</a><details><summary>展开源码</summary><pre><code>${esc(code)}</code></pre></details><p class="meta">Arduino-ESP32 3.3.7 编译通过，未接实物测试。</p>`;
 }
 export function buildScenes({page,read,esc,items,repo}) {
+  const records=JSON.parse(read('website/results.json')).entries;
   const cards=[...scenes,...items.map(i=>({...i,tags:i.id==='gray-pair'?['desk','phone']:['desk']}))];
-  const card=s=>`<a class="fieldcard" href="${path(s.id)}"><small>${groups[s.tags[0]][0]}　·　${s.people?s.people+'　·　'+s.time+' 分钟':s.time}</small><strong>${s.title}</strong><span>${s.note}</span><b>${s.tool?'打开即玩':s.wire?'附接线和程序':s.app?'含 ForAI 拍法':s.tag||'手机相机'} ↗</b></a>`;
+  if(new Set(cards.map(s=>s.id)).size!==cards.length) throw Error('Duplicate lab id');
+  const card=s=>`<a class="fieldcard" href="${path(s.id)}"><small>${groups[s.tags[0]][0]}　·　${s.people?s.people+'　·　'+s.time+' 分钟':s.time}</small><strong>${s.title}</strong><span>${s.note}</span><b>${s.tool==='vision'?'调一调，猜大小':s.tool?'含网页工具':s.wire?'附接线和程序':s.app?'含 ForAI 拍法':s.tag||'查看玩法'} ↗</b></a>`;
   for(const id of [...activities,...equipment]) {
     const list=cards.filter(s=>s.tags.includes(id));
     const [title,desc]=groups[id];
@@ -103,17 +108,18 @@ export function buildScenes({page,read,esc,items,repo}) {
   // 落地页按场景分组，避免七十多张卡平铺成一片
   const sections=activities.map(gid=>{
     const list=cards.filter(s=>s.tags.includes(gid));
-    const shown=list.slice(0,4);
+    const shown=gid==='party'?[vision[0],...list.filter(x=>x.tool!=='vision').slice(0,3)]:list.slice(0,4);
     return `<section class="group"><div class="grouphead"><h2><a href="${path(gid)}">${groups[gid][0]}</a></h2><span class="meta">${list.length} 篇 · <a href="${path(gid)}">看全部 →</a></span></div>
     <div class="fieldgrid">${shown.map(card).join('')}</div>${list.length>shown.length?`<p class="meta">还有 ${list.length-shown.length} 篇在<a href="${path(gid)}">「${groups[gid][0]}」</a>里。</p>`:''}</section>`;
   }).join('');
   page('lab/','场景实验',`<section class="fieldguide"><p class="breadcrumbs"><a href="/">首页</a> / 场景实验</p><h1>今天，在哪儿做实验？</h1><p>聚会时把手机传一圈，在家换个角度拍，或者给开发板接上两颗按钮。按器材或场景切换都行。</p>${chooser('')}
-  <p><a href="/records/">看见真实记录 →</a></p><p class="meta">全站 ${cards.length} 篇 AI 草稿 · 待人工复核与实测 · 做完可以去<a href="/records/">记录墙</a>看看别人怎么记</p>
+  <p class="meta">${cards.length} 篇场景实验草稿 · 待人工复核与实测 · <a href="/records/">看实验记录 →</a></p>
+  <details><summary>按标题查看全部 ${cards.length} 篇</summary><ol>${cards.map(s=>`<li><a href="${path(s.id)}">${esc(s.title)}</a></li>`).join('')}</ol></details>
   ${sections}
   <p>想按器材找：<a href="/lab/phone/">普通手机</a>、<a href="/lab/forai/">iPhone · ForAI</a>、<a href="/lab/esp32/">ESP32</a>。想看所有页面的原始清单，去<a href="/experiments/">实验清单</a>。</p></section>`);
   for(const s of scenes) {
-    const [label,url]=refs[s.ref];
-    const related=scenes.filter(i=>i.id!==s.id&&i.tags.includes(s.tags[0])).slice(0,2);
+    const [label,url]=s.source||refs[s.ref];
+    const related=(s.tool==='vision'?vision:base).filter(i=>i.id!==s.id&&i.tags.includes(s.tags[0])).slice(0,3);
     page(`lab/${s.id}/`,s.title,`<div class="breadcrumbs"><a href="/lab/">场景实验</a> / ${s.tags.map(tag).join(' · ')}</div><article>
       <h1>${s.title}</h1><p>${s.note}</p><p class="meta">${s.people} · 约 ${s.time} 分钟 · AI 草稿，尚未实测</p>
       <p><b>准备好</b>　${s.kit}</p>
@@ -122,7 +128,8 @@ export function buildScenes({page,read,esc,items,repo}) {
       ${s.tool?game(s):''}${sheet(s,repo)}<h2>怎么算</h2><p class="meta">以下数字仅为演算示例。</p><p>${s.readout}</p>
       <h2>能归因给什么？</h2><p>${s.limit}</p><h2>再换一个条件</h2><p>${s.next}</p>
       <p>原理参考　<a href="${url.startsWith('https:')?url:'https://en.wikipedia.org/wiki/'+url}">${label} ↗</a>。轮次与对照为本站建议。</p>
-      <p><a href="/records/">看看别人做了什么 →</a></p>
+      ${s.extra?`<p><a href="${s.extra}">对照 The Illusions Index 的原理图 ↗</a></p>`:''}
+      <p><a href="/records/">本题收录 ${records.filter(r=>r.slug===s.id).length} 条 · 查看记录墙 →</a></p>
       <hr><h2>同一场景，还能试试</h2>${related.map(i=>`<p><a href="${path(i.id)}">${i.title}</a></p>`).join('')}</article>`);
   }
 }

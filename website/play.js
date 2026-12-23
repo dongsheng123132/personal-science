@@ -5,16 +5,17 @@
   const tap=box.querySelector('.hit'), reset=box.querySelector('[data-reset]');
   const result=box.querySelector('output'), cue=box.querySelector('[data-cue]');
   const need=ten?2:beats?5:9;
-  const idle=ten?'开始盲计时':beats?'听完再点':'点下第一拍';
-  const cueIdle=beats?'等响度起伏，每听到一次最响就点一下大按钮，共 5 下。'
+  const idle=ten?'开始盲计时':beats?'跟着响度峰点击':'点下第一拍';
+  const cueIdle=kind==='sensors'?'点按钮，允许传感器权限后开始。':beats?'等响度起伏，每听到一次最响就点一下大按钮，共 5 下。'
     :pitch?'点“开始听音”，再对着麦克风敲或吹杯子。'
     :kind==='echo'?'点“录一次拍手”，再在手机旁拍一下手。'
     :kind==='rand'?'先自己写好 20 个数字，再点“生成 20 个”对比。'
     :'选一组，听四拍，从第五拍开始点。';
   const usesTap=ten||beats||kind==='beat';
   if(!usesTap) tap.hidden=true;
-  let taps=[], audio, run=0, secret=0, stopAt=0, mic=null;
+  let stopSensors=()=>{}, taps=[], audio, run=0, secret=0, stopAt=0, mic=null;
   function silence() {
+    stopSensors();
     run++;
     clearTimeout(stopAt);
     if(audio) audio.close().catch(()=>{});
@@ -27,14 +28,14 @@
     if(cue) cue.textContent=cueIdle;
     taps=[];
     tap.textContent=idle;
-    tap.disabled=false;
+    tap.disabled=beats;
     result.textContent=message;
     const toneBtn=box.querySelector('[data-tone-play]');
     if(toneBtn) toneBtn.textContent='播放';
   }
   reset.onclick=()=>clear();
   document.addEventListener('visibilitychange',()=>{
-    if(document.hidden && (audio || mic || taps.length) && !tap.disabled) clear('已中断，请重新开始。');
+    if(document.hidden && (audio || mic || (taps.length && !tap.disabled) || box.querySelector('[data-sensors-start]:disabled'))) clear('已中断，请重新开始。');
   });
   for(const choice of box.querySelectorAll('[data-count]')) {
     choice.onclick=async()=>{
@@ -79,7 +80,8 @@
         tone.connect(gain).connect(audio.destination);
         tone.start(t);
       }
-      cue.textContent=secret?'正在播放两个音，差频保密。数 5 次最响的时刻。':'同频对照：应当是一个平稳长音，没有起伏。数 5 次你听到的"起伏"。';
+      tap.disabled=!secret;
+      cue.textContent=secret?'正在播放两个音，差频保密。数 5 次最响的时刻。':'同频对照：应当是一个平稳长音，没有起伏。点击随机差频开始测量。';
       stopAt=setTimeout(()=>{ if(run===current) clear('播放已停止，重新开始一轮。'); },40000);
     } catch {
       if(current===run) clear('浏览器没能播放声音，请检查静音开关，或改用外放。');
@@ -168,14 +170,17 @@
       rec.start();
       cue.textContent='录音中……现在拍一下手。';
       await new Promise(r=>setTimeout(r,1800));
+      if(run!==current || rec.state==='inactive') return;
       await new Promise(r=>{ rec.onstop=r; rec.stop(); });
+      if(run!==current) return;
       mic.getTracks().forEach(t=>t.stop()); mic=null;
       if(!chunks.length){ clear('这次没录到数据，请重试一次。'); return; }
       const blob=new Blob(chunks,{type:chunks[0].type});
       const buf=await audio.decodeAudioData(await blob.arrayBuffer());
+      if(run!==current) return;
       const a=analyseClap(buf.getChannelData(0),buf.sampleRate);
       if(!a){ clear('这段录音没有清晰的拍手声，换安静一点的位置重试。'); return; }
-      const echo=a.echoMs>0?`回声延时 ${a.echoMs.toFixed(1)} 毫秒 · 约 ${a.distance.toFixed(1)} 米`:'没找到明显回声（房间太小或吸音太多）';
+      const echo=a.echoMs>0?`候选峰延时 ${a.echoMs.toFixed(1)} 毫秒 · 假设为单次回声约 ${a.distance.toFixed(1)} 米`:'没找到明显回声（房间太小或吸音太多）';
       const decay=a.t20>0?`衰减段（−5 到 −25 dB）${a.t20.toFixed(0)} 毫秒，外推混响时间约 ${(a.t20*3/1000).toFixed(2)} 秒`:'这段录音里没测到完整衰减';
       result.textContent=echo+' · '+decay;
       cue.textContent='读数已出。换一个距离或房间，再录一次。';
@@ -224,17 +229,23 @@
     const live=box.querySelector('[data-sensors-live]');
     const summary=box.querySelector('[data-sensors-summary]');
     let last=null, samples=[], tick=null;
+    stopSensors=()=>{
+      window.removeEventListener('devicemotion',onMotion);
+      clearInterval(tick);
+      live.textContent=summary.textContent='';
+      sensorsStart.disabled=false;
+    };
     const fmt=v=>(v==null||Number.isNaN(v))?'—':v.toFixed(2);
     const render=()=>{
       if(!live) return;
       if(!last){ live.textContent='还没收到数据……'; return; }
-      live.textContent=`加速度 x ${fmt(last.ax)}  y ${fmt(last.ay)}  z ${fmt(last.az)} m/s²　旋转 x ${fmt(last.rx)}  y ${fmt(last.ry)}  z ${fmt(last.rz)} °/s`;
+      live.textContent=`加速度 x ${fmt(last.ax)}  y ${fmt(last.ay)}  z ${fmt(last.az)} m/s²　旋转 α ${fmt(last.rx)}  β ${fmt(last.ry)}  γ ${fmt(last.rz)} °/s`;
     };
     let lastPaint=0;
     const onMotion=e=>{
       const a=e.accelerationIncludingGravity||{}, r=e.rotationRate||{};
       // 有些环境会发出全为 null 的事件，不能让它把有效读数覆盖掉
-      if(typeof a.x!=='number'&&typeof a.y!=='number'&&typeof a.z!=='number') return;
+      if(![a.x,a.y,a.z,r.alpha,r.beta,r.gamma].some(Number.isFinite)) return;
       last={ax:a.x,ay:a.y,az:a.z,rx:r.alpha,ry:r.beta,rz:r.gamma};
       if(samples.length<2000) samples.push(last);
       const now=Date.now();
@@ -243,31 +254,30 @@
     sensorsStart.onclick=async()=>{
       clear();
       const current=run;
-      samples=[]; last=null;
-      // 先挂监听，再请求权限：有的浏览器 permission 会挂起很久，不能因此把读数卡住
-      window.addEventListener('devicemotion',onMotion);
-      if(typeof DeviceMotionEvent!=='undefined'&&typeof DeviceMotionEvent.requestPermission==='function'){
-        Promise.race([
-          DeviceMotionEvent.requestPermission().catch(()=>'error'),
-          new Promise(resolve=>setTimeout(()=>resolve('timeout'),3000))
-        ]).then(res=>{
-          if(run!==current) return;
-          if(res==='denied'){ clear('没有拿到传感器权限，请在弹窗里选“允许”后重试。'); }
-          else if(res==='error'){ clear('这个浏览器无法请求传感器权限（需要 HTTPS 和用户点击）。'); }
-        });
+      samples=[]; last=null; sensorsStart.disabled=true;
+      if(typeof DeviceMotionEvent!=='undefined' && typeof DeviceMotionEvent.requestPermission==='function') {
+        cue.textContent='等待传感器授权…';
+        try {
+          const grant=await DeviceMotionEvent.requestPermission();
+          if(current!==run) return;
+          if(grant!=='granted') return clear('未获传感器权限。');
+        } catch {if(current===run) clear('无法读取传感器，请检查权限。');return;}
       }
+      if(current!==run) return;
+      window.addEventListener('devicemotion',onMotion);
       if(cue) cue.textContent='正在读传感器，6 秒后自动汇总。拿着手机做动作就行。';
       tick=setInterval(render,150);
       stopAt=setTimeout(()=>{
         window.removeEventListener('devicemotion',onMotion);
         clearInterval(tick); tick=null;
+        sensorsStart.disabled=false;
         render();
         if(!samples.length){ clear('没收到传感器数据：可能是设备或浏览器不支持，或页面不在 HTTPS 下。'); return; }
-        const axis=k=>samples.map(s=>s[k]).filter(v=>typeof v==='number');
+        const axis=k=>samples.map(s=>s[k]).filter(Number.isFinite);
         const stat=arr=>arr.length?`min ${fmt(Math.min(...arr))} / max ${fmt(Math.max(...arr))} / 均值 ${fmt(arr.reduce((a,b)=>a+b,0)/arr.length)}`:'—';
         const z=axis('az');
         if(summary){
-          summary.textContent=`共 ${samples.length} 个样本（约 ${(samples.length/6).toFixed(0)} Hz）。x：${stat(axis('ax'))}　y：${stat(axis('ay'))}　z：${stat(z)}`;
+          summary.textContent=`共 ${samples.length} 个样本（约 ${(samples.length/6).toFixed(0)} Hz）。x：${stat(axis('ax'))}　y：${stat(axis('ay'))}　z：${stat(z)}。旋转 °/s　α ${stat(axis('rx'))}　β ${stat(axis('ry'))}　γ ${stat(axis('rz'))}`;
         }
         if(cue) cue.textContent='这一轮读完了，可以再点一次继续。';
       },6000);

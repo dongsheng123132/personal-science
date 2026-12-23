@@ -1,4 +1,4 @@
-import { buildScenes } from './scene-pages.mjs';
+import { buildScenes, sheet } from './scene-pages.mjs';
 const topics = [
   ['gray-pair','先看一眼','只需屏幕。左右换位，看看判断跟着哪一边走。'],
   ['paper-stack','学会估读','一张纸薄得读不出来，五十张呢？'],
@@ -30,10 +30,11 @@ export function buildLab({page,read,markdown,esc,repo}) {
   items.forEach((i,n)=>{
     const body=markdown(i.text,i.src);
     const rows=i.text.split('### 原始记录')[1].split('## AI')[0].trim().split('\n');
-    const csv=rows.filter((_,j)=>j!==1).map(r=>r.slice(1,-1).split('|').map(v=>v.trim()).join(',')).join('\r\n');
-    const sheet=`<a download="${i.id}.csv" href="data:text/csv;charset=utf-8,${encodeURIComponent('\ufeff'+csv)}">下载空白记录表（CSV）</a>`;
-    const insert=(i.id==='gray-pair'?comparison:'')+'<h3>原始记录</h3>'+sheet;
+    const [columns,...initial]=rows.filter((_,j)=>j!==1).map(r=>r.slice(1,-1).split('|').map(v=>esc(v.trim())));
+    const insert=(i.id==='gray-pair'?comparison:'')+sheet({...i,columns,initial},repo);
+    const content=body.replace(/<h3>原始记录<\/h3>\s*<table>[\s\S]*?<\/table>/,()=>insert);
+    if(content===body) throw Error('Missing record table: '+i.id);
     page(`lab/${i.id}/`,i.title,`<div class="breadcrumbs"><a href="/lab/desk/">← 纸笔桌面</a> · ${n+1} / ${items.length}</div>
-      <article>${body.replace('<h3>原始记录</h3>',insert)}<hr>下一篇　${link(items[(n+1)%items.length])}</article>`);
+      <article>${content}<hr>下一篇　${link(items[(n+1)%items.length])}</article>`);
   });
 }

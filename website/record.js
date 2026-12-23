@@ -8,6 +8,7 @@
   function build() {
     const heads=[...table.querySelectorAll('thead th')].map(th=>cellText(th.textContent));
     const body=[...table.querySelectorAll('tbody tr')]
+      .filter(tr=>[...tr.querySelectorAll('[contenteditable]')].some(td=>td.textContent.trim()))
       .map(tr=>[...tr.children].map(td=>cellText(td.textContent)))
       .filter(row=>row.some(v=>v));
     const title=document.querySelector('article h1')?.textContent.trim()||document.title;
@@ -16,7 +17,7 @@
       '### '+title,
       '',
       '- 日期：'+date,
-      '- 页面：'+location.href,
+      '- 页面：'+location.origin+location.pathname,
       '- 器材与条件：（换了什么、哪些没变）',
       ''
     ];
