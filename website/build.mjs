@@ -87,6 +87,12 @@ page('','什么实验值得做？',picker(entries,reviewByTarget,signoffs,critOf
 page('experiments/','实验清单',picker(entries,reviewByTarget,signoffs,critOf,esc,false));
 fs.copyFileSync(path.join(import.meta.dirname,'picker.js'),path.join(out,'picker.js'));
 for(const asset of ['horse.jpg','framecalc.js']) fs.copyFileSync(path.join(root,'website/atlas',asset),path.join(out,asset));
+import {pictures} from './atlas/pictures.mjs';
+fs.mkdirSync(path.join(out,'plates'),{recursive:true});
+for(const id of Object.keys(pictures)){
+  const name=id+'.webp';
+  fs.copyFileSync(path.join(root,'website/atlas/art',name),path.join(out,'plates',name));
+}
 page('rights/','版权与教学使用',`<article>${markdown(read('website/atlas/NOTICE.md'),'website/atlas/NOTICE.md')}</article>`);
 import { buildLab } from './lab.mjs';
 buildLab({page,read,markdown,esc,repo});

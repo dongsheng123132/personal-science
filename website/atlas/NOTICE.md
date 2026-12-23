@@ -8,7 +8,7 @@ Personal Science 个人科学 · 项目作者贺方升（He Fangsheng） · 2026
 
 ## 新增图解的教学许可
 
-© 2026 Personal Science 图解作者及相应权利人。本节仅适用于本次新增并单独标识的「AI⁴ Science 教学图解」，即仓库 website/atlas/plates.mjs 内的原创图形、图注及其渲染图中依法受保护的表达。图解由 AI 辅助制作。本节为限定用途许可，不属于开源许可。
+© 2026 Personal Science 图解作者及相应权利人。本节仅适用于单独标识的「AI⁴ Science 教学图解」中依法受保护的表达，包括仓库 website/atlas/plates.mjs 中的操作图及其渲染图、website/atlas/art/ 中的课堂插画及 website/atlas/pictures.mjs 中的配套图注。操作图由 AI 辅助制作，彩色场景为 AI 生成的教学插画，不是实拍或实测记录。图中比例、刻度和元件细节不能作为测量或接线依据。此声明不主张对依法不受保护的 AI 输出享有排他权。本节为限定用途许可，不属于开源许可。
 
 允许个人学习、家庭实验和学校非商业课堂教学使用这些图解。可为此投影、打印、翻译、改编，或在本班内部分享。请保留来源「Personal Science · ps.u-claw.org.cn/rights/」、本许可提示，改动后注明修改。
 
@@ -24,4 +24,4 @@ Personal Science 个人科学 · 项目作者贺方升（He Fangsheng） · 2026
 
 ## Permissions in brief
 
-Existing CC0 grants remain unchanged, including commercial reuse. The separately marked AI⁴ Science illustrations and captions in website/atlas/plates.mjs have a limited educational license. Keep the source and license notice, mark adaptations and use them for personal study, family experiments or noncommercial classroom teaching only. Copying or adapting protected illustrations for competing cameras, apps, sensor kits or courses requires separate written permission. Statutory exceptions, independent development and public domain materials remain unaffected. No trademark rights or endorsement are granted.
+Existing CC0 grants remain unchanged, including commercial reuse. The limited educational license applies only to legally protected expression in the marked illustrations and captions in website/atlas/plates.mjs, website/atlas/art/ and website/atlas/pictures.mjs. The color scenes are AI-generated illustrations. Keep the source and license notice, mark adaptations and use them for personal study, family experiments or noncommercial classroom teaching only. Copying or adapting protected illustrations for competing cameras, apps, sensor kits or courses requires separate written permission. Statutory exceptions, independent development and public domain materials remain unaffected. No trademark rights or endorsement are granted.

@@ -2,6 +2,7 @@ import {groups,scenes as base} from './scenes.mjs';
 import {vision,matching} from './vision.mjs';
 import {atlas,linkAtlas,history,compare,reviewNotes} from './atlas/index.mjs';
 import {plate} from './atlas/plates.mjs';
+import {picture} from './atlas/pictures.mjs';
 const scenes=[...vision,...base];
 
 const activities=['party','home','motion','bench','desk'];
@@ -99,7 +100,7 @@ export function buildScenes({page,read,esc,items,repo}) {
   const records=JSON.parse(read('website/results.json')).entries;
   const cards=[...scenes,...items.map(i=>({...i,tags:i.id==='gray-pair'?['desk','phone']:['desk']}))];
   if(new Set(cards.map(s=>s.id)).size!==cards.length) throw Error('Duplicate lab id');
-  const card=s=>`<a class="fieldcard" href="${path(s.id)}"><small>${groups[s.tags[0]][0]}　·　${s.people?s.people+'　·　'+s.time+' 分钟':s.time}</small><strong>${s.title}</strong><span>${s.note}</span><b>${s.tool==='vision'?'调一调，猜大小':s.tool?'含网页工具':s.wire?'附接线和程序':s.app?'含 ForAI 拍法':s.tag||'查看玩法'} ↗</b></a>`;
+  const card=s=>`<a class="fieldcard" href="${path(s.id)}">${picture(s.id,true)}<small>${groups[s.tags[0]][0]}　·　${s.people?s.people+'　·　'+s.time+' 分钟':s.time}</small><strong>${s.title}</strong><span>${s.note}</span><b>${s.tool==='vision'?'调一调，猜大小':s.tool?'含网页工具':s.wire?'附接线和程序':s.app?'含 ForAI 拍法':s.tag||'查看玩法'} ↗</b></a>`;
   for(const id of [...activities,...equipment]) {
     const list=cards.filter(s=>s.tags.includes(id));
     const [title,desc]=groups[id];
@@ -118,7 +119,7 @@ export function buildScenes({page,read,esc,items,repo}) {
     <div class="fieldgrid">${shown.map(card).join('')}</div>${list.length>shown.length?`<p class="meta">还有 ${list.length-shown.length} 篇在<a href="${path(gid)}">「${groups[gid][0]}」</a>里。</p>`:''}</section>`;
   }).join('');
   page('lab/','场景实验',`<section class="fieldguide"><p class="breadcrumbs"><a href="/">首页</a> / 场景实验</p><h1>今天，在哪儿做实验？</h1><p>聚会时把手机传一圈，在家换个角度拍，或者给开发板接上两颗按钮。按器材或场景切换都行。</p>${chooser('')}
-  <a class="photolesson" href="/atlas/"><img src="/horse.jpg" width="1440" height="892" alt="1878 年迈布里奇的马匹连续摄影"><span><small>图解课堂 · 12 张示意图</small><strong>哪一帧，四只蹄子都离地了？</strong>从老照片到手机测速 →</span></a>
+  <a class="photolesson" href="/atlas/">${picture('speed',true)}<span><small>图解课堂 · 10 幅 AI 插画与 12 张操作图</small><strong>车头过了线，计时就该开始吗？</strong>从历史连拍到自己选帧 →</span></a>
   <p class="meta">${cards.length} 篇场景实验草稿 · 待人工复核与实测 · <a href="/records/">看实验记录 →</a></p>
   <details><summary>按标题查看全部 ${cards.length} 篇</summary><ol>${cards.map(s=>`<li><a href="${path(s.id)}">${esc(s.title)}</a></li>`).join('')}</ol></details>
   ${sections}
@@ -128,6 +129,7 @@ export function buildScenes({page,read,esc,items,repo}) {
     const related=(s.tool==='vision'?vision:base).filter(i=>i.id!==s.id&&i.tags.includes(s.tags[0])).slice(0,3);
     page(`lab/${s.id}/`,s.title,`<div class="breadcrumbs"><a href="/lab/">场景实验</a> / ${s.tags.map(tag).join(' · ')}</div><article>
       <h1>${s.title}</h1><p>${s.note}</p><p class="meta">${s.people} · 约 ${s.time} 分钟 · AI 草稿，尚未实测</p>
+      ${picture(s.id)}
       ${reviewNotes[s.id]?`<aside class="notice"><b>课堂暂缓操作 · 待复核</b><p>${reviewNotes[s.id]}仅作讨论，请勿照做。可先看<a href="/atlas/">历史影像与图解</a>。</p></aside><details><summary>仅供审阅 · 展开原稿与记录表</summary>`:''}
       <p><b>准备好</b>　${s.kit}</p>
       ${plate(s.id)}
