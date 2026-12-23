@@ -3,6 +3,7 @@ import {vision,matching} from './vision.mjs';
 import {atlas,linkAtlas,history,compare,reviewNotes} from './atlas/index.mjs';
 import {plate} from './atlas/plates.mjs';
 import {picture} from './atlas/pictures.mjs';
+import {cameraLinks} from './atlas/camera.mjs';
 const scenes=[...vision,...base];
 
 const activities=['party','home','motion','bench','desk'];
@@ -106,7 +107,7 @@ export function buildScenes({page,read,esc,items,repo}) {
     const [title,desc]=groups[id];
     page(`lab/${id}/`,title,`<section class="fieldguide"><p class="breadcrumbs"><a href="/">首页</a> / <a href="/lab/">场景实验</a></p><h1>${title}</h1><p>${desc}</p>${chooser(id)}
     <p class="meta">${list.length} 篇 AI 草稿 · 待人工复核与实测 · ${linkAtlas}</p>
-    ${id==='forai'?'<p>在 ForAI 相机里点「拍照 → AI⁴ 科学」。随手玩科学可以从挥手画波浪开始。标线测速等测量工具仍在「更多」。下方按本地项目版本说明，功能以所用版本为准。</p>':''}
+    ${id==='forai'?'<p>在 ForAI 相机里点「拍照 → AI⁴ 科学」。随手玩科学可以从挥手画波浪开始。标线测速等测量工具仍在「更多」。下方按本地项目版本说明，功能以所用版本为准。</p>'+cameraLinks(id):''}
     ${id==='esp32'?'<p><a href="/blocks/">个人科学积木 · 选一块看实验构想 →</a>　<a href="/atlas/#blocks">光敏积木备课与接线 →</a></p>':''}
     <div class="fieldgrid">${list.map(card).join('')}</div>
     <p>做完先写下改变了什么、哪些条件没变，再看有没有别的解释。<a href="/records/">看别人的记录 →</a>　<a href="/results/">记录怎么写 →</a></p></section>`);
@@ -136,6 +137,7 @@ export function buildScenes({page,read,esc,items,repo}) {
       ${s.id==='cup'?'<p>每档录两段，每段只敲一次。没有应用时也可只记录听众猜测和秤重，应用一栏填“未使用”。</p>':''}
       ${s.id==='floors'?'<p>没有气压水印时，可同时抄录同一台手机气压计的时间和读数。请勿在楼梯行走时读屏。</p>':''}
       ${s.app?`<div class="notice"><b>iPhone · ForAI 相机</b><p>${s.app}</p><small>参考 1.12（40）开发版及此前版本，入口以所用版本为准。只拍目标，录音先征得同意。分享前检查画面、声音、定位和备注。</small></div>`:''}
+      ${!reviewNotes[s.id]&&(s.app||['bounciness','swingsensor'].includes(s.id))?cameraLinks(s.id):''}
       ${s.id==='bounciness'?'<p>想用另一种方法对照？在 ForAI 相机「AI⁴ 科学」中搜「听球声测反弹高度」，核对波峰是否对应落地时刻。只用一部手机时可另做一轮，记清两次拍摄条件。</p>':''}
       ${s.wire?hardware(s,read,esc):''}<h2>怎么做</h2><ol>${s.steps.map(t=>`<li>${t}</li>`).join('')}</ol>
       ${s.id==='speed'?compare:''}${s.tool?game(s):''}${sheet(s,repo)}<h2>怎么算</h2><p class="meta">以下数字仅为演算示例。</p><p>${s.readout}</p>
