@@ -107,7 +107,7 @@ export function buildScenes({page,read,esc,items,repo}) {
     page(`lab/${id}/`,title,`<section class="fieldguide"><p class="breadcrumbs"><a href="/">首页</a> / <a href="/lab/">场景实验</a></p><h1>${title}</h1><p>${desc}</p>${chooser(id)}
     <p class="meta">${list.length} 篇 AI 草稿 · 待人工复核与实测 · ${linkAtlas}</p>
     ${id==='forai'?'<p>在 ForAI 相机里点「拍照 → AI⁴ 科学」。随手玩科学可以从挥手画波浪开始。标线测速等测量工具仍在「更多」。下方按本地项目版本说明，功能以所用版本为准。</p>':''}
-    ${id==='esp32'?'<p><a href="/atlas/#blocks">科学积木构想 · 用照片和光敏读数一起看窗帘 →</a></p>':''}
+    ${id==='esp32'?'<p><a href="/blocks/">个人科学积木 · 选一块看实验构想 →</a>　<a href="/atlas/#blocks">光敏积木备课与接线 →</a></p>':''}
     <div class="fieldgrid">${list.map(card).join('')}</div>
     <p>做完先写下改变了什么、哪些条件没变，再看有没有别的解释。<a href="/records/">看别人的记录 →</a>　<a href="/results/">记录怎么写 →</a></p></section>`);
   }

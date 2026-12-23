@@ -21,6 +21,7 @@ export function atlas(page,scenes){
  page('atlas/','看图做实验',`<section class="fieldguide atlas"><p class="breadcrumbs"><a href="/lab/">场景实验</a> / 图解课堂</p>
  <h1>车头过线，<span>就开始计时吗？</span></h1>
  <div class="lessoncover">${picture('speed')}<div><h2>你会盯着哪个点？</h2><p>和同学约定好，在起点和终点都盯着同一个位置。试试前轮的轴心，它比车头的弧线更容易找准。</p><a class="button" href="/lab/speed/">拍一段，逐帧测速 →</a><p><a href="#lessons">看其余九幅插画 ↓</a></p></div></div>
+ <a class="photolesson" href="/blocks/"><img src="/plates/blockset.webp" width="1500" height="360" alt="五色传感器积木外观概念图"><span><small>第二辑 · AI 概念图，尚无样机</small><strong>相机拍不到的，积木能测吗？</strong>选一块个人科学积木 →</span></a>
  <h2>回到 1878 年，哪一帧四只蹄子都离地了？</h2><p>先看蹄子和地面之间的空隙。挑出一格，指给同学看。点图可放大。</p>
  ${history}<details><summary>对照一个判断</summary><p>看第一排第三格。四只蹄子都能和地面分开。再找一格有蹄子碰地的画面，说说你凭什么区分。</p></details>
  <h2>把马换成玩具车</h2><p>两条胶带、一部手机，就能重新做一次逐帧观察。约定好看前轮轴心，看看两位同学独立选的终点帧是否相同。</p>
