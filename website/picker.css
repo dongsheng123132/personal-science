@@ -126,10 +126,20 @@ body:has(.picker) main{padding-top:32px}
 .photolesson{text-decoration:none;color:#1b60c8}
 .atlas details summary{cursor:pointer;color:#1b60c8}
 .atlas h1{text-wrap:balance}
+.atlas h1 span{display:inline-block}
 .atlas .notice{background:#eff6ff;border-color:#d7e4f3}
 .archiveclip{margin:26px 0;padding:16px;background:#fff;border:1px solid #d7e4f3;border-radius:15px}
 .archiveclip video{display:block;width:100%;max-width:580px;aspect-ratio:4/3;background:#153858;margin:auto}
-@media(min-width:760px){.atlas .fieldgrid:has(>:nth-child(4)){grid-template-columns:repeat(2,minmax(0,1fr))}}
+.scienceart{display:block;width:100%;height:auto;aspect-ratio:3/2;border-radius:10px}
+.artlesson{margin:20px 0 24px}
+.artlesson small{display:block;color:#51647a;font-size:13px;margin-top:8px}
+.artlesson p{margin:6px 0 0;color:#19395e;font-weight:550}
+.fieldcard>.scienceart{width:calc(100% + 20px);max-width:none;margin:-10px -10px 4px}
+.lessoncover{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:32px;align-items:center}
+.lessoncover h2{margin:0}
+.atlas #lessons{scroll-margin-top:22px}
+@media(min-width:821px){.atlas .fieldgrid:not(:has(>:nth-child(3))){grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.lessoncover{display:block}.lessoncover .artlesson{margin-bottom:18px}}
 .compare h2{margin-top:0}
 .compare input,.compare button{width:100%;box-sizing:border-box;font:inherit;border-radius:7px;border:1px solid #b8cde5;background:white;color:#143e80;padding:8px;min-height:44px}
 .compare output{display:block;margin:16px 0;font-weight:600;color:#164995;font-variant-numeric:tabular-nums}
