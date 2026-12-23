@@ -4,6 +4,7 @@ import {atlas,linkAtlas,history,compare,reviewNotes} from './atlas/index.mjs';
 import {plate} from './atlas/plates.mjs';
 import {picture} from './atlas/pictures.mjs';
 import {cameraLinks} from './atlas/camera.mjs';
+import {finder} from './shell.mjs';
 const scenes=[...vision,...base];
 
 const activities=['party','home','motion','bench','desk'];
@@ -64,7 +65,7 @@ const icons={
 export function chooser(current='') {
   const link=(id,inner)=>`<a href="${path(id)}" ${current===id?'aria-current="page"':''}>${inner}</a>`;
   return `<section class="routes" aria-label="按器材或场景选实验"><div>${equipment.map((id,n)=>link(id,`<svg viewBox="0 0 24 24" aria-hidden="true">${icons[id]}</svg><span>${groups[id][0]}<small>${['拍照、计时、录音','标帧、微距、声振','接线、代码、读数'][n]}</small></span>`)).join('')}</div>
-  <div>${activities.map(id=>link(id,groups[id][0])).join('')}<a href="/lab/">全部专题 →</a></div></section>`;
+  <div>${activities.map(id=>link(id,groups[id][0])).join('')}<a href="/lab/" ${current?'':'aria-current="page"'}>全部专题</a></div></section>`;
 }
 export function sheet(s,repo) {
   const rows=s.initial || Array.from({length:s.rows},()=>s.columns.map(()=>''));
@@ -101,30 +102,39 @@ export function buildScenes({page,read,esc,items,repo}) {
   const records=JSON.parse(read('website/results.json')).entries;
   const cards=[...scenes,...items.map(i=>({...i,tags:i.id==='gray-pair'?['desk','phone']:['desk']}))];
   if(new Set(cards.map(s=>s.id)).size!==cards.length) throw Error('Duplicate lab id');
-  const card=s=>`<a class="fieldcard" href="${path(s.id)}">${picture(s.id,true)}<small>${groups[s.tags[0]][0]}　·　${s.people?s.people+'　·　'+s.time+' 分钟':s.time}</small><strong>${s.title}</strong><span>${s.note}</span><b>${s.tool==='vision'?'调一调，猜大小':s.tool?'含网页工具':s.wire?'附接线和程序':s.app?'含 ForAI 拍法':s.tag||'查看玩法'} ↗</b></a>`;
-  for(const id of [...activities,...equipment]) {
-    const list=cards.filter(s=>s.tags.includes(id));
-    const [title,desc]=groups[id];
-    page(`lab/${id}/`,title,`<section class="fieldguide"><p class="breadcrumbs"><a href="/">首页</a> / <a href="/lab/">场景实验</a></p><h1>${title}</h1><p>${desc}</p>${chooser(id)}
-    <p class="meta">${list.length} 篇 AI 草稿 · 待人工复核与实测 · ${linkAtlas}</p>
-    ${id==='forai'?'<p>在 ForAI 相机里点「拍照 → AI⁴ 科学」。随手玩科学可以从挥手画波浪开始。标线测速等测量工具仍在「更多」。下方按本地项目版本说明，功能以所用版本为准。</p>'+cameraLinks(id):''}
-    ${id==='esp32'?'<p><a href="/blocks/">个人科学积木 · 选一块看实验构想 →</a>　<a href="/atlas/#blocks">光敏积木备课与接线 →</a></p>':''}
-    <div class="fieldgrid">${list.map(card).join('')}</div>
-    <p>做完先写下改变了什么、哪些条件没变，再看有没有别的解释。<a href="/records/">看别人的记录 →</a>　<a href="/results/">记录怎么写 →</a></p></section>`);
-  }
-  // 落地页按场景分组，避免七十多张卡平铺成一片
+  const card=s=>{
+    const gear=s.tool==='vision'?'调一调，猜大小':s.tool?'含网页工具':s.wire?'附接线和程序':s.app?'含 ForAI 拍法':s.tag||'查看玩法';
+    return `<a class="fieldcard" href="${path(s.id)}" data-gear="${esc(s.kit||'')}">
+      ${picture(s.id,true)}<small>${groups[s.tags[0]][0]} · ${s.people?s.people+' · '+s.time+' 分钟':s.time}</small>
+      <strong>${s.title}</strong><span>${s.note}</span>
+      <div><small>${gear}</small><span class="status">${reviewNotes[s.id]?'课堂暂缓操作':'AI 草稿 · 待复核'}</span></div>
+    </a>`;
+  };
+  // 场景预览可以重叠，搜索只使用去重后的全量列表。
   const sections=activities.map(gid=>{
     const list=cards.filter(s=>s.tags.includes(gid));
     const shown=gid==='party'?[vision[0],...list.filter(x=>x.tool!=='vision').slice(0,3)]:list.slice(0,4);
     return `<section class="group"><div class="grouphead"><h2><a href="${path(gid)}">${groups[gid][0]}</a></h2><span class="meta">${list.length} 篇 · <a href="${path(gid)}">看全部 →</a></span></div>
     <div class="fieldgrid">${shown.map(card).join('')}</div>${list.length>shown.length?`<p class="meta">还有 ${list.length-shown.length} 篇在<a href="${path(gid)}">「${groups[gid][0]}」</a>里。</p>`:''}</section>`;
   }).join('');
-  page('lab/','场景实验',`<section class="fieldguide"><p class="breadcrumbs"><a href="/">首页</a> / 场景实验</p><h1>今天，在哪儿做实验？</h1><p>聚会时把手机传一圈，在家换个角度拍，或者给开发板接上两颗按钮。按器材或场景切换都行。</p>${chooser('')}
-  <a class="photolesson" href="/atlas/">${picture('speed',true)}<span><small>图解课堂 · 10 幅 AI 插画与 12 张操作图</small><strong>车头过了线，计时就该开始吗？</strong>从历史连拍到自己选帧 →</span></a>
-  <p class="meta">${cards.length} 篇场景实验草稿 · 待人工复核与实测 · <a href="/records/">看实验记录 →</a></p>
-  <details><summary>按标题查看全部 ${cards.length} 篇</summary><ol>${cards.map(s=>`<li><a href="${path(s.id)}">${esc(s.title)}</a></li>`).join('')}</ol></details>
-  ${sections}
-  <p>想按器材找：<a href="/lab/phone/">普通手机</a>、<a href="/lab/forai/">iPhone · ForAI</a>、<a href="/lab/esp32/">ESP32</a>。想看所有页面的原始清单，去<a href="/experiments/">实验清单</a>。</p></section>`);
+  for(const id of ['', ...activities,...equipment]) {
+    const list=id?cards.filter(s=>s.tags.includes(id)):cards;
+    const [title,desc]=groups[id]||['今天，在哪儿做实验？','聚会时把手机传一圈，在家换个角度拍，或者给开发板接上两颗按钮。按器材或场景切换都行。'];
+    page(id?`lab/${id}/`:'lab/',id?title:'场景实验',`<section class="fieldguide">
+      <p class="breadcrumbs"><a href="/">首页</a> / <a href="/lab/">场景实验</a></p>
+      <div class="pickhead"><h1>${title}</h1>${finder(id?'搜索本组实验、器材':'搜索全部场景实验、器材')}</div>
+      <p>${desc}</p>${chooser(id)}
+      <p class="meta" role="status"><span data-scene-count>${list.length}</span> 篇 AI 草稿 · 待人工复核与实测 · ${linkAtlas}　<a href="/records/">看实验记录 →</a></p>
+      ${id==='forai'?'<p>在 ForAI 相机里点「拍照 → AI⁴ 科学」。随手玩科学可以从挥手画波浪开始。标线测速等测量工具仍在「更多」。下方按本地项目版本说明，功能以所用版本为准。</p>'+cameraLinks(id):''}
+      ${id==='esp32'?'<p><a href="/blocks/">个人科学积木 · 选一块看实验构想 →</a>　<a href="/atlas/#blocks">光敏积木备课与接线 →</a></p>':''}
+      ${id?'':`<div data-groups>
+        <a class="photolesson" href="/atlas/">${picture('speed',true)}<span><small>图解课堂 · 10 幅 AI 插画与 12 张操作图</small><strong>车头过了线，计时就该开始吗？</strong>从历史连拍到自己选帧 →</span></a>
+        <details><summary>按标题查看全部 ${cards.length} 篇</summary><ol>${cards.map(s=>`<li><a href="${path(s.id)}">${esc(s.title)}</a></li>`).join('')}</ol></details>
+        ${sections}</div>`}
+      <div class="fieldgrid" data-catalog${id?'':' hidden'}>${list.map(card).join('')}</div>
+      <div class="nohit" hidden>没有匹配项。<button>清除搜索</button><a href="/lab/">全部专题</a></div>
+      <p>做完先写下改变了什么、哪些条件没变，再看有没有别的解释。<a href="/results/">记录怎么写 →</a>　<a href="/experiments/">实验清单 →</a></p></section>`);
+  }
   for(const s of scenes) {
     const [label,url]=s.source||refs[s.ref];
     const related=(s.tool==='vision'?vision:base).filter(i=>i.id!==s.id&&i.tags.includes(s.tags[0])).slice(0,3);

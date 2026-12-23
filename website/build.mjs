@@ -1,4 +1,4 @@
-import { picker } from './picker.mjs';
+import { picker, plansFor, saveButton } from './picker.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { marked } from 'marked';
@@ -27,8 +27,7 @@ function markdown(text,source,lang){
  renderer.image=({text})=>`<span>${esc(text)}</span>`;
  return marked.parse(text.replace(/<!--[\s\S]*?-->/g,''),{renderer});
 }
-const nav=[['/','值得做'],['/lab/','场景实验'],['/camera/','相机实验台'],['/records/','记录墙'],['/experiments/','实验清单'],['/sources/','参考资料'],['/daily/','采集归档'],['/rules/','规则'],['/drafts/','AI 草稿'],['/review/','风险公示'],['/fix/','待修'],['/manifesto/','宣言'],['/contribute/','参与贡献']];
-const navEn=[['/en/experiments/','Experiments'],['/en/manifesto/','Manifesto'],['/en/contribute/','Contribute'],['/en/charter/','Charter']];
+import { shell } from './shell.mjs';
 const ZH_ORIGIN=process.env.PS_ORIGIN_ZH||'https://ps.u-claw.org.cn';
 const EN_ORIGIN=process.env.PS_ORIGIN_EN||ZH_ORIGIN;
 // 每页的 JSON-LD：站点/组织/作者三个实体始终存在，页面本身按类型给 CollectionPage 或 WebPage。
@@ -48,7 +47,8 @@ function ldFor(url,title,body,lang){
  const page={"@type":"WebPage","@id":canon+'#page',"url":canon,"name":title,"inLanguage":en?'en':'zh-CN',"isPartOf":{"@id":site['@id']},"author":{"@id":person['@id']},"dateModified":SITE_UPDATED,"description":en?'Run real science experiments with everyday tools and AI.':'用身边的工具和 AI，开始你的第一个科学实验。'};
  return {"@context":"https://schema.org","@graph":[site,org,person,page]};
 }
-function page(url,title,body,lang){const en=lang==='en';const canon=(en?EN_ORIGIN:ZH_ORIGIN)+'/'+(url||'');const dir=path.join(out,url);fs.mkdirSync(dir,{recursive:true});fs.writeFileSync(path.join(dir,'index.html'),`<!doctype html><html lang="${en?'en':'zh-CN'}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="${en?'Run real science experiments with everyday tools and AI. Personal Science — a list of experiments you can do at home.':'用身边的工具和 AI，开始你的第一个科学实验。Personal Science 个人科学实验清单。'}"><title>${esc(title)} · Personal Science</title><link rel="canonical" href="${canon}">${url===''||url==='en/'?'<link rel="alternate" hreflang="zh-CN" href="'+ZH_ORIGIN+'/"><link rel="alternate" hreflang="en" href="'+EN_ORIGIN+'/en/"><link rel="alternate" hreflang="x-default" href="'+ZH_ORIGIN+'/">':''}<link rel="stylesheet" href="/style.css"><meta property="og:type" content="website"><meta property="og:site_name" content="Personal Science"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(ogDesc(en))}"><meta property="og:url" content="${canon}"><meta property="og:image" content="https://ps.u-claw.org.cn/og.png"><meta name="twitter:card" content="summary_large_image"><link rel="alternate" type="application/rss+xml" title="贺去病 · 博客" href="https://www.hequbing.com/rss.xml"><script type="application/ld+json">${JSON.stringify(ldFor(url,title,body,lang))}</script></head><body><header><a class="brand" href="${en?'/en/':'/'}">Personal Science<span>${en?'one person = one lab':'个人科学'}</span></a><nav>${(en?navEn:nav).map(([u,t])=>`<a href="${u}" ${url===u.slice(1)?'aria-current="page"':''}>${t}</a>`).join('')}</nav><a class="lang-switch" href="${en?'/':'/en/'}" hreflang="${en?'zh-CN':'en'}">${en?'中文':'English'}</a><a class="github" href="${repo}">GitHub ↗</a></header><main>${body}</main><footer><div><b>${en?'One person can start exploring.':'一个人，也可以开始探索。'}</b><p>${en?'Ask a question · Measure it yourself · Let AI help analyze · Share the result':'提出问题 · 动手测量 · 让 AI 帮你分析 · 分享结果'}</p></div><div>${en?`<a href="/en/charter/">Charter</a> · <a href="/en/manifesto/">Manifesto</a> · <a href="/en/contribute/">Contribute</a> · <a href="/" hreflang="zh-CN">中文</a><p>CC0 plans · A plan is not a verified result · Updated <time datetime="${SITE_UPDATED}">${SITE_UPDATED}</time></p>`:`<a href="/charter/">章程</a> · <a href="/results/">实验记录</a> · <a href="/en/" hreflang="en">English</a><p>实验文稿 CC0 · 实验方案不等于实测验证 · 最后更新 <time datetime="${SITE_UPDATED}">${SITE_UPDATED}</time></p>`}</div><div><a href="/rights/">${en?'Illustration terms &amp; brands':'图解教学许可与品牌'}</a></div></footer></body></html>`);}
+function page(url,title,body,lang){const en=lang==='en';const canon=(en?EN_ORIGIN:ZH_ORIGIN)+'/'+(url||'');const dir=path.join(out,url);fs.mkdirSync(dir,{recursive:true});fs.writeFileSync(path.join(dir,'index.html'),`<!doctype html><html lang="${en?'en':'zh-CN'}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="${en?'Run real science experiments with everyday tools and AI. Personal Science — a list of experiments you can do at home.':'用身边的工具和 AI，开始你的第一个科学实验。Personal Science 个人科学实验清单。'}"><title>${esc(title)} · Personal Science</title><link rel="canonical" href="${canon}">${url===''||url==='en/'?'<link rel="alternate" hreflang="zh-CN" href="'+ZH_ORIGIN+'/"><link rel="alternate" hreflang="en" href="'+EN_ORIGIN+'/en/"><link rel="alternate" hreflang="x-default" href="'+ZH_ORIGIN+'/">':''}<script>try{if(localStorage.getItem('science.theme')==='light')document.documentElement.dataset.theme='light'}catch{}</script>
+<link rel="stylesheet" href="/style.css"><script src="/shell.js" defer></script><meta property="og:type" content="website"><meta property="og:site_name" content="Personal Science"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(ogDesc(en))}"><meta property="og:url" content="${canon}"><meta property="og:image" content="https://ps.u-claw.org.cn/og.png"><meta name="twitter:card" content="summary_large_image"><link rel="alternate" type="application/rss+xml" title="贺去病 · 博客" href="https://www.hequbing.com/rss.xml"><script type="application/ld+json">${JSON.stringify(ldFor(url,title,body,lang))}</script></head><body>${shell({url,en,repo,body,updated:SITE_UPDATED})}</body></html>`);}
 const entries=files.map(file=>{const text=read('experiments/'+file);const field=n=>(text.match(new RegExp('\\| \\*\\*'+n+'\\*\\* \\| (.*?) \\|'))||[])[1]||'见实验页';return {file,text,title:text.split('\n')[0].replace(/^# /,''),intro:(text.match(/^> (.+)$/m)||[])[1]||'',cost:field('花费'),time:field('时间'),slug:file.slice(0,-3)};});
 const card=e=>`<a class="card" href="/experiments/${e.slug}/"><div class="meta">${esc(e.time)} <span>${esc(e.cost)}</span></div><h3>${esc(e.title)}</h3><p>${esc(e.intro)}</p><strong>看看怎么做 →</strong></a>`;
 
@@ -70,7 +70,7 @@ if(discovery&&!candArch.some(c=>c.date===discovery.date)){
 }
 const feedMap=new Map(feedArch.map(x=>[x.date,x])), candMap=new Map(candArch.map(x=>[x.date,x]));
 const allDates=[...new Set([...feedArch.map(x=>x.date),...candArch.map(x=>x.date)])].sort((a,b)=>b.localeCompare(a));
-const reviews=ls('reviews').filter(n=>n.endsWith('.json')).map(n=>readJSON('reviews/'+n)).filter(Boolean).sort((a,b)=>String(b.date).localeCompare(String(a.date)));
+const reviews=ls('reviews').filter(n=>n.endsWith('.json') && n!=='issues.json').map(n=>readJSON('reviews/'+n)).filter(Boolean).sort((a,b)=>String(b.date).localeCompare(String(a.date)));
 const RISK_ZH={high:'高风险 · 已拦下',medium:'中风险 · 待人工',low:'低风险'};
 const statusZh=(r)=>({published:'已发布',held:'未通过自动发布，等人工处理',rejected:'已否决',retracted:'已撤回'}[r.status]||r.status||'');
 const issueMap=readJSON('reviews/issues.json')||{};
@@ -83,8 +83,13 @@ const candCount=md=>{const m=md.match(/筛出\s*\**\s*(\d+)\s*条/);return m?+m[
 const reviewByTarget=new Map(reviews.filter(r=>r.target).map(r=>[r.target,r]));
 const signoffs=(readJSON('maintenance/signoffs.json')||{}).signoffs||{};
 const critOf=r=>((r&&r.risk&&r.risk.findings)||[]).filter(f=>f.severity==='critical').length;
-page('','什么实验值得做？',picker(entries,reviewByTarget,signoffs,critOf,esc,true));
-page('experiments/','实验清单',picker(entries,reviewByTarget,signoffs,critOf,esc,false));
+const plans=plansFor({entries, reviews:reviewByTarget, signoffs, critical:critOf});
+const catalog={plans, esc, latest:candArch[0]};
+page('','个人科学 · 发现实验',picker(catalog,true));
+page('experiments/','实验清单',picker(catalog,false));
+for (const name of ['shell.js','icons.svg','images']) {
+  fs.cpSync(path.join(import.meta.dirname,name),path.join(out,name),{recursive:true});
+}
 fs.copyFileSync(path.join(import.meta.dirname,'picker.js'),path.join(out,'picker.js'));
 for(const asset of ['horse.jpg','framecalc.js']) fs.copyFileSync(path.join(root,'website/atlas',asset),path.join(out,asset));
 import {pictures} from './atlas/pictures.mjs';
@@ -116,16 +121,19 @@ function lockedSource(md){
  const keep=parts.filter(p=>p.startsWith('## 为什么值得做')||p.startsWith('## 这件事为什么重要')||p.startsWith('## 来源与依据'));
  return head+'\n'+keep.join('\n');
 }
-for(const e of entries){
+for(const e of plans){
  const rv=reviewByTarget.get('experiments/'+e.file);
  const so=signoffs[e.slug];
  const crit=critOf(rv);
- const locked=!so&&crit>0;
- const rbanner=rv?`<div class="notice riskbanner risk-${esc(rv.risk&&rv.risk.level||'low')}"><b>风险提示</b>：这一页经过复核，判定为「${esc(RISK_ZH[(rv.risk&&rv.risk.level)||'low']||'')}」。${esc((rv.risk&&rv.risk.summary)||'').slice(0,180)} <a href="/review/${esc(rv.slug)}/">看完整评审 →</a>${issueMap[rv.slug]?` · <a href="https://github.com/dongsheng123132/personal-science/issues/${issueMap[rv.slug].issue}">${issueMap[rv.slug].crit} 条待修，去认领 →</a>`:''}</div>`:'';
+ const locked=e.locked;
+ const rbanner=rv?`<div><b>风险提示</b>：这一页经过复核，判定为「${esc(RISK_ZH[(rv.risk&&rv.risk.level)||'low']||'')}」。${esc((rv.risk&&rv.risk.summary)||'').slice(0,180)} <a href="/review/${esc(rv.slug)}/">看完整评审 →</a>${issueMap[rv.slug]?` · <a href="https://github.com/dongsheng123132/personal-science/issues/${issueMap[rv.slug].issue}">${issueMap[rv.slug].crit} 条待修，去认领 →</a>`:''}</div>`:'';
  const signBadge=so?`<div class="signoff"><b>✓ 已实测签发</b>：${esc(so.reviewer||'某人')} · ${esc(so.date||'')}${so.evidence?` · <a href="${esc(so.evidence)}">看证据</a>`:''}${so.note?` · ${esc(so.note)}`:''}</div>`:'';
  const body=locked?(markdown(lockedSource(e.text),'experiments/'+e.file)+`<div class="lockbox"><h3>操作步骤已锁定</h3><p>复核发现这一页有 <b>${crit} 条「必须拦」</b>的问题（安全或物理错误），<b>步骤暂不可用</b>，请不要照着做。</p><p>完整评审与逐条问题：<a href="/review/${esc(rv.slug)}/">看评审</a> · <a href="/fix/">待修清单</a>${issueMap[rv.slug]?` · <a href="https://github.com/dongsheng123132/personal-science/issues/${issueMap[rv.slug].issue}">认领修好它 #${issueMap[rv.slug].issue}</a>`:''}</p><p class="meta">修好并通过复核后，这一步会自动解锁。</p></div>`):markdown(e.text,'experiments/'+e.file);
  const reportUrl=`${repo}/issues/new?template=result-report.md&title=${encodeURIComponent('结果：'+e.title)}`;
- page(`experiments/${e.slug}/`,e.title,`<div class="breadcrumbs"><a href="/experiments/">← 全部实验</a></div>${rbanner}${signBadge}<div class="notice">这是实验方案，尚不代表经过实测验证。请先阅读安全说明；保留原始数据，AI 的分析也需要核对。</div><article>${body}</article><div class="actions"><a class="button" href="${reportUrl}">我做了，回传结果 →</a><a class="secondary" href="${repo}/edit/main/experiments/${e.file}">改进这份方案 ↗</a></div>`);
+ const heading=body.match(/^<h1>.*?<\/h1>/)?.[0]||'';
+ const intro=`<div class="paper-head"><div>${locked?'<strong class="no">步骤已锁定</strong>':''}${e.pick?`<p>${esc(e.name)}</p>`:''}${heading}</div>${saveButton(e,esc)}</div>`;
+ const warning=`<div class="notice riskbanner risk-${esc(rv?.risk?.level||'medium')}">${rbanner}<div>这是实验方案，尚不代表经过实测验证。请先阅读安全说明；保留原始数据，AI 的分析也需要核对。</div></div>`;
+ page(`experiments/${e.slug}/`,e.title,`<div class="breadcrumbs"><a href="/experiments/">← 全部实验</a></div>${intro}${warning}${signBadge}<article>${body.slice(heading.length)}</article><div class="actions"><a class="button" href="${reportUrl}">我做了，回传结果 →</a><a class="secondary" href="${repo}/edit/main/experiments/${e.file}">改进这份方案 ↗</a></div>`);
 }
 for(const [src,slug] of Object.entries(docs)){if(src==='README.md')continue;if(!fs.existsSync(path.join(root,src)))continue;page(slug+'/',{'manifesto':'我们的宣言','charter':'项目章程','contribute':'参与贡献','results':'实验记录','candidates':'每日发现','rules':'挑选规则'}[slug],`<div class="eyebrow">PERSONAL SCIENCE</div>${slug==='candidates'?'<div class="notice">AI 筛选的候选，仅供发现灵感；不是已经核实的实验方案。下面是最近一次筛选的清单，历史清单见 <a href="/daily/">每日候选</a>。</div>':''}<article>${markdown(slug==='candidates' && discovery && candArch[0]===discovery?discovery.text:read(src),src)}</article>`);}
 
@@ -134,7 +142,7 @@ page('daily/','每日候选 · 按天看',`<div class="eyebrow">DAILY</div><h1>�
 for(const d of allDates){const f=feedMap.get(d),c=candMap.get(d);const i=allDates.indexOf(d);const prev=allDates[i+1],next=allDates[i-1];
  const candBody=c?`<article>${markdown(c.text.replace(/^# .*\n+/,''),'inbox/candidates-archive/'+d+'.md')}</article>`:'';
  const rawBody=f&&f.items.length?`<h2>那天的原始发现 <small style="font-weight:400">${f.count} 条</small></h2><ul class="rawlist">${f.items.map(it=>`<li><a href="${esc(it.url)}" target="_blank" rel="noopener noreferrer">${esc(zhOf(it.title))}</a><span class="meta">${esc(it.source||'')}${it.published?' · '+esc(it.published):''}${it.score?' · '+esc(String(it.score))+' 分':''}</span>${it.summary?`<p>${esc(it.summary)}</p>`:''}${it.why?`<p class="why">▸ ${esc(it.why)}</p>`:''}</li>`).join('')}</ul>`:'';
- page(`daily/${d}/`,`${d} 的候选`,`<div class="breadcrumbs"><a href="/daily/">← 每日候选</a></div><h1>${d}</h1><p class="lead">那天机器人抓到 ${f?f.count:0} 条新发现。${c?`AI 筛出 ${candCount(c.text)} 条候选。`:"当天没有 AI 筛选记录。"}</p>${candBody}${rawBody}<p><a href="/pool/${d}/">看那天完整的候选池（含没入选的）→</a></p><div class="actions">${prev?`<a class="secondary" href="/daily/${prev}/">← ${prev}</a>`:''}${next?`<a class="secondary" href="/daily/${next}/">${next} →</a>`:''}</div>`);}
+ page(`daily/${d}/`,`${d} 的候选`,`<div class="breadcrumbs"><a href="/daily/">← 每日候选</a></div><h1>${d}</h1><p class="lead">那天机器人抓到 ${f?f.count:0} 条新发现。${c?`AI 筛出 ${candCount(c.text)} 条候选。`:"当天没有 AI 筛选记录。"}</p>${candBody}${rawBody}${fs.existsSync(path.join(root,'feed/pool-archive',d+'.json'))?`<p><a href="/pool/${d}/">看那天完整的候选池（含没入选的）→</a></p>`:''}<div class="actions">${prev?`<a class="secondary" href="/daily/${prev}/">← ${prev}</a>`:''}${next?`<a class="secondary" href="/daily/${next}/">${next} →</a>`:''}</div>`);}
 
 
 // ---- 候选池：全部公开（含没入选的）+ 每条的信号 ----
@@ -180,7 +188,7 @@ const fsev=s=>({critical:'必须拦',warn:'要人看',info:'提示'}[s]||s);
  for(const r of reviews){
   const srcs=(r.sources||[]).map(x=>`<li><a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">${esc(x.label)}</a></li>`).join('');
   const fnd=((r.risk&&r.risk.findings)||[]).map(f=>`<li class="sev-${esc(f.severity||'info')}"><b>[${esc(fsev(f.severity))}]</b> ${esc(f.what||'')}${f.where?` <span class="meta">（${esc(f.where)}）</span>`:''}</li>`).join('');
-  page(`review/${r.slug}/`,r.title,`<div class="breadcrumbs"><a href="/review/">← 风险公示</a></div><h1>${esc(r.title)}</h1><p class="lead">${esc(r.oneline||'')}</p>${r.status==='retracted'?'<div class="notice" style="border-color:#b91c1c;background:#fef2f2"><b>已撤回</b>：这一份在后来的复核里被判定不该发布，内容仅作历史记录保留。</div>':''}${humanMark(r)}<div class="riskbox risk-${esc((r.risk&&r.risk.level)||'low')}"><b>${esc(RISK_ZH[(r.risk&&r.risk.level)||'low']||'')}</b> · ${esc(statusZh(r))}${r.risk&&r.risk.summary?`<p>${esc(r.risk.summary)}</p>`:''}</div><h2>权威入口（可点开核对）</h2><ul class="srclist">${srcs||'<li>（暂无）</li>'}</ul><h2>评审发现了什么</h2><ul class="findings">${fnd||'<li>（无）</li>'}</ul><h2>它为什么仍然值得看</h2><p>${esc((r.curation&&r.curation.why)||'')}</p><h2>状态与参与方式</h2><p>${esc(statusZh(r))}。${r.pr?`这份草稿的改造正在 <a href="${esc(r.pr)}">PR</a> 里进行，欢迎接手、指正、补实验数据。`:'欢迎在 GitHub 上接着改。'}</p><div class="actions">${r.pr?`<a class="button" href="${esc(r.pr)}">看 PR / 参与改进 ↗</a>`:''}<a class="secondary" href="${repo}">去仓库 ↗</a></div>`);
+  page(`review/${r.slug}/`,r.title,`<div class="breadcrumbs"><a href="/review/">← 风险公示</a></div><h1>${esc(r.title)}</h1><p class="lead">${esc(r.oneline||'')}</p>${r.status==='retracted'?'<div class="notice" data-retracted><b>已撤回</b>：这一份在后来的复核里被判定不该发布，内容仅作历史记录保留。</div>':''}${humanMark(r)}<div class="riskbox risk-${esc((r.risk&&r.risk.level)||'low')}"><b>${esc(RISK_ZH[(r.risk&&r.risk.level)||'low']||'')}</b> · ${esc(statusZh(r))}${r.risk&&r.risk.summary?`<p>${esc(r.risk.summary)}</p>`:''}</div><h2>权威入口（可点开核对）</h2><ul class="srclist">${srcs||'<li>（暂无）</li>'}</ul><h2>评审发现了什么</h2><ul class="findings">${fnd||'<li>（无）</li>'}</ul><h2>它为什么仍然值得看</h2><p>${esc((r.curation&&r.curation.why)||'')}</p><h2>状态与参与方式</h2><p>${esc(statusZh(r))}。${r.pr?`这份草稿的改造正在 <a href="${esc(r.pr)}">PR</a> 里进行，欢迎接手、指正、补实验数据。`:'欢迎在 GitHub 上接着改。'}</p><div class="actions">${r.pr?`<a class="button" href="${esc(r.pr)}">看 PR / 参与改进 ↗</a>`:''}<a class="secondary" href="${repo}">去仓库 ↗</a></div>`);
  }
 }
 
@@ -232,6 +240,11 @@ function walkHtml(dir, base='') {
   }
   return out;
 }
+// --- English section (/en/) ---
+page('en/','Personal Science — one person = one lab',`<section class="hero"><div class="eyebrow">PERSONAL SCIENCE / SCIENCE EQUITY</div><h1>Don't just ask why.<br>Try it yourself.</h1><p>Can you actually tell Coke from Pepsi? Can a strand of hair split light into stripes?<br>Ask questions with everyday tools, and let AI help you design, record and analyze.</p><div class="actions"><a class="button" href="/en/experiments/">Find an experiment →</a><a class="secondary" href="/en/contribute/">Contribute your curiosity</a></div><div class="stats"><span><b>${entries.length}</b> experiment plans</span><span>No gatekeeping, curiosity first</span><span>Phone · AI · ESP32</span></div></section><div class="notice">Experiment detail pages are currently written in Chinese. Translations are very welcome — one page = one PR.</div><article>${markdown(read('README.en.md'),'README.en.md','en')}</article>`,'en');
+page('en/experiments/','Experiments',`<div class="eyebrow">EXPLORE</div><h1>What do you want to verify today?</h1><p class="lead">${entries.length} plans, starting from what you already have. Budget and time are estimates — read the materials, method and safety sections before you start.</p><label class="search">Search experiments <input id="search" type="search" placeholder="Try: phone, light, battery, plant…"></label><h2>All experiments</h2><ul class="grid" id="cards">${entries.map(e=>'<li>'+card(e)+'</li>').join('')}</ul><p id="empty" hidden>No matching experiment. Try another word, or propose a new idea on GitHub.</p><script>document.querySelector('#search').oninput=e=>{let count=0;document.querySelectorAll('#cards .card').forEach(c=>{c.parentElement.hidden=!c.textContent.toLowerCase().includes(e.target.value.toLowerCase());if(!c.parentElement.hidden)count++});document.querySelector('#empty').hidden=count>0}</script><div class="notice">Cards above link to the Chinese experiment pages; English translations of detail pages are not available yet.</div>`,'en');
+for(const [src,slug] of Object.entries(enDocs)){if(src==='README.en.md')continue;if(!fs.existsSync(path.join(root,src)))continue;page(slug+'/',{'en/manifesto':'Manifesto','en/charter':'Charter','en/contribute':'Contribute'}[slug],`<div class="eyebrow">PERSONAL SCIENCE</div><article>${markdown(read(src),src,'en')}</article>`,'en');}
+
 const pages = walkHtml(out).sort();
 const urls = pages.map(p => `${ORIGIN}/${p ? p + '/' : ''}`);
 fs.writeFileSync(path.join(out,'sitemap.xml'),
@@ -328,10 +341,4 @@ fs.writeFileSync(path.join(out,'llms-full.txt'), llmsBody + `
 ${urls.map(u => '- ' + u).join('\n')}
 `);
 console.log('wrote robots, sitemap (' + urls.length + ' urls), llms, ai endpoints');
-
-
-// --- English section (/en/) ---
-page('en/','Personal Science — one person = one lab',`<section class="hero"><div class="eyebrow">PERSONAL SCIENCE / SCIENCE EQUITY</div><h1>Don't just ask why.<br>Try it yourself.</h1><p>Can you actually tell Coke from Pepsi? Can a strand of hair split light into stripes?<br>Ask questions with everyday tools, and let AI help you design, record and analyze.</p><div class="actions"><a class="button" href="/en/experiments/">Find an experiment →</a><a class="secondary" href="/en/contribute/">Contribute your curiosity</a></div><div class="stats"><span><b>${entries.length}</b> experiment plans</span><span>No gatekeeping, curiosity first</span><span>Phone · AI · ESP32</span></div></section><div class="notice">Experiment detail pages are currently written in Chinese. Translations are very welcome — one page = one PR.</div><article>${markdown(read('README.en.md'),'README.en.md','en')}</article>`,'en');
-page('en/experiments/','Experiments',`<div class="eyebrow">EXPLORE</div><h1>What do you want to verify today?</h1><p class="lead">${entries.length} plans, starting from what you already have. Budget and time are estimates — read the materials, method and safety sections before you start.</p><label class="search">Search experiments <input id="search" type="search" placeholder="Try: phone, light, battery, plant…"></label><h2>All experiments</h2><ul class="grid" id="cards">${entries.map(e=>'<li>'+card(e)+'</li>').join('')}</ul><p id="empty" hidden>No matching experiment. Try another word, or propose a new idea on GitHub.</p><script>document.querySelector('#search').oninput=e=>{let count=0;document.querySelectorAll('#cards .card').forEach(c=>{c.hidden=!c.textContent.toLowerCase().includes(e.target.value.toLowerCase());if(!c.hidden)count++});document.querySelector('#empty').hidden=count>0}</script><div class="notice">Cards above link to the Chinese experiment pages; English translations of detail pages are not available yet.</div>`,'en');
-for(const [src,slug] of Object.entries(enDocs)){if(src==='README.en.md')continue;if(!fs.existsSync(path.join(root,src)))continue;page(slug+'/',{'en/manifesto':'Manifesto','en/charter':'Charter','en/contribute':'Contribute'}[slug],`<div class="eyebrow">PERSONAL SCIENCE</div><article>${markdown(read(src),src,'en')}</article>`,'en');}
 console.log(`Built ${entries.length} experiments, ${drafts.length} drafts, ${allDates.length} daily pages, ${allDates.length} feeds.`);
