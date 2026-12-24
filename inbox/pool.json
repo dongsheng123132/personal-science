@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T02:18:54+00:00",
+ "updated_at": "2026-12-24T02:37:44+00:00",
  "count": 150,
  "items": [
   {
@@ -550,32 +550,6 @@
    "title_signal": true
   },
   {
-   "id": "9fe6b83938fb",
-   "source": "hackaday",
-   "title": "The Best Paper For Toner Transfer",
-   "url": "https://hackaday.com/2026/12/16/the-best-paper-for-toner-transfer",
-   "published": "2026-12-16",
-   "summary": "We’ve all no doubt heard of toner transfer as a means to make PCBs, in which an overprinted laser print is heated over a piece of PCB material, causing the …read more",
-   "meta": {
-    "query": "water quality"
-   },
-   "targeted": true,
-   "score": 87,
-   "why": "",
-   "obj_hits": [
-    "laser"
-   ],
-   "per_hits": [],
-   "modern_hits": [
-    "laser"
-   ],
-   "hits": [
-    "laser",
-    "laser"
-   ],
-   "title_signal": false
-  },
-  {
    "id": "c73d940a7ed8",
    "source": "hackaday",
    "title": "New Project Brings Nifty Features to SteamVR Lighthouse Trackers",
@@ -600,35 +574,6 @@
     "camera"
    ],
    "title_signal": false
-  },
-  {
-   "id": "bf0960aaaf35",
-   "source": "hackaday",
-   "title": "A 3D Printed Microscope Stage For Accurate Motion",
-   "url": "https://hackaday.com/2026/12/01/a-3d-printed-microscope-stage-for-accurate-motion",
-   "published": "2026-12-01",
-   "summary": "Let’s say you’re looking at something through a microscope. You might want to move it to look at a different part of the sample, but it can be tough to …read more",
-   "meta": {
-    "query": "microscope"
-   },
-   "targeted": true,
-   "score": 87,
-   "why": "",
-   "obj_hits": [
-    "microscope"
-   ],
-   "per_hits": [
-    "3d print"
-   ],
-   "modern_hits": [
-    "3d print"
-   ],
-   "hits": [
-    "microscope",
-    "3d print",
-    "3d print"
-   ],
-   "title_signal": true
   },
   {
    "id": "7163ac279e60",
@@ -767,32 +712,6 @@
    "title_signal": false
   },
   {
-   "id": "3db785c262e7",
-   "source": "wikipedia",
-   "title": "普林斯顿等离子体物理实验室",
-   "url": "https://zh.wikipedia.org/wiki/%E6%99%AE%E6%9E%97%E6%96%AF%E9%A1%BF%E7%AD%89%E7%A6%BB%E5%AD%90%E4%BD%93%E7%89%A9%E7%90%86%E5%AE%9E%E9%AA%8C%E5%AE%A4",
-   "published": "",
-   "summary": "普林斯顿等离子体物理实验室（Princeton Plasma Physics Laboratory，PPPL）是一个研究等离子体物理学与核聚变的美国能源部国家实验室。实验室主要的工作是研究聚变能作为能源的发展和应用。 普林斯顿等离子体物理实验室的建立源于一个控制热核反应的冷战最高机密计划——“马特洪计划（Project Matterhorn）”。1961年，在马特洪计划解密后，此计划相关的实验室被更名为普林斯顿等离子体物理实验室。 普林斯顿等离子体物理实验室实际上位于普林斯顿大学的 Forrestal 校园，与普林斯顿大学主校区有一定距离；但实验室仍然有一个位于普林斯顿的地址。",
-   "meta": {
-    "site": "zh.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 86,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [
-    "physics",
-    "实验"
-   ],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [
-    "physics",
-    "实验"
-   ],
-   "title_signal": true
-  },
-  {
    "id": "dbbec9f781a8",
    "source": "wikipedia",
    "title": "任宁格实验",
@@ -815,6 +734,32 @@
    "hits": [
     "实验",
     "测量"
+   ],
+   "title_signal": true
+  },
+  {
+   "id": "3db785c262e7",
+   "source": "wikipedia",
+   "title": "普林斯顿等离子体物理实验室",
+   "url": "https://zh.wikipedia.org/wiki/%E6%99%AE%E6%9E%97%E6%96%AF%E9%A1%BF%E7%AD%89%E7%A6%BB%E5%AD%90%E4%BD%93%E7%89%A9%E7%90%86%E5%AE%9E%E9%AA%8C%E5%AE%A4",
+   "published": "",
+   "summary": "普林斯顿等离子体物理实验室（Princeton Plasma Physics Laboratory，PPPL）是一个研究等离子体物理学与核聚变的美国能源部国家实验室。实验室主要的工作是研究聚变能作为能源的发展和应用。 普林斯顿等离子体物理实验室的建立源于一个控制热核反应的冷战最高机密计划——“马特洪计划（Project Matterhorn）”。1961年，在马特洪计划解密后，此计划相关的实验室被更名为普林斯顿等离子体物理实验室。 普林斯顿等离子体物理实验室实际上位于普林斯顿大学的 Forrestal 校园，与普林斯顿大学主校区有一定距离；但实验室仍然有一个位于普林斯顿的地址。",
+   "meta": {
+    "site": "zh.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 86,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [
+    "physics",
+    "实验"
+   ],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [
+    "physics",
+    "实验"
    ],
    "title_signal": true
   },
@@ -968,28 +913,28 @@
    "title_signal": false
   },
   {
-   "id": "3eaaa4bafdc1",
+   "id": "9fe6b83938fb",
    "source": "hackaday",
-   "title": "Correcting The Pink Photo From My Modified Phone: A Follow-Up",
-   "url": "https://hackaday.com/2026/11/23/correcting-the-pink-photo-from-my-modified-phone-a-follow-up",
-   "published": "2026-11-23",
-   "summary": "A week or so ago I posted an Ask Hackaday, in which I asked the community for help with a common camera hacking problem I was having with my mobile phone …read more",
+   "title": "The Best Paper For Toner Transfer",
+   "url": "https://hackaday.com/2026/12/16/the-best-paper-for-toner-transfer",
+   "published": "2026-12-16",
+   "summary": "We’ve all no doubt heard of toner transfer as a means to make PCBs, in which an overprinted laser print is heated over a piece of PCB material, causing the …read more",
    "meta": {
-    "query": "calibration"
+    "query": "water quality"
    },
    "targeted": true,
    "score": 83,
    "why": "",
    "obj_hits": [
-    "camera"
+    "laser"
    ],
    "per_hits": [],
    "modern_hits": [
-    "camera"
+    "laser"
    ],
    "hits": [
-    "camera",
-    "camera"
+    "laser",
+    "laser"
    ],
    "title_signal": false
   },
@@ -1121,7 +1066,7 @@
    "published": "2026-12-19",
    "summary": "Over the last few decades, cellular networks have allowed a large percentage of humanity to have always-on access to the world’s information. Generally, these networks are built and run by …read more",
    "meta": {
-    "query": "sensor"
+    "query": "DIY lab"
    },
    "targeted": true,
    "score": 82,
@@ -1559,6 +1504,33 @@
    "hits": [
     "实验",
     "自己"
+   ],
+   "title_signal": true
+  },
+  {
+   "id": "bf0960aaaf35",
+   "source": "hackaday",
+   "title": "A 3D Printed Microscope Stage For Accurate Motion",
+   "url": "https://hackaday.com/2026/12/01/a-3d-printed-microscope-stage-for-accurate-motion",
+   "published": "2026-12-01",
+   "summary": "Let’s say you’re looking at something through a microscope. You might want to move it to look at a different part of the sample, but it can be tough to …read more",
+   "meta": {},
+   "targeted": false,
+   "score": 79,
+   "why": "",
+   "obj_hits": [
+    "microscope"
+   ],
+   "per_hits": [
+    "3d print"
+   ],
+   "modern_hits": [
+    "3d print"
+   ],
+   "hits": [
+    "microscope",
+    "3d print",
+    "3d print"
    ],
    "title_signal": true
   },
@@ -2113,6 +2085,30 @@
    "title_signal": false
   },
   {
+   "id": "5147d7c8f6d0",
+   "source": "wikipedia",
+   "title": "罗森汉恩实验",
+   "url": "https://zh.wikipedia.org/wiki/%E7%BD%97%E6%A3%AE%E6%B1%89%E6%81%A9%E5%AE%9E%E9%AA%8C",
+   "published": "",
+   "summary": "罗森汉恩实验（Rosenhan Experiment）是1973年美国心理学家大卫·罗森汉恩关于检验美国精神病患鉴定标准的一项著名实验，并当年发布在《科学》杂志上。这项研究被认为是对精神病患鉴定标准的重要批判。",
+   "meta": {
+    "site": "zh.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 76,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [
+    "实验"
+   ],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [
+    "实验"
+   ],
+   "title_signal": true
+  },
+  {
    "id": "3548437df952",
    "source": "wikipedia",
    "title": "埃弗里-麦克劳德-麦卡蒂实验",
@@ -2303,30 +2299,6 @@
     "实验"
    ],
    "title_signal": false
-  },
-  {
-   "id": "5147d7c8f6d0",
-   "source": "wikipedia",
-   "title": "罗森汉恩实验",
-   "url": "https://zh.wikipedia.org/wiki/%E7%BD%97%E6%A3%AE%E6%B1%89%E6%81%A9%E5%AE%9E%E9%AA%8C",
-   "published": "",
-   "summary": "罗森汉恩实验（Rosenhan Experiment）是1973年美国心理学家大卫·罗森汉恩关于检验美国精神病患鉴定标准的一项著名实验，并当年发布在《科学》杂志上。这项研究被认为是对精神病患鉴定标准的重要批判。",
-   "meta": {
-    "site": "zh.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 76,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [
-    "实验"
-   ],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [
-    "实验"
-   ],
-   "title_signal": true
   },
   {
    "id": "84d08da14f64",
@@ -2617,6 +2589,44 @@
    "title_signal": false
   },
   {
+   "id": "74a07e08b271",
+   "source": "hackaday",
+   "title": "2026 Supercon Talks: Thin Films for Science",
+   "url": "https://hackaday.com/2026/12/23/2026-supercon-talks-thin-films-for-science",
+   "published": "2026-12-23",
+   "summary": "It’s no secret that Hackaday readers are a diverse bunch, with many different projects and problems before them. Even by our standards, though, [Baird Bankovich]’s application is unique: his lab …read more",
+   "meta": {
+    "query": "spectrometer"
+   },
+   "targeted": true,
+   "score": 74,
+   "why": "",
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
+   "id": "121db10d98d5",
+   "source": "hackaday",
+   "title": "Chemical Identification by ATR-FTIR",
+   "url": "https://hackaday.com/2026/12/22/chemical-identification-by-atr-ftir",
+   "published": "2026-12-22",
+   "summary": "[The Signal Path] showcases an unassuming device that provides both Raman spectroscopy and ATR-FTIR (attenuated total reflectance–Fourier transform infrared) spectroscopy. It isn’t inexpensive, but these devices may be as close …read more",
+   "meta": {
+    "query": "spectrometer"
+   },
+   "targeted": true,
+   "score": 74,
+   "why": "",
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
    "id": "bf19f30be5a1",
    "source": "hackaday",
    "title": "Hobbyist-Level 3D Scanning and the Curse of Learning Curves",
@@ -2795,7 +2805,7 @@
    "published": "2026-12-08",
    "summary": "The SwitchBot Home Dashboard is a simple and relatively affordable way to get pertinent information up on a 7.5 inch electronic paper display. But like so many gadgets these days …read more",
    "meta": {
-    "query": "DIY lab"
+    "query": "weather station"
    },
    "targeted": true,
    "score": 74,
@@ -3246,6 +3256,26 @@
    "title_signal": false
   },
   {
+   "id": "c9147afaa561",
+   "source": "wikipedia",
+   "title": "经典场论",
+   "url": "https://zh.wikipedia.org/wiki/%E7%BB%8F%E5%85%B8%E5%9C%BA%E8%AE%BA",
+   "published": "",
+   "summary": "经典场论（英語：Classical Field Theory）是通過場方程式描述物理场和物质相互作用的物理理论。经典场论不考慮量子效應，對應地，包含量子效應的場理論稱為量子場論。大多數情況下，经典场论一词代指表述电磁力和重力這两类基本自然力的物理理论。 一个物理场可以视为在空间和时间的某一点赋予一个物理量（通常是以一种连续的方式）。例如，在气象预报中，某一天一个国家的风速可以用在空间的每一点赋予一个向量来表述該處風向及風速，在該空間中所有風的向量構成了一個向量場。這些向量亦將隨著當天風速及風向的變化而變化。 最早期的場理論，如分別研究重力場與電磁場的萬有引力定律以及麥克斯韋方程組都在相对论之前就给出了，它們在相对论之下作了相应的改动。因此，经典理论可以归类为非相对论性（non-relativistic）和相对论性（relativistic）的。",
+   "meta": {
+    "site": "zh.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 66,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
    "id": "b0667e96d7f8",
    "source": "wikipedia",
    "title": "史蒂文·温伯格",
@@ -3292,26 +3322,6 @@
    "url": "https://zh.wikipedia.org/wiki/%E7%A7%91%E5%AD%A6%E5%8F%B2",
    "published": "",
    "summary": "科學史，利用了思想史和社會史兩個面向的歷史研究方法。科學起源於對自然其功能性的實用考量以及纯粹的哲學探究。 雖然科學方法自古便不斷發展，但現代科學方法卻是始自伊斯蘭科學家，海什木在大約西元1000年左右，運用實驗的經驗法則寫出了一本關於光學的著作《光學書》。然而，現代科學方法在13世紀的歐洲由大學經院哲學的學者所發起科學革命時，方才算發展完全，到了16世紀及17世紀早期的發展高峰，現代科學方法的廣泛應用更引領了知識的全面重估。科學方法的發展被某些人（尤其是科學哲學家及實證科學家）認為是太過於基礎而重要的，認為早先對於自然的探索只不過是前科學（pre-scientific），現代科學方法才被他們認為是真正的科學。習慣上，科學史學家仍舊認定早先的科學探索也包含於廣大而充足的科學範疇之中。 數學史、科技史及哲學史則在其各自的條目中描述。數學跟科學很接近但有所區别（至少在現代的觀念上是這樣認為）。",
-   "meta": {
-    "site": "zh.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 66,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
-   "id": "c16ba36fab57",
-   "source": "wikipedia",
-   "title": "科学史学史",
-   "url": "https://zh.wikipedia.org/wiki/%E7%A7%91%E5%AD%A6%E5%8F%B2%E5%AD%A6%E5%8F%B2",
-   "published": "",
-   "summary": "科学史学史，有时也被称为科学史，是一门研究有关科学的历史和方法论的历史分支学科，研究内容包括其学科方面和实践层面（方法、理论、流派）以及对其自身历史发展的研究（ “科学史的历史”，即一门称作科学史的历史学科）。 由于有关科学史研究的适当方法的史学争论有时难以与关于科学的发展历程的历史争论区分开来，因此，后一类的早期争论通常被认为是该学科的开端。例如，这种讨论贯穿了伟大的历史学家和科学哲学家威廉·惠威尔的历史著作。因此，他经常被恰当地认为是这门学科的始祖，另外还有皮埃尔·迪昂和亚历山大·柯瓦雷也对该学科的建立做出了先驱性的贡献。 对科学史学的明确表述，通常可以追溯到 20 世纪 60 年代初期。例如，1965年格尔德·布赫达尔发表的《科学史学史革命》就涉及了托马斯·库恩和约瑟夫·阿伽西的创新研究。他认为这两位作家通过明确区分历史和科学史学史开创了这个学科，他们认为史学观点极大地影响了科学史的",
    "meta": {
     "site": "zh.wikipedia.org"
    },
@@ -3412,26 +3422,6 @@
    "url": "https://zh.wikipedia.org/wiki/%E4%BB%BB%E6%99%93%E5%B9%B3",
    "published": "",
    "summary": "任晓平（1961年—），中国外科医生，哈尔滨医科大学附属第二医院教授。",
-   "meta": {
-    "site": "zh.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 66,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
-   "id": "1b17bfdbe05c",
-   "source": "wikipedia",
-   "title": "實驗哲學",
-   "url": "https://zh.wikipedia.org/wiki/%E5%AF%A6%E9%A9%97%E5%93%B2%E5%AD%B8",
-   "published": "",
-   "summary": "實驗哲學（Experimental Philosophy）是一種新的哲學流派，旨在結合實證研究與傳統的哲學研究方法。 實驗哲學家利用認知科學的方法來了解普通人對於一些基礎哲學問題的想法。 實驗哲學家認為，經由瞭解哲學直覺（philosophical intuitions）的心智背景，他們的實驗結果可以間接影響哲學研究。 這對於實驗結果的依靠被廣泛的認為是反對於一種只依靠於先驗証明的哲學研究方法，有時被稱為\"扶手椅\"哲学（\"armchair\" philosophy）。 哲學家對於實驗哲學的影響有不同的認見，而也有一些哲學家提出對於實驗哲學的批評。 最早的實驗哲學是專注於關於跨文化差異（cross-cultural difference） ，自由意志 ，與行動理論 的問題。現在，實驗哲學已被擴大到新的領域。",
    "meta": {
     "site": "zh.wikipedia.org"
    },
