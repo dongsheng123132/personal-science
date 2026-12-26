@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T02:34:29+00:00",
+ "updated_at": "2026-12-26T02:20:15+00:00",
  "count": 150,
  "items": [
   {
@@ -836,29 +836,6 @@
    "title_signal": false
   },
   {
-   "id": "367bdad6b387",
-   "source": "hackaday",
-   "title": "This Week In Security: MediaTek Wi-Fi, Dirty Wrap, NemesIIS Fallout, AI Hulud",
-   "url": "https://hackaday.com/2026/12/18/this-week-in-security-mediatek-wi-fi-dirty-wrap-nemesiis-fallout-ai-hulud",
-   "published": "2026-12-18",
-   "summary": "If you have a router running stock firmware with a MediaTek Wi-Fi chipset, there’s a decent chance anyone in radio range can join your network without the password. [Mohammed al-Ramadany] …read more",
-   "meta": {
-    "query": "air quality"
-   },
-   "targeted": true,
-   "score": 84,
-   "why": "",
-   "obj_hits": [
-    "radio"
-   ],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [
-    "radio"
-   ],
-   "title_signal": false
-  },
-  {
    "id": "63f910f637f8",
    "source": "hackaday",
    "title": "Cheap Hotplate Gets Brain Transplant, New Enclosure",
@@ -1182,6 +1159,29 @@
     "esp32"
    ],
    "title_signal": true
+  },
+  {
+   "id": "367bdad6b387",
+   "source": "hackaday",
+   "title": "This Week In Security: MediaTek Wi-Fi, Dirty Wrap, NemesIIS Fallout, AI Hulud",
+   "url": "https://hackaday.com/2026/12/18/this-week-in-security-mediatek-wi-fi-dirty-wrap-nemesiis-fallout-ai-hulud",
+   "published": "2026-12-18",
+   "summary": "If you have a router running stock firmware with a MediaTek Wi-Fi chipset, there’s a decent chance anyone in radio range can join your network without the password. [Mohammed al-Ramadany] …read more",
+   "meta": {
+    "query": "air quality"
+   },
+   "targeted": true,
+   "score": 80,
+   "why": "",
+   "obj_hits": [
+    "radio"
+   ],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [
+    "radio"
+   ],
+   "title_signal": false
   },
   {
    "id": "00d2bb02cf48",
@@ -2589,6 +2589,25 @@
    "title_signal": false
   },
   {
+   "id": "c0a01b34f922",
+   "source": "hackaday",
+   "title": "Experimental Demonstration of Electron–Photon Entanglement",
+   "url": "https://hackaday.com/2026/12/25/experimental-demonstration-of-electron-photon-entanglement",
+   "published": "2026-12-25",
+   "summary": "In the world of transmission electron microscopy (TEM) beams of electrons are used to image an ultra-thin sample, which allows said sample’s structures to be captured in incredible levels of …read more",
+   "meta": {
+    "query": "sensor"
+   },
+   "targeted": true,
+   "score": 74,
+   "why": "",
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
    "id": "74a07e08b271",
    "source": "hackaday",
    "title": "2026 Supercon Talks: Thin Films for Science",
@@ -3220,6 +3239,32 @@
    "title_signal": false
   },
   {
+   "id": "614c26e40230",
+   "source": "hn",
+   "title": "Building a Private AI Homelab",
+   "url": "https://www.warman.life/blog/2026-12-25-private-ai-homelab",
+   "published": "2026-12-25",
+   "summary": "",
+   "meta": {
+    "points": 10,
+    "comments": 0
+   },
+   "targeted": false,
+   "score": 66,
+   "why": "",
+   "obj_hits": [],
+   "per_hits": [
+    "build",
+    "home"
+   ],
+   "modern_hits": [],
+   "hits": [
+    "build",
+    "home"
+   ],
+   "title_signal": true
+  },
+  {
    "id": "8209714e5c07",
    "source": "wikipedia",
    "title": "物理对象",
@@ -3500,12 +3545,12 @@
    "title_signal": false
   },
   {
-   "id": "42194c0fcf28",
+   "id": "69a6074eaaf3",
    "source": "wikipedia",
-   "title": "朝鲜战争",
-   "url": "https://zh.wikipedia.org/wiki/%E6%9C%9D%E9%B2%9C%E6%88%98%E4%BA%89",
+   "title": "生死搏击",
+   "url": "https://zh.wikipedia.org/wiki/%E7%94%9F%E6%AD%BB%E6%90%8F%E5%87%BB",
    "published": "",
-   "summary": "朝鲜战争是1950年至1953年期间朝鲜半岛发生的大規模戰爭，交戰雙方分別是朝鲜民主主义人民共和国與大韩民国。戰爭爆發後，16國組成的聯合國軍（以美軍為主力）出兵支持韓國，中华人民共和国以中国人民志愿军的名义出兵支持朝鲜，苏联则通过军事物资支援与空军支持出兵朝鲜，使战争升级为影响东亚地缘政治的区域性冲突，同时也令此战成为自中国的第二次国共内战后在冷战时期东西方阵营间的第二场代理人战争。 朝鮮人民軍在三八线发生冲突及南部发生濟州四·三事件后，於1950年6月25日跨越三八线南下与大韩民国国军作战，战争爆發。雙方隨後展開漫長的拉鋸戰，联合国军與中国人民志愿军先後參戰，最終戰線維持在三八線附近，於1953年7月27日在板门店签署《朝鲜停战协定》，並根据停战时实际控制线，建立朝韩非军事区作缓冲地带。朝鲜半岛南北双方仍有外交冲突和军事对峙，持续至今。 而美国于朝鲜战争期间部署第七舰队巡防台湾海峡，以",
+   "summary": "《生死搏击》（英語：Striking Vipers）是英国独立单元剧《黑镜》第5季第1集，由查理·布鲁克编剧，欧文·哈里斯执导。影片随第5季其他两集于2019年6月5日上线Netflix。 该集讲述好朋友丹尼·帕克（安东尼·麦凯 饰）和卡尔·霍顿在在虚拟现实格斗游戏中相迎，在线上发生性关系，影响丹尼在现实生活中与妻子泰奥（妮可·贝哈里 饰）的婚姻关系。本集角色均由黑人演员扮演，在巴西取景。剧情原型是两位不知道彼此身份的同事在虚拟现实艳遇。 剧评人认为该集的主题是性与性别的流动性、婚外情、爱情与友情，部分人怀疑丹尼和卡尔是不是同性恋，他们的关系算不算艳遇。至于影片是否利用有趣的手法探讨这些主题，剧评人的看法不一，部分人认为该集类似于第3季的《圣朱尼佩洛》，那一集也讲一对酷儿在虚拟世界的恋爱。演员及导演大体上受到称赞，但部分影评人认为影片缺乏角色塑造。",
    "meta": {
     "site": "zh.wikipedia.org"
    },
@@ -3526,46 +3571,6 @@
    "url": "https://zh.wikipedia.org/wiki/%E7%9B%B8%E5%B0%8D%E5%90%8C%E6%99%82",
    "published": "",
    "summary": "在物理學中，同時性之相對性（relativity of simultaneity）是指超距同時性的概念並不是絕對的。換言之，在空間中不同位置所發生的事件，其同時性取決於觀測者所在的參考系。",
-   "meta": {
-    "site": "zh.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 66,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
-   "id": "f2e60dbc49a7",
-   "source": "wikipedia",
-   "title": "非火箭航天发射",
-   "url": "https://zh.wikipedia.org/wiki/%E9%9D%9E%E7%81%AB%E7%AE%AD%E8%88%AA%E5%A4%A9%E5%8F%91%E5%B0%84",
-   "published": "",
-   "summary": "非火箭航天发射是一种部分或全部的采用火箭发动机外的其他推进方式的航天发射方式。如在火箭橇发射或空中发射中，在通过其他手段获得初始速度或高度后，火箭才被应用。",
-   "meta": {
-    "site": "zh.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 66,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
-   "id": "6a392e8abd30",
-   "source": "wikipedia",
-   "title": "伽利略·伽利莱",
-   "url": "https://zh.wikipedia.org/wiki/%E4%BC%BD%E5%88%A9%E7%95%A5%C2%B7%E4%BC%BD%E5%88%A9%E8%8E%B1",
-   "published": "",
-   "summary": "伽利略·伽利莱（義大利語：Galileo Galilei ；1564年2月15日—1642年1月8日），義大利物理學家、數學家、天文學家及哲學家，科學革命中的重要人物。伽利略被譽為“現代觀測天文學之父”、“現代物理學之父”、科学方法之父及“現代科學之父”。 伽利略曾研究速率與速度、引力與自由落體、相对性原理、慣性與抛体运动，並在應用科學與技術領域有所建樹，描述鐘擺特性與流体静力平衡。他亦是最早發展熱成像儀的學者之一，並發明多種軍用比例規與測量儀器。透過自行改良的望远镜，伽利略觀測到银河系中的繁星、金星相位、木星最大的四顆衛星、土星環、月球陨石坑與太陽黑子等現象；此外，他亦製造出早期形式的顯微鏡。 伽利略對哥白尼日心說的支持，招致天主教會內部及部分天文學家的反對。1615年，羅馬宗教裁判所開始調查此事，並認定其觀點與當時被接受的《聖經》詮釋相牴觸。 其後，伽利略於《关于托勒密和哥白尼两大世界",
    "meta": {
     "site": "zh.wikipedia.org"
    },
