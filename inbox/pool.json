@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T02:20:15+00:00",
+ "updated_at": "2026-12-27T01:29:31+00:00",
  "count": 150,
  "items": [
   {
@@ -13,7 +13,7 @@
     "query": "microscope"
    },
    "targeted": true,
-   "score": 100,
+   "score": 97,
    "why": "",
    "obj_hits": [
     "microscope",
@@ -576,32 +576,6 @@
    "title_signal": false
   },
   {
-   "id": "7163ac279e60",
-   "source": "hackaday",
-   "title": "Location-Accurate Weather For Your Gecko",
-   "url": "https://hackaday.com/2026/11/26/location-accurate-weather-for-your-gecko",
-   "published": "2026-11-26",
-   "summary": "When building a terrarium, most people do their best to make it an acceptable environment for its inhabitant. Temperature and lighting can be regulated, and habitat-appropriate props placed to provide …read more",
-   "meta": {},
-   "targeted": false,
-   "score": 86,
-   "why": "",
-   "obj_hits": [
-    "temperature",
-    "weather"
-   ],
-   "per_hits": [
-    "build"
-   ],
-   "modern_hits": [],
-   "hits": [
-    "temperature",
-    "weather",
-    "build"
-   ],
-   "title_signal": true
-  },
-  {
    "id": "fefcff432875",
    "source": "classic",
    "title": "杨氏双缝干涉（1801）",
@@ -686,32 +660,6 @@
    "title_signal": false
   },
   {
-   "id": "3db785c262e7",
-   "source": "wikipedia",
-   "title": "普林斯顿等离子体物理实验室",
-   "url": "https://zh.wikipedia.org/wiki/%E6%99%AE%E6%9E%97%E6%96%AF%E9%A1%BF%E7%AD%89%E7%A6%BB%E5%AD%90%E4%BD%93%E7%89%A9%E7%90%86%E5%AE%9E%E9%AA%8C%E5%AE%A4",
-   "published": "",
-   "summary": "普林斯顿等离子体物理实验室（Princeton Plasma Physics Laboratory，PPPL）是一个研究等离子体物理学与核聚变的美国能源部国家实验室。实验室主要的工作是研究聚变能作为能源的发展和应用。 普林斯顿等离子体物理实验室的建立源于一个控制热核反应的冷战最高机密计划——“马特洪计划（Project Matterhorn）”。1961年，在马特洪计划解密后，此计划相关的实验室被更名为普林斯顿等离子体物理实验室。 普林斯顿等离子体物理实验室实际上位于普林斯顿大学的 Forrestal 校园，与普林斯顿大学主校区有一定距离；但实验室仍然有一个位于普林斯顿的地址。",
-   "meta": {
-    "site": "zh.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 86,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [
-    "physics",
-    "实验"
-   ],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [
-    "physics",
-    "实验"
-   ],
-   "title_signal": true
-  },
-  {
    "id": "2aaa7d3b0145",
    "source": "wikipedia",
    "title": "自然科学",
@@ -736,6 +684,32 @@
     "测量"
    ],
    "title_signal": false
+  },
+  {
+   "id": "3db785c262e7",
+   "source": "wikipedia",
+   "title": "普林斯顿等离子体物理实验室",
+   "url": "https://zh.wikipedia.org/wiki/%E6%99%AE%E6%9E%97%E6%96%AF%E9%A1%BF%E7%AD%89%E7%A6%BB%E5%AD%90%E4%BD%93%E7%89%A9%E7%90%86%E5%AE%9E%E9%AA%8C%E5%AE%A4",
+   "published": "",
+   "summary": "普林斯顿等离子体物理实验室（Princeton Plasma Physics Laboratory，PPPL）是一个研究等离子体物理学与核聚变的美国能源部国家实验室。实验室主要的工作是研究聚变能作为能源的发展和应用。 普林斯顿等离子体物理实验室的建立源于一个控制热核反应的冷战最高机密计划——“马特洪计划（Project Matterhorn）”。1961年，在马特洪计划解密后，此计划相关的实验室被更名为普林斯顿等离子体物理实验室。 普林斯顿等离子体物理实验室实际上位于普林斯顿大学的 Forrestal 校园，与普林斯顿大学主校区有一定距离；但实验室仍然有一个位于普林斯顿的地址。",
+   "meta": {
+    "site": "zh.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 86,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [
+    "physics",
+    "实验"
+   ],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [
+    "physics",
+    "实验"
+   ],
+   "title_signal": true
   },
   {
    "id": "dbbec9f781a8",
@@ -1059,31 +1033,6 @@
    "title_signal": false
   },
   {
-   "id": "49b2bdfc82ec",
-   "source": "hackaday",
-   "title": "A Private, Self-Hosted 5G Network On Consumer Hardware",
-   "url": "https://hackaday.com/2026/12/19/a-private-self-hosted-5g-network-on-consumer-hardware",
-   "published": "2026-12-19",
-   "summary": "Over the last few decades, cellular networks have allowed a large percentage of humanity to have always-on access to the world’s information. Generally, these networks are built and run by …read more",
-   "meta": {
-    "query": "DIY lab"
-   },
-   "targeted": true,
-   "score": 82,
-   "why": "",
-   "obj_hits": [],
-   "per_hits": [
-    "built",
-    "self"
-   ],
-   "modern_hits": [],
-   "hits": [
-    "built",
-    "self"
-   ],
-   "title_signal": true
-  },
-  {
    "id": "f501286a5c58",
    "source": "hackaday",
    "title": "Building a Self-Contained Paperclip-Weight Flying Robot",
@@ -1159,6 +1108,31 @@
     "esp32"
    ],
    "title_signal": true
+  },
+  {
+   "id": "7dba4d8f7dd2",
+   "source": "hackaday",
+   "title": "Open Source, Modern Vehicle Tracking",
+   "url": "https://hackaday.com/2026/12/26/open-source-modern-vehicle-tracking",
+   "published": "2026-12-26",
+   "summary": "The ESP32 first released around a decade ago, unleashing an avalanche of low-power, wireless-enabled hacks and projects that would have been expensive, complicated, or impractical without such a microcontroller. But, …read more",
+   "meta": {
+    "query": "DIY lab"
+   },
+   "targeted": true,
+   "score": 80,
+   "why": "",
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [
+    "esp32",
+    "open source"
+   ],
+   "hits": [
+    "esp32",
+    "open source"
+   ],
+   "title_signal": false
   },
   {
    "id": "367bdad6b387",
@@ -1658,6 +1632,31 @@
    "title_signal": true
   },
   {
+   "id": "49b2bdfc82ec",
+   "source": "hackaday",
+   "title": "A Private, Self-Hosted 5G Network On Consumer Hardware",
+   "url": "https://hackaday.com/2026/12/19/a-private-self-hosted-5g-network-on-consumer-hardware",
+   "published": "2026-12-19",
+   "summary": "Over the last few decades, cellular networks have allowed a large percentage of humanity to have always-on access to the world’s information. Generally, these networks are built and run by …read more",
+   "meta": {
+    "query": "DIY lab"
+   },
+   "targeted": true,
+   "score": 78,
+   "why": "",
+   "obj_hits": [],
+   "per_hits": [
+    "built",
+    "self"
+   ],
+   "modern_hits": [],
+   "hits": [
+    "built",
+    "self"
+   ],
+   "title_signal": true
+  },
+  {
    "id": "1c4de4fa9ef6",
    "source": "hackaday",
    "title": "Line Follower Uses Reinforcement Learning",
@@ -1746,29 +1745,6 @@
    "modern_hits": [],
    "hits": [
     "build"
-   ],
-   "title_signal": true
-  },
-  {
-   "id": "7c1c543526fe",
-   "source": "hackaday",
-   "title": "Another Split Flap Display You Can Print Yourself",
-   "url": "https://hackaday.com/2026/11/26/another-split-flap-display-you-can-print-yourself",
-   "published": "2026-11-26",
-   "summary": "Split flap displays were once widely popular in everything from airport terminal displays to alarm clocks. Now they’re a little bit out of vogue in the mainstream, but that doesn’t …read more",
-   "meta": {
-    "query": "sensor"
-   },
-   "targeted": true,
-   "score": 78,
-   "why": "",
-   "obj_hits": [],
-   "per_hits": [
-    "self"
-   ],
-   "modern_hits": [],
-   "hits": [
-    "self"
    ],
    "title_signal": true
   },
@@ -2061,30 +2037,6 @@
    "title_signal": false
   },
   {
-   "id": "5147d7c8f6d0",
-   "source": "wikipedia",
-   "title": "罗森汉恩实验",
-   "url": "https://zh.wikipedia.org/wiki/%E7%BD%97%E6%A3%AE%E6%B1%89%E6%81%A9%E5%AE%9E%E9%AA%8C",
-   "published": "",
-   "summary": "罗森汉恩实验（Rosenhan Experiment）是1973年美国心理学家大卫·罗森汉恩关于检验美国精神病患鉴定标准的一项著名实验，并当年发布在《科学》杂志上。这项研究被认为是对精神病患鉴定标准的重要批判。",
-   "meta": {
-    "site": "zh.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 76,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [
-    "实验"
-   ],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [
-    "实验"
-   ],
-   "title_signal": true
-  },
-  {
    "id": "3548437df952",
    "source": "wikipedia",
    "title": "埃弗里-麦克劳德-麦卡蒂实验",
@@ -2179,6 +2131,30 @@
     "biology"
    ],
    "title_signal": false
+  },
+  {
+   "id": "5147d7c8f6d0",
+   "source": "wikipedia",
+   "title": "罗森汉恩实验",
+   "url": "https://zh.wikipedia.org/wiki/%E7%BD%97%E6%A3%AE%E6%B1%89%E6%81%A9%E5%AE%9E%E9%AA%8C",
+   "published": "",
+   "summary": "罗森汉恩实验（Rosenhan Experiment）是1973年美国心理学家大卫·罗森汉恩关于检验美国精神病患鉴定标准的一项著名实验，并当年发布在《科学》杂志上。这项研究被认为是对精神病患鉴定标准的重要批判。",
+   "meta": {
+    "site": "zh.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 76,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [
+    "实验"
+   ],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [
+    "实验"
+   ],
+   "title_signal": true
   },
   {
    "id": "f1e773e2a63e",
@@ -2589,6 +2565,25 @@
    "title_signal": false
   },
   {
+   "id": "93271a7d5e5d",
+   "source": "hackaday",
+   "title": "Investigating the Purpose of Vertical Pupils in Nocturnal Mammals",
+   "url": "https://hackaday.com/2026/12/26/investigating-the-purpose-of-vertical-pupils-in-nocturnal-mammals",
+   "published": "2026-12-26",
+   "summary": "Although the pupil is often glossed over when considering eyes in animal species, it forms a crucial aspect of its functioning. In particular its shape would seem to be an …read more",
+   "meta": {
+    "query": "sensor"
+   },
+   "targeted": true,
+   "score": 74,
+   "why": "",
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
    "id": "c0a01b34f922",
    "source": "hackaday",
    "title": "Experimental Demonstration of Electron–Photon Entanglement",
@@ -2996,25 +2991,6 @@
    "title_signal": false
   },
   {
-   "id": "d81ea643801d",
-   "source": "hackaday",
-   "title": "Diagnosing a Failed LG Fridge Ice Maker",
-   "url": "https://hackaday.com/2026/11/26/diagnosing-a-failed-lg-fridge-ice-maker",
-   "published": "2026-11-26",
-   "summary": "Although a useful feature for people who use ice cubes a lot, an automatic ice cube maker feature in a refrigerator can be a bit of a pain if they …read more",
-   "meta": {
-    "query": "sensor"
-   },
-   "targeted": true,
-   "score": 74,
-   "why": "",
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
    "id": "6b1afe7917e7",
    "source": "hackaday",
    "title": "A Bluetooth Bridge For Google Stadia Controllers",
@@ -3246,11 +3222,11 @@
    "published": "2026-12-25",
    "summary": "",
    "meta": {
-    "points": 10,
-    "comments": 0
+    "points": 62,
+    "comments": 21
    },
    "targeted": false,
-   "score": 66,
+   "score": 68,
    "why": "",
    "obj_hits": [],
    "per_hits": [
@@ -3571,6 +3547,26 @@
    "url": "https://zh.wikipedia.org/wiki/%E7%9B%B8%E5%B0%8D%E5%90%8C%E6%99%82",
    "published": "",
    "summary": "在物理學中，同時性之相對性（relativity of simultaneity）是指超距同時性的概念並不是絕對的。換言之，在空間中不同位置所發生的事件，其同時性取決於觀測者所在的參考系。",
+   "meta": {
+    "site": "zh.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 66,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
+   "id": "f2e60dbc49a7",
+   "source": "wikipedia",
+   "title": "非火箭航天发射",
+   "url": "https://zh.wikipedia.org/wiki/%E9%9D%9E%E7%81%AB%E7%AE%AD%E8%88%AA%E5%A4%A9%E5%8F%91%E5%B0%84",
+   "published": "",
+   "summary": "非火箭航天发射是一种部分或全部的采用火箭发动机外的其他推进方式的航天发射方式。如在火箭橇发射或空中发射中，在通过其他手段获得初始速度或高度后，火箭才被应用。",
    "meta": {
     "site": "zh.wikipedia.org"
    },
