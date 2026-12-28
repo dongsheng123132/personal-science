@@ -1,51 +1,105 @@
 {
- "generated_at": "2026-12-27T01:29:31+00:00",
- "date": "2026-12-27",
- "count": 2,
+ "generated_at": "2026-12-28T02:08:40+00:00",
+ "date": "2026-12-28",
+ "count": 4,
  "items": [
   {
-   "id": "7dba4d8f7dd2",
+   "id": "9ef777eba629",
    "source": "hackaday",
-   "title": "Open Source, Modern Vehicle Tracking",
-   "url": "https://hackaday.com/2026/12/26/open-source-modern-vehicle-tracking",
+   "title": "Almighty Magnet Leads The Field",
+   "url": "https://hackaday.com/2026/12/26/almighty-magnet-leads-the-field",
    "published": "2026-12-26",
-   "summary": "The ESP32 first released around a decade ago, unleashing an avalanche of low-power, wireless-enabled hacks and projects that would have been expensive, complicated, or impractical without such a microcontroller. But, …read more",
+   "summary": "Zenno Astronautics are putting a new spin on satellite attitude control systems with their Almighty Magnet, the latest in their series of orbital superconducting testbeds [via IEEE Spectrum]. We’ve seen …read more",
    "meta": {
-    "query": "DIY lab"
+    "query": "telescope"
    },
    "targeted": true,
-   "score": 80,
+   "score": 94,
    "why": "",
-   "obj_hits": [],
+   "obj_hits": [
+    "spectrum",
+    "magnet"
+   ],
    "per_hits": [],
-   "modern_hits": [
-    "esp32",
-    "open source"
-   ],
+   "modern_hits": [],
    "hits": [
-    "esp32",
-    "open source"
+    "spectrum",
+    "magnet"
    ],
-   "title_signal": false
+   "title_signal": true
   },
   {
-   "id": "93271a7d5e5d",
+   "id": "88ad444731e3",
    "source": "hackaday",
-   "title": "Investigating the Purpose of Vertical Pupils in Nocturnal Mammals",
-   "url": "https://hackaday.com/2026/12/26/investigating-the-purpose-of-vertical-pupils-in-nocturnal-mammals",
-   "published": "2026-12-26",
-   "summary": "Although the pupil is often glossed over when considering eyes in animal species, it forms a crucial aspect of its functioning. In particular its shape would seem to be an …read more",
+   "title": "Hidden in the Noise: DIY Motorcycle IMU Learnings",
+   "url": "https://hackaday.com/2026/12/27/hidden-in-the-noise-diy-motorcycle-imu-learnings",
+   "published": "2026-12-27",
+   "summary": "It’s well known that modern cars and motorcycles incorporate inertial measurement units (IMUs) — these precise near real-time measurements allow the vehicles computer to assist with traction control, braking, power …read more",
    "meta": {
     "query": "sensor"
    },
    "targeted": true,
-   "score": 74,
+   "score": 88,
    "why": "",
-   "obj_hits": [],
+   "obj_hits": [
+    "measurement"
+   ],
+   "per_hits": [
+    "diy"
+   ],
+   "modern_hits": [],
+   "hits": [
+    "measurement",
+    "diy"
+   ],
+   "title_signal": true
+  },
+  {
+   "id": "cf2a2bda4f81",
+   "source": "hackaday",
+   "title": "Watching the Geminids By Radio",
+   "url": "https://hackaday.com/2026/12/27/watching-the-geminids-by-radio",
+   "published": "2026-12-27",
+   "summary": "Radio waves reflect off of a lot of things. Sometimes that’s to our detriment, like trying to get good WiFi coverage in a big house or receive accurate GPS signals …read more",
+   "meta": {
+    "query": "telescope"
+   },
+   "targeted": true,
+   "score": 84,
+   "why": "",
+   "obj_hits": [
+    "radio"
+   ],
    "per_hits": [],
    "modern_hits": [],
-   "hits": [],
-   "title_signal": false
+   "hits": [
+    "radio"
+   ],
+   "title_signal": true
+  },
+  {
+   "id": "efee3d80ae1b",
+   "source": "hn",
+   "title": "Vantage – Open-source homelab monitoring with hardware-shaped dashboards",
+   "url": "https://github.com/levi-xy/vantage",
+   "published": "2026-12-26",
+   "summary": "",
+   "meta": {
+    "points": 3,
+    "comments": 0
+   },
+   "targeted": false,
+   "score": 62,
+   "why": "",
+   "obj_hits": [],
+   "per_hits": [
+    "home"
+   ],
+   "modern_hits": [],
+   "hits": [
+    "home"
+   ],
+   "title_signal": true
   }
  ]
 }

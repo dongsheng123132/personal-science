@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T01:29:31+00:00",
+ "updated_at": "2026-12-28T02:08:40+00:00",
  "count": 150,
  "items": [
   {
@@ -188,6 +188,31 @@
     "传感器"
    ],
    "title_signal": false
+  },
+  {
+   "id": "9ef777eba629",
+   "source": "hackaday",
+   "title": "Almighty Magnet Leads The Field",
+   "url": "https://hackaday.com/2026/12/26/almighty-magnet-leads-the-field",
+   "published": "2026-12-26",
+   "summary": "Zenno Astronautics are putting a new spin on satellite attitude control systems with their Almighty Magnet, the latest in their series of orbital superconducting testbeds [via IEEE Spectrum]. We’ve seen …read more",
+   "meta": {
+    "query": "telescope"
+   },
+   "targeted": true,
+   "score": 94,
+   "why": "",
+   "obj_hits": [
+    "spectrum",
+    "magnet"
+   ],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [
+    "spectrum",
+    "magnet"
+   ],
+   "title_signal": true
   },
   {
    "id": "308731dfa5fb",
@@ -524,28 +549,28 @@
    "title_signal": true
   },
   {
-   "id": "a5c195573cb4",
+   "id": "88ad444731e3",
    "source": "hackaday",
-   "title": "Teardown of a TDS Water Quality Meter",
-   "url": "https://hackaday.com/2026/12/20/teardown-of-a-tds-water-quality-meter",
-   "published": "2026-12-20",
-   "summary": "Recently [electronupdate] came across a delightfully cheap water quality meter on a popular online retailer’s website and figured that it’d make for a nice teardown and analysis video. Total Dissolved …read more",
+   "title": "Hidden in the Noise: DIY Motorcycle IMU Learnings",
+   "url": "https://hackaday.com/2026/12/27/hidden-in-the-noise-diy-motorcycle-imu-learnings",
+   "published": "2026-12-27",
+   "summary": "It’s well known that modern cars and motorcycles incorporate inertial measurement units (IMUs) — these precise near real-time measurements allow the vehicles computer to assist with traction control, braking, power …read more",
    "meta": {
-    "query": "water quality"
+    "query": "sensor"
    },
    "targeted": true,
    "score": 88,
    "why": "",
    "obj_hits": [
-    "water quality"
+    "measurement"
    ],
    "per_hits": [
-    "cheap"
+    "diy"
    ],
    "modern_hits": [],
    "hits": [
-    "water quality",
-    "cheap"
+    "measurement",
+    "diy"
    ],
    "title_signal": true
   },
@@ -686,32 +711,6 @@
    "title_signal": false
   },
   {
-   "id": "3db785c262e7",
-   "source": "wikipedia",
-   "title": "普林斯顿等离子体物理实验室",
-   "url": "https://zh.wikipedia.org/wiki/%E6%99%AE%E6%9E%97%E6%96%AF%E9%A1%BF%E7%AD%89%E7%A6%BB%E5%AD%90%E4%BD%93%E7%89%A9%E7%90%86%E5%AE%9E%E9%AA%8C%E5%AE%A4",
-   "published": "",
-   "summary": "普林斯顿等离子体物理实验室（Princeton Plasma Physics Laboratory，PPPL）是一个研究等离子体物理学与核聚变的美国能源部国家实验室。实验室主要的工作是研究聚变能作为能源的发展和应用。 普林斯顿等离子体物理实验室的建立源于一个控制热核反应的冷战最高机密计划——“马特洪计划（Project Matterhorn）”。1961年，在马特洪计划解密后，此计划相关的实验室被更名为普林斯顿等离子体物理实验室。 普林斯顿等离子体物理实验室实际上位于普林斯顿大学的 Forrestal 校园，与普林斯顿大学主校区有一定距离；但实验室仍然有一个位于普林斯顿的地址。",
-   "meta": {
-    "site": "zh.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 86,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [
-    "physics",
-    "实验"
-   ],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [
-    "physics",
-    "实验"
-   ],
-   "title_signal": true
-  },
-  {
    "id": "dbbec9f781a8",
    "source": "wikipedia",
    "title": "任宁格实验",
@@ -734,6 +733,32 @@
    "hits": [
     "实验",
     "测量"
+   ],
+   "title_signal": true
+  },
+  {
+   "id": "3db785c262e7",
+   "source": "wikipedia",
+   "title": "普林斯顿等离子体物理实验室",
+   "url": "https://zh.wikipedia.org/wiki/%E6%99%AE%E6%9E%97%E6%96%AF%E9%A1%BF%E7%AD%89%E7%A6%BB%E5%AD%90%E4%BD%93%E7%89%A9%E7%90%86%E5%AE%9E%E9%AA%8C%E5%AE%A4",
+   "published": "",
+   "summary": "普林斯顿等离子体物理实验室（Princeton Plasma Physics Laboratory，PPPL）是一个研究等离子体物理学与核聚变的美国能源部国家实验室。实验室主要的工作是研究聚变能作为能源的发展和应用。 普林斯顿等离子体物理实验室的建立源于一个控制热核反应的冷战最高机密计划——“马特洪计划（Project Matterhorn）”。1961年，在马特洪计划解密后，此计划相关的实验室被更名为普林斯顿等离子体物理实验室。 普林斯顿等离子体物理实验室实际上位于普林斯顿大学的 Forrestal 校园，与普林斯顿大学主校区有一定距离；但实验室仍然有一个位于普林斯顿的地址。",
+   "meta": {
+    "site": "zh.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 86,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [
+    "physics",
+    "实验"
+   ],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [
+    "physics",
+    "实验"
    ],
    "title_signal": true
   },
@@ -762,6 +787,29 @@
     "实验"
    ],
    "title_signal": false
+  },
+  {
+   "id": "cf2a2bda4f81",
+   "source": "hackaday",
+   "title": "Watching the Geminids By Radio",
+   "url": "https://hackaday.com/2026/12/27/watching-the-geminids-by-radio",
+   "published": "2026-12-27",
+   "summary": "Radio waves reflect off of a lot of things. Sometimes that’s to our detriment, like trying to get good WiFi coverage in a big house or receive accurate GPS signals …read more",
+   "meta": {
+    "query": "telescope"
+   },
+   "targeted": true,
+   "score": 84,
+   "why": "",
+   "obj_hits": [
+    "radio"
+   ],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [
+    "radio"
+   ],
+   "title_signal": true
   },
   {
    "id": "31960c58aa70",
@@ -808,6 +856,32 @@
     "radio"
    ],
    "title_signal": false
+  },
+  {
+   "id": "a5c195573cb4",
+   "source": "hackaday",
+   "title": "Teardown of a TDS Water Quality Meter",
+   "url": "https://hackaday.com/2026/12/20/teardown-of-a-tds-water-quality-meter",
+   "published": "2026-12-20",
+   "summary": "Recently [electronupdate] came across a delightfully cheap water quality meter on a popular online retailer’s website and figured that it’d make for a nice teardown and analysis video. Total Dissolved …read more",
+   "meta": {
+    "query": "water quality"
+   },
+   "targeted": true,
+   "score": 84,
+   "why": "",
+   "obj_hits": [
+    "water quality"
+   ],
+   "per_hits": [
+    "cheap"
+   ],
+   "modern_hits": [],
+   "hits": [
+    "water quality",
+    "cheap"
+   ],
+   "title_signal": true
   },
   {
    "id": "63f910f637f8",
@@ -1749,12 +1823,12 @@
    "title_signal": true
   },
   {
-   "id": "1128fe5e51b1",
+   "id": "6597a7733b86",
    "source": "wikipedia",
-   "title": "物理学",
-   "url": "https://zh.wikipedia.org/wiki/%E7%89%A9%E7%90%86%E5%AD%A6",
+   "title": "物理哲学",
+   "url": "https://zh.wikipedia.org/wiki/%E7%89%A9%E7%90%86%E5%93%B2%E5%AD%A6",
    "published": "",
-   "summary": "物理學或物理（英語：physics）是研究物質、能量的本質與性質的自然科學。由於物質與能量是所有科學研究的必須涉及的基本要素，所以物理學是自然科學中最基礎的學科之一。物理學是一種實驗科學，物理學者從觀測與分析大自然的各種基於物質與能量的現象來找出其中的模式。這些模式稱為「物理理論」，經得起實驗檢驗的常用物理理論稱為物理定律，直到有一天被證明是有錯誤為止（具可否證性）。物理學是由這些定律精緻地建構而成。物理學是自然科學中最基礎的學科之一。化學、生物學、考古學等等科學學術領域的理論都建構於這些物理定律。 物理學是最古老的學術之一。物理學、化學、生物學等等原本都歸屬於自然哲學的範疇，直到十七世紀至十九世紀期間，才漸漸地從自然哲學中分別成長為獨立的學術領域。物理學與其它很多跨領域研究有相當的交集，如量子化學、生物物理學等等。物理學的疆界並不是固定不變的，物理學裡的創始突破時常可以用來解釋這些跨領域",
+   "summary": "在哲学中，物理哲学是关于当代物理中的概念性与解释性的问题。其中许多问题与理论物理学家的研究领域重叠。物理哲学可大致分为以下三个领域： 对量子力学的解释：主要关于如何形式化地看待量子测量以及该理论对现实的描述。 空间与时间的本质：时空是物质，或仅仅是一种关系？同时性是常规的或者相对的？暂时的不对称性是否可以单纯还原为热力学不对称性？ 理论间的关系：不同物理理论之间的关系，如热力学与统计力学。这领域与科学还原论重叠。",
    "meta": {
     "site": "zh.wikipedia.org"
    },
@@ -1763,12 +1837,12 @@
    "why": "",
    "timeless": true,
    "obj_hits": [
-    "physics"
+    "测量"
    ],
    "per_hits": [],
    "modern_hits": [],
    "hits": [
-    "physics"
+    "测量"
    ],
    "title_signal": false
   },
@@ -2133,6 +2207,30 @@
    "title_signal": false
   },
   {
+   "id": "1128fe5e51b1",
+   "source": "wikipedia",
+   "title": "物理学",
+   "url": "https://zh.wikipedia.org/wiki/%E7%89%A9%E7%90%86%E5%AD%A6",
+   "published": "",
+   "summary": "物理學或物理（英語：physics）是研究物質、能量的本質與性質的自然科學。由於物質與能量是所有科學研究的必須涉及的基本要素，所以物理學是自然科學中最基礎的學科之一。物理學是一種實驗科學，物理學者從觀測與分析大自然的各種基於物質與能量的現象來找出其中的模式。這些模式稱為「物理理論」，經得起實驗檢驗的常用物理理論稱為物理定律，直到有一天被證明是有錯誤為止（具可否證性）。物理學是由這些定律精緻地建構而成。物理學是自然科學中最基礎的學科之一。化學、生物學、考古學等等科學學術領域的理論都建構於這些物理定律。 物理學是最古老的學術之一。物理學、化學、生物學等等原本都歸屬於自然哲學的範疇，直到十七世紀至十九世紀期間，才漸漸地從自然哲學中分別成長為獨立的學術領域。物理學與其它很多跨領域研究有相當的交集，如量子化學、生物物理學等等。物理學的疆界並不是固定不變的，物理學裡的創始突破時常可以用來解釋這些跨領域",
+   "meta": {
+    "site": "zh.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 76,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [
+    "physics"
+   ],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [
+    "physics"
+   ],
+   "title_signal": false
+  },
+  {
    "id": "5147d7c8f6d0",
    "source": "wikipedia",
    "title": "罗森汉恩实验",
@@ -2177,30 +2275,6 @@
    "modern_hits": [],
    "hits": [
     "soil"
-   ],
-   "title_signal": false
-  },
-  {
-   "id": "6597a7733b86",
-   "source": "wikipedia",
-   "title": "物理哲学",
-   "url": "https://zh.wikipedia.org/wiki/%E7%89%A9%E7%90%86%E5%93%B2%E5%AD%A6",
-   "published": "",
-   "summary": "在哲学中，物理哲学是关于当代物理中的概念性与解释性的问题。其中许多问题与理论物理学家的研究领域重叠。物理哲学可大致分为以下三个领域： 对量子力学的解释：主要关于如何形式化地看待量子测量以及该理论对现实的描述。 空间与时间的本质：时空是物质，或仅仅是一种关系？同时性是常规的或者相对的？暂时的不对称性是否可以单纯还原为热力学不对称性？ 理论间的关系：不同物理理论之间的关系，如热力学与统计力学。这领域与科学还原论重叠。",
-   "meta": {
-    "site": "zh.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 76,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [
-    "测量"
-   ],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [
-    "测量"
    ],
    "title_signal": false
   },
@@ -2679,25 +2753,6 @@
    "title_signal": false
   },
   {
-   "id": "9c0b764686eb",
-   "source": "hackaday",
-   "title": "Hackaday Links: December 20, 2026",
-   "url": "https://hackaday.com/2026/12/20/hackaday-links-december-20-2026",
-   "published": "2026-12-20",
-   "summary": "While not a fun way to start off this week’s roundup post, it does seem important enough to lead with the news that Black & Decker has announced a recall …read more",
-   "meta": {
-    "query": "weather station"
-   },
-   "targeted": true,
-   "score": 74,
-   "why": "",
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
    "id": "1735b08f4a68",
    "source": "hackaday",
    "title": "Random Bits From Nuclear Decay Made Publicly Available",
@@ -2953,36 +3008,17 @@
    "title_signal": false
   },
   {
-   "id": "431854a25add",
+   "id": "9c0b764686eb",
    "source": "hackaday",
-   "title": "A Detailed Breakdown of the 2021 Texas Power Crisis",
-   "url": "https://hackaday.com/2026/11/27/a-detailed-breakdown-of-the-2021-texas-power-crisis",
-   "published": "2026-11-27",
-   "summary": "Although the Texas grid operator managed to prevent a full-blown collapse of the electrical grid in February 2021, they only managed to do so after exhausting every measure at their …read more",
+   "title": "Hackaday Links: December 20, 2026",
+   "url": "https://hackaday.com/2026/12/20/hackaday-links-december-20-2026",
+   "published": "2026-12-20",
+   "summary": "While not a fun way to start off this week’s roundup post, it does seem important enough to lead with the news that Black & Decker has announced a recall …read more",
    "meta": {
-    "query": "sensor"
+    "query": "weather station"
    },
    "targeted": true,
-   "score": 74,
-   "why": "",
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
-   "id": "17fdf8d3abb7",
-   "source": "hackaday",
-   "title": "Hackaday Podcast Episode 396: Robot Hands, The Inner Life of Mechanical Watches, and the Truth about 3D Scanning",
-   "url": "https://hackaday.com/2026/11/27/hackaday-podcast-episode-396-robot-hands-the-inner-life-of-mechanical-watches-and-the-truth-about-3d-scanning",
-   "published": "2026-11-27",
-   "summary": "Hackaday Editors Elliot Williams and Al Williams met to review the week in Hackaday. It was a week for hands, in more ways than one, along with a voice assistant …read more",
-   "meta": {
-    "query": "sensor"
-   },
-   "targeted": true,
-   "score": 74,
+   "score": 70,
    "why": "",
    "obj_hits": [],
    "per_hits": [],
@@ -3222,8 +3258,8 @@
    "published": "2026-12-25",
    "summary": "",
    "meta": {
-    "points": 62,
-    "comments": 21
+    "points": 63,
+    "comments": 22
    },
    "targeted": false,
    "score": 68,
@@ -3307,6 +3343,26 @@
    "url": "https://zh.wikipedia.org/wiki/%E5%8F%B2%E8%92%82%E6%96%87%C2%B7%E6%B8%A9%E4%BC%AF%E6%A0%BC",
    "published": "",
    "summary": "史蒂文·温伯格（英語：Steven Weinberg，1933年5月3日—2021年7月23日），生于纽约，美国物理学家，1979年获诺贝尔物理学奖。",
+   "meta": {
+    "site": "zh.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 66,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
+   "id": "cb182d8517f7",
+   "source": "wikipedia",
+   "title": "物理学词汇表",
+   "url": "https://zh.wikipedia.org/wiki/%E7%89%A9%E7%90%86%E5%AD%A6%E8%AF%8D%E6%B1%87%E8%A1%A8",
+   "published": "",
+   "summary": "本物理学词汇表列出了与物理学、其分支学科和相关领域（包括力学、材料科学、核物理学、粒子物理学和热力学）相关的术语和概念的定义。有关科学和技术相关领域的更具包容性的词汇表，请参阅化学词汇表、天文学辞汇、数学领域词汇表和工程学词汇表。 本词汇表按照汉语拼音字母排列。",
    "meta": {
     "site": "zh.wikipedia.org"
    },
@@ -3421,26 +3477,6 @@
    "title_signal": false
   },
   {
-   "id": "bd9abf6eb6a7",
-   "source": "wikipedia",
-   "title": "夢劇院 (美國)",
-   "url": "https://zh.wikipedia.org/wiki/%E5%A4%A2%E5%8A%87%E9%99%A2_(%E7%BE%8E%E5%9C%8B)",
-   "published": "",
-   "summary": "夢劇場（英語：Dream Theater）是美國的前衛金屬樂團，也是當今重金屬音樂界裡最具影響力、最具代表性及開創性的前衛金屬樂團之一。1985年由約翰·柏書西、約翰·邁恩和麥克·波諾在波士頓伯克利音樂學院組成名為至尊王權（英語：Majesty）的前身樂團。三人後來休學，全心發展樂團，最終由麥克·波諾的父親命名夢劇場。儘管隨後出現了陣容變化，但三位創始成員與詹姆斯·拉畢和喬丹·羅德斯一直保持至2010年，直到麥克·波諾離開樂團。2010年10月，樂團開始挑選繼任鼓手的試音活動，麥克·曼基尼於2011年成為新的正式鼓手。2023年10月，樂團宣佈麥克·曼基尼離開樂團，同時原鼓手麥克·波諾迴歸樂團。 樂團以其熟練的樂器演奏技術而廣為人知，也贏得許多音樂雜誌和其他媒體的榮譽排名。吉他手約翰·柏書西參與過G3巡迴演奏會六次，超過其他受邀的樂手。2009年，英國音樂作家喬爾·麥基弗在書中將約翰·柏書",
-   "meta": {
-    "site": "zh.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 66,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
    "id": "93a77b7e3dbd",
    "source": "wikipedia",
    "title": "尚氣與十環傳奇",
@@ -3467,6 +3503,26 @@
    "url": "https://zh.wikipedia.org/wiki/%E9%AD%94%E6%9C%AF%E6%B2%99",
    "published": "",
    "summary": "魔术沙是一种被疏水材料包裹的沙制玩具。这种疏水材料使用了三甲基硅醇这种有机化合物。 最早的防水沙在1915年的《The Boy Mechanic Book 2》一书中记载。这个防水沙由东印度魔术师发明，它由混合加热的沙子和熔化的蜡得到，所用的蜡在水中可以疏水。",
+   "meta": {
+    "site": "zh.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 66,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
+   "id": "70780f97963a",
+   "source": "wikipedia",
+   "title": "黛米·摩尔",
+   "url": "https://zh.wikipedia.org/wiki/%E9%BB%9B%E7%B1%B3%C2%B7%E6%91%A9%E5%B0%94",
+   "published": "",
+   "summary": "黛米·吉恩·摩尔（Demi Gene Moore，1962年11月11日—），前姓蓋尼斯（Guynes），美国女演员。 黛米·摩尔在20世纪80年代初于好莱坞声名鹊起，1995年，她成为世界上收入最高的女演员。她被公认为好莱坞女性同工同酬的先驱。获得的重要荣誉包括金球奖和美国演员工会奖，并获得奥斯卡金像奖、英国电影学院奖和艾美奖提名。",
    "meta": {
     "site": "zh.wikipedia.org"
    },
@@ -3521,52 +3577,12 @@
    "title_signal": false
   },
   {
-   "id": "69a6074eaaf3",
-   "source": "wikipedia",
-   "title": "生死搏击",
-   "url": "https://zh.wikipedia.org/wiki/%E7%94%9F%E6%AD%BB%E6%90%8F%E5%87%BB",
-   "published": "",
-   "summary": "《生死搏击》（英語：Striking Vipers）是英国独立单元剧《黑镜》第5季第1集，由查理·布鲁克编剧，欧文·哈里斯执导。影片随第5季其他两集于2019年6月5日上线Netflix。 该集讲述好朋友丹尼·帕克（安东尼·麦凯 饰）和卡尔·霍顿在在虚拟现实格斗游戏中相迎，在线上发生性关系，影响丹尼在现实生活中与妻子泰奥（妮可·贝哈里 饰）的婚姻关系。本集角色均由黑人演员扮演，在巴西取景。剧情原型是两位不知道彼此身份的同事在虚拟现实艳遇。 剧评人认为该集的主题是性与性别的流动性、婚外情、爱情与友情，部分人怀疑丹尼和卡尔是不是同性恋，他们的关系算不算艳遇。至于影片是否利用有趣的手法探讨这些主题，剧评人的看法不一，部分人认为该集类似于第3季的《圣朱尼佩洛》，那一集也讲一对酷儿在虚拟世界的恋爱。演员及导演大体上受到称赞，但部分影评人认为影片缺乏角色塑造。",
-   "meta": {
-    "site": "zh.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 66,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
    "id": "0e24266f1272",
    "source": "wikipedia",
    "title": "相對同時",
    "url": "https://zh.wikipedia.org/wiki/%E7%9B%B8%E5%B0%8D%E5%90%8C%E6%99%82",
    "published": "",
    "summary": "在物理學中，同時性之相對性（relativity of simultaneity）是指超距同時性的概念並不是絕對的。換言之，在空間中不同位置所發生的事件，其同時性取決於觀測者所在的參考系。",
-   "meta": {
-    "site": "zh.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 66,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
-   "id": "f2e60dbc49a7",
-   "source": "wikipedia",
-   "title": "非火箭航天发射",
-   "url": "https://zh.wikipedia.org/wiki/%E9%9D%9E%E7%81%AB%E7%AE%AD%E8%88%AA%E5%A4%A9%E5%8F%91%E5%B0%84",
-   "published": "",
-   "summary": "非火箭航天发射是一种部分或全部的采用火箭发动机外的其他推进方式的航天发射方式。如在火箭橇发射或空中发射中，在通过其他手段获得初始速度或高度后，火箭才被应用。",
    "meta": {
     "site": "zh.wikipedia.org"
    },
