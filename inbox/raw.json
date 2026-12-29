@@ -1,105 +1,100 @@
 {
- "generated_at": "2026-12-28T02:08:40+00:00",
- "date": "2026-12-28",
+ "generated_at": "2026-12-29T04:13:22+00:00",
+ "date": "2026-12-29",
  "count": 4,
  "items": [
   {
-   "id": "9ef777eba629",
+   "id": "8933437361e2",
    "source": "hackaday",
-   "title": "Almighty Magnet Leads The Field",
-   "url": "https://hackaday.com/2026/12/26/almighty-magnet-leads-the-field",
-   "published": "2026-12-26",
-   "summary": "Zenno Astronautics are putting a new spin on satellite attitude control systems with their Almighty Magnet, the latest in their series of orbital superconducting testbeds [via IEEE Spectrum]. We’ve seen …read more",
-   "meta": {
-    "query": "telescope"
-   },
-   "targeted": true,
-   "score": 94,
-   "why": "",
-   "obj_hits": [
-    "spectrum",
-    "magnet"
-   ],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [
-    "spectrum",
-    "magnet"
-   ],
-   "title_signal": true
-  },
-  {
-   "id": "88ad444731e3",
-   "source": "hackaday",
-   "title": "Hidden in the Noise: DIY Motorcycle IMU Learnings",
-   "url": "https://hackaday.com/2026/12/27/hidden-in-the-noise-diy-motorcycle-imu-learnings",
-   "published": "2026-12-27",
-   "summary": "It’s well known that modern cars and motorcycles incorporate inertial measurement units (IMUs) — these precise near real-time measurements allow the vehicles computer to assist with traction control, braking, power …read more",
+   "title": "Measuring 20-Nanometer Displacements with an Opto-Interrupter",
+   "url": "https://hackaday.com/2026/12/28/measuring-20-nanometer-displacements-with-an-opto-interrupter",
+   "published": "2026-12-28",
+   "summary": "The hardest part of making a highly precise displacement sensor isn’t getting the raw precision – a sensitive ADC makes that easy – but eliminating enough error to make that …read more",
    "meta": {
     "query": "sensor"
    },
    "targeted": true,
-   "score": 88,
+   "score": 87,
    "why": "",
    "obj_hits": [
-    "measurement"
+    "sensor"
    ],
-   "per_hits": [
-    "diy"
+   "per_hits": [],
+   "modern_hits": [
+    "sensor"
    ],
-   "modern_hits": [],
    "hits": [
-    "measurement",
-    "diy"
+    "sensor",
+    "sensor"
    ],
-   "title_signal": true
+   "title_signal": false
   },
   {
-   "id": "cf2a2bda4f81",
-   "source": "hackaday",
-   "title": "Watching the Geminids By Radio",
-   "url": "https://hackaday.com/2026/12/27/watching-the-geminids-by-radio",
-   "published": "2026-12-27",
-   "summary": "Radio waves reflect off of a lot of things. Sometimes that’s to our detriment, like trying to get good WiFi coverage in a big house or receive accurate GPS signals …read more",
+   "id": "1620e8759dfa",
+   "source": "wikipedia",
+   "title": "光子",
+   "url": "https://zh.wikipedia.org/wiki/%E5%85%89%E5%AD%90",
+   "published": "",
+   "summary": "光子（英語：Photon）是一種基本粒子，是電磁輻射（如光、無線電波）的量子，在量子場論裏是負責傳遞電磁力的載力子。這種作用力的效應在微觀或宏觀層次都可很輕易觀察到，因為光子的靜止質量為零，它在真空中的传播速度是光速。如同其它微觀粒子，光子具有波粒二象性，能夠同時展現出波動性與粒子性；如在雙縫實驗裡展示出波動性，在光電效應實驗裏展示出粒子性。 阿尔伯特·爱因斯坦在1905年至1917年间發展出光子的現代概念，這是為了解釋一些與光的古典波動模型不相符合的實驗結果。当时被普遍接受的经典电磁理论，尽管能夠論述關於光是电磁波的概念，但是无法正確解释黑體輻射與光电效应等实验现象。半古典理論在麦克斯韦方程组的框架下将物质吸收光和发射光所涉及的能量量子化，而行進的光波仍採古典方法處理；如此可對黑體輻射的實驗結果做出合理解釋。爱因斯坦的主張與普朗克的半古典理論明顯不同，他提出光本身就是量子化的概念，當時愛",
    "meta": {
-    "query": "telescope"
+    "site": "zh.wikipedia.org"
    },
    "targeted": true,
-   "score": 84,
+   "score": 76,
    "why": "",
+   "timeless": true,
    "obj_hits": [
-    "radio"
+    "实验"
    ],
    "per_hits": [],
    "modern_hits": [],
    "hits": [
-    "radio"
+    "实验"
    ],
-   "title_signal": true
+   "title_signal": false
   },
   {
-   "id": "efee3d80ae1b",
-   "source": "hn",
-   "title": "Vantage – Open-source homelab monitoring with hardware-shaped dashboards",
-   "url": "https://github.com/levi-xy/vantage",
-   "published": "2026-12-26",
-   "summary": "",
+   "id": "66924267f77c",
+   "source": "hackaday",
+   "title": "The Cube Collective Is Listening",
+   "url": "https://hackaday.com/2026/12/28/the-cube-collective-is-listening",
+   "published": "2026-12-28",
+   "summary": "A cube with a complex, glowing surface, sits in the corner of the room. Listening, thinking, patiently analysing. It powers up its mmWave radar, detects a human – and turns …read more",
    "meta": {
-    "points": 3,
+    "query": "sensor"
+   },
+   "targeted": true,
+   "score": 74,
+   "why": "",
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
+   "id": "e5edf3d9d8eb",
+   "source": "hn",
+   "title": "Ask HN: What do you think could trigger the first AI Chernobyl?",
+   "url": "https://news.ycombinator.com/item?id=51085803",
+   "published": "2026-12-28",
+   "summary": "Anthropic recently described \"humans as a thin layer supervising thousands of AI agents.\" which got me thinking.. Let's run a thought experiment. What could cause the first AI chernobyl? A few scenarios I can think of: - Goal gone wrong: AI is asked to maximise something but this time unlike the Hugging-Face incident, AI agents get better at hiding and just start spreading.. - Self-preservation: I",
+   "meta": {
+    "points": 4,
     "comments": 0
    },
    "targeted": false,
-   "score": 62,
+   "score": 47,
    "why": "",
    "obj_hits": [],
    "per_hits": [
-    "home"
+    "self"
    ],
    "modern_hits": [],
    "hits": [
-    "home"
+    "self"
    ],
-   "title_signal": true
+   "title_signal": false
   }
  ]
 }
