@@ -71,6 +71,9 @@ MODERN_TOOLS = [
 # ---------------------------------------------------------------- 工具
 
 
+FETCH_STATS = {"ok": 0, "err": 0}
+
+
 def log(msg):
     print(msg, file=sys.stderr)
 
@@ -81,10 +84,12 @@ def fetch(url, headers=None, timeout=25, retries=2):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA, **(headers or {})})
             with urllib.request.urlopen(req, timeout=timeout) as resp:
+                FETCH_STATS["ok"] += 1
                 return resp.read().decode("utf-8", "replace")
         except Exception as exc:  # noqa: BLE001
             last = exc
             time.sleep(1.2 * (i + 1))
+    FETCH_STATS["err"] += 1
     log(f"  ! 取不到 {url[:90]} ({type(last).__name__}: {last})")
     return None
 
@@ -591,6 +596,9 @@ def main():
         "arxiv": collect_arxiv,
     }
 
+    FETCH_STATS["ok"] = 0
+    FETCH_STATS["err"] = 0
+
     raw_items = []
     enabled_sources = 0
     failed_sources = 0
@@ -609,8 +617,14 @@ def main():
         log(f"  {len(got)} 条")
         raw_items.extend(got)
 
-    if enabled_sources > 0 and failed_sources == enabled_sources:
-        log(f"! 全部 {enabled_sources} 个启用来源均失败，保留上次有效产物并中止写入")
+    all_sources_threw = enabled_sources > 0 and failed_sources == enabled_sources
+    all_fetches_failed = not raw_items and FETCH_STATS["err"] > 0 and FETCH_STATS["ok"] == 0
+    if all_sources_threw or all_fetches_failed:
+        log(
+            f"! 采集全部失败（异常源 {failed_sources}/{enabled_sources}，"
+            f"网络请求成功 {FETCH_STATS['ok']} / 失败 {FETCH_STATS['err']}），"
+            "保留上次有效产物并中止写入"
+        )
         sys.exit(1)
 
     # 去重：URL id + 标题指纹。注意这里**不排除"见过"的**——
@@ -652,11 +666,15 @@ def main():
     for item in kept:
         item["why"] = ((llm_reason(item) if not args.no_llm else None) or heuristic_why(item))
 
-    if kept or not (FEED_DIR / "latest.json").exists():
+    has_existing_feed = any(
+        p.exists()
+        for p in (FEED_DIR / "latest.json", FEED_DIR / "latest.js", INBOX_DIR / "prefilter.md")
+    )
+    if kept or not has_existing_feed:
         write_feed(kept)
         write_prefilter(kept)
     else:
-        log("· 本轮粗筛入选 0 条，保留上次有效 feed/latest.json 与 inbox/prefilter.md")
+        log("· 本轮粗筛入选 0 条，保留上次有效 feed/latest.* 与 inbox/prefilter.md")
 
     today = NOW.strftime("%Y-%m-%d")
     for item in wide:
