@@ -209,6 +209,8 @@ hr {border:0;border-top:1px solid var(--line);margin:32px 0}
 /* Curated collections (/best/), GEO summary, parameter pills & FAQ */
 .param-pills {display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 4px}
 .param-pills span {display:inline-flex;align-items:center;font-size:12px;line-height:1.4;padding:4px 10px;border-radius:999px;background:var(--raised);border:1px solid var(--line);color:var(--body)}
+.param-pills span.pill-warn {background:var(--red-bg);border-color:var(--red);color:var(--red)}
+.card-restricted {border-style:dashed;opacity:.92}
 .geo-summary {margin:18px 0 26px;padding:18px 22px;border-radius:var(--radius);background:var(--panel);border:1px solid var(--border);border-left:3px solid var(--accent);box-shadow:var(--shadow-sm)}
 .geo-summary p {margin:0;color:var(--ink);font-size:15.5px;line-height:1.78}
 .best-chips {display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}

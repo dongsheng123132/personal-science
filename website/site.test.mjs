@@ -83,11 +83,11 @@ test('the catalog and detail pages agree about locked steps', () => {
   }
 });
 
-test('curated /best/ guides, multilingual sitemap hreflang, rss, manifest and HowTo/FAQ schemas are built', () => {
+test('curated /best/ guides, multilingual sitemap hreflang, rss, manifest and safe HowTo/FAQ schemas are built', () => {
   const sitemap = read('sitemap.xml');
   assert.match(sitemap, /xmlns:xhtml="http:\/\/www\.w3\.org\/1999\/xhtml"/);
-  assert.match(sitemap, /<xhtml:link rel="alternate" hreflang="zh-CN" href="https:\/\/ps\.u-claw\.org\.cn\/best\/zero-cost-experiments\/"\/>/);
-  assert.match(sitemap, /<xhtml:link rel="alternate" hreflang="en" href="https:\/\/ps\.u-claw\.org\.cn\/en\/best\/zero-cost-experiments\/"\/>/);
+  assert.match(sitemap, /<xhtml:link rel="alternate" hreflang="zh-CN" href="https:\/\/[^"]+\/best\/zero-cost-experiments\/"\/>/);
+  assert.match(sitemap, /<xhtml:link rel="alternate" hreflang="en" href="https:\/\/[^"]+\/en\/best\/zero-cost-experiments\/"\/>/);
   assert.match(sitemap, /<priority>1\.0<\/priority>/);
 
   const guide = read('best/zero-cost-experiments/index.html');
@@ -95,14 +95,29 @@ test('curated /best/ guides, multilingual sitemap hreflang, rss, manifest and Ho
   assert.match(guide, /"@type":"FAQPage"/);
   assert.match(guide, /"@type":"BreadcrumbList"/);
   assert.match(guide, /class="geo-summary"/);
+  assert.match(guide, /已锁定或高风险方案（仅原理阅读，请勿照做）/);
 
-  const exp = read('experiments/newton-prism/index.html');
-  assert.match(exp, /"@type":"HowTo"/);
-  assert.match(exp, /"@type":"BreadcrumbList"/);
-  assert.match(exp, /class="param-pills"/);
+  // 30 分钟合集不再误收录 1 小时的盲测可乐
+  const quick = read('best/under-30-minutes/index.html');
+  assert.doesNotMatch(quick, /\/experiments\/blind-cola\//);
+
+  // 未锁定低/中风险实验输出 HowTo；已锁定实验严禁输出 HowTo
+  const unlockedExp = read('experiments/newton-prism/index.html');
+  assert.match(unlockedExp, /"@type":"HowTo"/);
+  assert.match(unlockedExp, /"@type":"BreadcrumbList"/);
+  assert.match(unlockedExp, /class="param-pills"/);
+
+  const lockedExp = read('experiments/microwave-speed-of-light/index.html');
+  assert.match(lockedExp, /class="lockbox"/);
+  assert.doesNotMatch(lockedExp, /"@type":"HowTo"/);
+
+  // 英文实验页支持 ?q= 初始查询参数
+  const enExp = read('en/experiments/index.html');
+  assert.match(enExp, /URLSearchParams\(location\.search\)\.get\('q'\)/);
 
   const rss = read('rss.xml');
   assert.match(rss, /<rss version="2\.0"/);
+  assert.match(rss, /<pubDate>[^<]+GMT<\/pubDate>/);
   assert.match(rss, /\/experiments\/newton-prism\//);
   assert.match(rss, /\/best\/zero-cost-experiments\//);
 

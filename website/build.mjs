@@ -49,7 +49,7 @@ function ldFor(url,title,body,lang,opts={}){
  const pageNode={"@type":"WebPage","@id":canon+'#page',"url":canon,"name":title,"inLanguage":en?'en':'zh-CN',"isPartOf":{"@id":site['@id']},"author":{"@id":person['@id']},"dateModified":SITE_UPDATED,"description":desc};
  const graph=[site,org,person,pageNode];
  if(url===''||url==='en/'){
-  graph.push({"@type":"CollectionPage","@id":canon+'#collection',"url":canon,"name":title,"description":desc,"inLanguage":en?'en':'zh-CN',"numberOfItems":files.length});
+  graph.push({"@type":"CollectionPage","@id":canon+'#collection',"url":canon,"name":title,"description":desc,"inLanguage":en?'en':'zh-CN'});
  }
  if(Array.isArray(opts.extraLd)) graph.push(...opts.extraLd);
  return {"@context":"https://schema.org","@graph":graph};
@@ -114,7 +114,10 @@ const candCount=md=>{const m=md.match(/筛出\s*\**\s*(\d+)\s*条/);return m?+m[
 const reviewByTarget=new Map(reviews.filter(r=>r.target).map(r=>[r.target,r]));
 const signoffs=(readJSON('maintenance/signoffs.json')||{}).signoffs||{};
 const critOf=r=>((r&&r.risk&&r.risk.findings)||[]).filter(f=>f.severity==='critical').length;
-const plans=plansFor({entries, reviews:reviewByTarget, signoffs, critical:critOf});
+const plans=plansFor({entries, reviews:reviewByTarget, signoffs, critical:critOf}).map(p=>{
+ const rv=reviewByTarget.get('experiments/'+p.file);
+ return {...p, highRisk:rv?.risk?.level==='high'};
+});
 const catalog={plans, esc, latest:candArch[0]};
 page('','个人科学 · 发现实验',picker(catalog,true));
 page('experiments/','实验清单',picker(catalog,false));
@@ -166,15 +169,24 @@ for(const e of plans){
  const intro=`<div class="paper-head"><div>${locked?'<strong class="no">步骤已锁定</strong>':''}${e.pick?`<p>${esc(e.name)}</p>`:''}${heading}${pills}</div>${saveButton(e,esc)}</div>`;
  const warning=`<div class="notice riskbanner risk-${esc(rv?.risk?.level||'medium')}">${rbanner}<div>这是实验方案，尚不代表经过实测验证。请先阅读安全说明；保留原始数据，AI 的分析也需要核对。</div></div>`;
  const supplies=(e.gear||'').split(/[、,，+＋]/).map(s=>s.trim()).filter(Boolean).slice(0,8);
- const expDesc=`${e.title}：${(e.why||e.intro||'一个人在家就能做的科学实验').slice(0,95)}（约 ${e.time}，预算 ${e.cost}）。`;
+ const restricted=locked||rv?.risk?.level==='high';
+ const expDesc=restricted
+  ?`${e.title}：${(e.why||e.intro||'居家科学实验方案').slice(0,80)}（${locked?'步骤已锁定，待修复后解锁':'高风险方案，请先看安全评审'}）。`
+  :`${e.title}：${(e.why||e.intro||'一个人在家就能做的科学实验').slice(0,95)}（约 ${e.time}，预算 ${e.cost}）。`;
  const expLd=[
   {"@type":"BreadcrumbList","itemListElement":[
    {"@type":"ListItem","position":1,"name":"首页","item":`${ZH_ORIGIN}/`},
    {"@type":"ListItem","position":2,"name":"实验清单","item":`${ZH_ORIGIN}/experiments/`},
    {"@type":"ListItem","position":3,"name":e.title,"item":`${ZH_ORIGIN}/experiments/${e.slug}/`}
-  ]},
-  {"@type":"HowTo","name":e.title,"description":expDesc,"inLanguage":"zh-CN","supply":supplies.map(name=>({"@type":"HowToSupply","name":name})),"estimatedCost":{"@type":"MonetaryAmount","currency":"CNY","value":e.cost}}
+  ]}
  ];
+ if(!restricted){
+  const costNums=[...String(e.cost||'').matchAll(/\d+(?:\.\d+)?/g)].map(m=>Number(m[0]));
+  const howTo={"@type":"HowTo","name":e.title,"description":expDesc,"inLanguage":"zh-CN","supply":supplies.map(name=>({"@type":"HowToSupply","name":name}))};
+  if(costNums.length===1) howTo.estimatedCost={"@type":"MonetaryAmount","currency":"CNY","value":costNums[0]};
+  else if(costNums.length>=2) howTo.estimatedCost={"@type":"MonetaryAmount","currency":"CNY","minValue":costNums[0],"maxValue":costNums[1]};
+  expLd.push(howTo);
+ }
  page(`experiments/${e.slug}/`,e.title,`<div class="breadcrumbs"><a href="/">首页</a> / <a href="/experiments/">实验清单</a> / <span>${esc(e.title)}</span></div>${intro}${warning}${signBadge}<article>${body.slice(heading.length)}</article><div class="actions"><a class="button" href="${reportUrl}">我做了，回传结果 →</a><a class="secondary" href="${repo}/edit/main/experiments/${e.file}">改进这份方案 ↗</a></div>`,'zh',{description:expDesc,extraLd:expLd});
 }
 for(const [src,slug] of Object.entries(docs)){if(src==='README.md')continue;if(!fs.existsSync(path.join(root,src)))continue;page(slug+'/',{'manifesto':'我们的宣言','charter':'项目章程','contribute':'参与贡献','results':'实验记录','candidates':'每日发现','rules':'挑选规则'}[slug],`<div class="eyebrow">PERSONAL SCIENCE</div>${slug==='candidates'?'<div class="notice">AI 筛选的候选，仅供发现灵感；不是已经核实的实验方案。下面是最近一次筛选的清单，历史清单见 <a href="/daily/">每日候选</a>。</div>':''}<article>${markdown(slug==='candidates' && discovery && candArch[0]===discovery?discovery.text:read(src),src)}</article>`);}
@@ -284,7 +296,7 @@ function walkHtml(dir, base='') {
 }
 // --- English section (/en/) ---
 page('en/','Personal Science — one person = one lab',`<section class="hero"><div class="eyebrow">PERSONAL SCIENCE / SCIENCE EQUITY</div><h1>Don't just ask why.<br>Try it yourself.</h1><p>Can you actually tell Coke from Pepsi? Can a strand of hair split light into stripes?<br>Ask questions with everyday tools, and let AI help you design, record and analyze.</p><div class="actions"><a class="button" href="/en/experiments/">Find an experiment →</a><a class="secondary" href="/en/best/">Curated guides</a><a class="secondary" href="/en/contribute/">Contribute your curiosity</a></div><div class="stats"><span><b>${entries.length}</b> experiment plans</span><span>No gatekeeping, curiosity first</span><span>Phone · AI · ESP32</span></div></section><div class="notice">Experiment detail pages are currently written in Chinese. Translations are very welcome — one page = one PR.</div><article>${markdown(read('README.en.md'),'README.en.md','en')}</article>`,'en');
-page('en/experiments/','Experiments',`<div class="eyebrow">EXPLORE</div><h1>What do you want to verify today?</h1><p class="lead">${entries.length} plans, starting from what you already have. Budget and time are estimates — read the materials, method and safety sections before you start.</p><label class="search">Search experiments <input id="search" type="search" placeholder="Try: phone, light, battery, plant…"></label><h2>All experiments</h2><ul class="grid" id="cards">${entries.map(e=>'<li>'+card(e)+'</li>').join('')}</ul><p id="empty" hidden>No matching experiment. Try another word, or propose a new idea on GitHub.</p><script>document.querySelector('#search').oninput=e=>{let count=0;document.querySelectorAll('#cards .card').forEach(c=>{c.parentElement.hidden=!c.textContent.toLowerCase().includes(e.target.value.toLowerCase());if(!c.parentElement.hidden)count++});document.querySelector('#empty').hidden=count>0}</script><div class="notice">Cards above link to the Chinese experiment pages; English translations of detail pages are not available yet.</div>`,'en');
+page('en/experiments/','Experiments',`<div class="eyebrow">EXPLORE</div><h1>What do you want to verify today?</h1><p class="lead">${entries.length} plans, starting from what you already have. Budget and time are estimates — read the materials, method and safety sections before you start.</p><label class="search">Search experiments <input id="search" type="search" placeholder="Try: phone, light, battery, plant…"></label><h2>All experiments</h2><ul class="grid" id="cards">${entries.map(e=>'<li>'+card(e)+'</li>').join('')}</ul><p id="empty" hidden>No matching experiment. Try another word, or propose a new idea on GitHub.</p><script>(()=>{const inp=document.querySelector('#search');const filter=()=>{let count=0;const q=inp.value.trim().toLowerCase();document.querySelectorAll('#cards .card').forEach(c=>{c.parentElement.hidden=!c.textContent.toLowerCase().includes(q);if(!c.parentElement.hidden)count++});document.querySelector('#empty').hidden=count>0};inp.oninput=filter;const q=new URLSearchParams(location.search).get('q');if(q){inp.value=q;filter()}})()</script><div class="notice">Cards above link to the Chinese experiment pages; English translations of detail pages are not available yet.</div>`,'en');
 for(const [src,slug] of Object.entries(enDocs)){if(src==='README.en.md')continue;if(!fs.existsSync(path.join(root,src)))continue;page(slug+'/',{'en/manifesto':'Manifesto','en/charter':'Charter','en/contribute':'Contribute'}[slug],`<div class="eyebrow">PERSONAL SCIENCE</div><article>${markdown(read(src),src,'en')}</article>`,'en');}
 
 // --- 长尾场景合集页（/best/ & /en/best/）---
@@ -303,9 +315,10 @@ fs.writeFileSync(path.join(out,'manifest.webmanifest'), JSON.stringify({
 }, null, 2) + '\n');
 
 const xmlEsc = s => String(s||'').replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const toRfc2822 = d => new Date((/^\d{4}-\d{2}-\d{2}$/.test(String(d||'')) ? d : today) + 'T00:00:00Z').toUTCString();
 const rssItems = [
   ...collectionList.map(c => ({ title: `[场景合集] ${c.zhTitle}`, link: c.zhUrl, desc: c.zhDesc, date: today })),
-  ...entries.map(e => ({ title: e.title, link: `${ORIGIN}/experiments/${e.slug}/`, desc: `${e.intro}（约 ${e.time} · ${e.cost}）`, date: today })),
+  ...entries.map(e => ({ title: e.title, link: `${ORIGIN}/experiments/${e.slug}/`, desc: `${e.intro}（约 ${e.time} · ${e.cost}）`, date: reviewByTarget.get('experiments/'+e.file)?.date || today })),
   ...allDates.slice(0,5).map(d => ({ title: `每日科学候选 · ${d}`, link: `${ORIGIN}/daily/${d}/`, desc: `${d} 的个人科学采集与 AI 筛选记录`, date: d })),
 ];
 fs.writeFileSync(path.join(out,'rss.xml'),
@@ -315,12 +328,13 @@ fs.writeFileSync(path.join(out,'rss.xml'),
   `  <description>一个人在家就能动手的科学实验清单与每日采集发现。</description>\n` +
   `  <language>zh-CN</language>\n` +
   `  <atom:link href="${ORIGIN}/rss.xml" rel="self" type="application/rss+xml"/>\n` +
-  rssItems.map(it => `  <item>\n    <title>${xmlEsc(it.title)}</title>\n    <link>${xmlEsc(it.link)}</link>\n    <guid>${xmlEsc(it.link)}</guid>\n    <description>${xmlEsc(it.desc)}</description>\n  </item>`).join('\n') +
+  rssItems.map(it => `  <item>\n    <title>${xmlEsc(it.title)}</title>\n    <link>${xmlEsc(it.link)}</link>\n    <guid isPermaLink="true">${xmlEsc(it.link)}</guid>\n    <pubDate>${toRfc2822(it.date)}</pubDate>\n    <description>${xmlEsc(it.desc)}</description>\n  </item>`).join('\n') +
   `\n</channel>\n</rss>\n`
 );
 
 const pages = walkHtml(out).sort();
-const urls = pages.map(p => `${ORIGIN}/${p ? p + '/' : ''}`);
+const urlOf = p => `${(p === 'en' || p.startsWith('en/')) ? EN_ORIGIN : ZH_ORIGIN}/${p ? p + '/' : ''}`;
+const urls = pages.map(urlOf);
 function priorityOf(p) {
   if (p === '' || p === 'en') return '1.0';
   if (p === 'experiments' || p === 'en/experiments' || p === 'best' || p === 'en/best' || p.startsWith('best/') || p.startsWith('en/best/')) return '0.9';
@@ -332,7 +346,7 @@ fs.writeFileSync(path.join(out,'sitemap.xml'),
   '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"\n        xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' +
   pages.map(p => {
     const relUrl = p ? p + '/' : '';
-    const loc = `${ORIGIN}/${relUrl}`;
+    const loc = urlOf(p);
     const alt = pageAlternates.get(relUrl);
     const xhtml = alt
       ? `\n    <xhtml:link rel="alternate" hreflang="zh-CN" href="${alt.zh}"/>\n    <xhtml:link rel="alternate" hreflang="en" href="${alt.en}"/>\n    <xhtml:link rel="alternate" hreflang="x-default" href="${alt.zh}"/>`
