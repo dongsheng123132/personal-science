@@ -696,11 +696,8 @@ def main():
         pr_url = out2.strip()
         log("该分支已有 PR，复用：%s" % pr_url)
     log("PR: " + pr_url)
-    write_review(slug, draft, sources, curation, risk,
-                 "published" if auto_merge else "held", pr_url,
-                 screen=screen, blocked=blocked)
 
-    # 留痕（单独一个提交推到同一分支）
+    # 留痕（单独一个提交推到同一分支）；审计推送失败时阻断自动合并
     if not AUDIT_PATH.exists():
         AUDIT_PATH.write_text("# 自动转正审计日志\n\n"
                               "| 日期 | 标题 | slug | 策展分 | 风险 | PR |\n"
@@ -711,23 +708,36 @@ def main():
             risk.get("risk_level"), pr_url))
     run(["git", "add", "--", "maintenance/audit-log.md"])
     run(["git", "commit", "-m", "audit: 记录自动转正 " + slug])
-    run(["git", "push"], check=False)
+    rc_push, out_push = run(["git", "push"], check=False)
+    audit_push_failed = rc_push != 0
+    if audit_push_failed:
+        log("! 审计提交推送失败，阻断自动合并：%s" % out_push[-500:])
+        auto_merge = False
 
-    decision = {"slug": slug, "pr": pr_url, "auto_merge": bool(auto_merge),
-                "risk_level": risk.get("risk_level"), "verdict": risk.get("verdict"),
-                "hard_block": blocked, "date": TODAY, "model_screen": os.environ.get("PS_SCREEN_MODEL"),
-                "model_final": os.environ.get("PS_RISK_MODEL")}
-    pathlib.Path("/tmp/promote-decision.json").write_text(
-        json.dumps(decision, ensure_ascii=False, indent=1), "utf-8")
+    merged = False
     if auto_merge and not args.no_merge:
         merged = wait_and_merge(pr_url)
         if merged:
             state["publishes"].append({"date": TODAY, "slug": slug, "pr": pr_url})
             save_state(state)
     else:
-        log("不自动合并（verdict=%s, risk=%s），PR 保留给人工" % (
-            risk.get("verdict"), risk.get("risk_level")))
-    return 0
+        log("不自动合并（verdict=%s, risk=%s, audit_push_failed=%s），PR 保留给人工" % (
+            risk.get("verdict"), risk.get("risk_level"), audit_push_failed))
+
+    final_status = "published" if merged else "held"
+    write_review(slug, draft, sources, curation, risk,
+                 final_status, pr_url,
+                 screen=screen, blocked=blocked)
+
+    decision = {"slug": slug, "pr": pr_url, "auto_merge": bool(auto_merge),
+                "merged": bool(merged), "status": final_status,
+                "audit_push_failed": audit_push_failed,
+                "risk_level": risk.get("risk_level"), "verdict": risk.get("verdict"),
+                "hard_block": blocked, "date": TODAY, "model_screen": os.environ.get("PS_SCREEN_MODEL"),
+                "model_final": os.environ.get("PS_RISK_MODEL")}
+    pathlib.Path("/tmp/promote-decision.json").write_text(
+        json.dumps(decision, ensure_ascii=False, indent=1), "utf-8")
+    return 1 if audit_push_failed else 0
 
 
 def build_pr_body(draft, sources, curation, risk, auto_merge):
