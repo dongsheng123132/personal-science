@@ -82,3 +82,56 @@ test('the catalog and detail pages agree about locked steps', () => {
     assert.ok(detail.includes('class="notice riskbanner '),slug);
   }
 });
+
+test('curated /best/ guides, multilingual sitemap hreflang, rss, manifest and safe HowTo/FAQ schemas are built', () => {
+  const sitemap = read('sitemap.xml');
+  assert.match(sitemap, /xmlns:xhtml="http:\/\/www\.w3\.org\/1999\/xhtml"/);
+  assert.match(sitemap, /<xhtml:link rel="alternate" hreflang="zh-CN" href="https:\/\/[^"]+\/best\/zero-cost-experiments\/"\/>/);
+  assert.match(sitemap, /<xhtml:link rel="alternate" hreflang="en" href="https:\/\/[^"]+\/en\/best\/zero-cost-experiments\/"\/>/);
+  assert.match(sitemap, /<priority>1\.0<\/priority>/);
+
+  const guide = read('best/zero-cost-experiments/index.html');
+  assert.match(guide, /"@type":"ItemList"/);
+  assert.match(guide, /"@type":"FAQPage"/);
+  assert.match(guide, /"@type":"BreadcrumbList"/);
+  assert.match(guide, /class="geo-summary"/);
+  assert.match(guide, /已锁定或高风险方案（仅原理阅读，请勿照做）/);
+
+  // 30 分钟合集不再误收录 1 小时的盲测可乐
+  const quick = read('best/under-30-minutes/index.html');
+  assert.doesNotMatch(quick, /\/experiments\/blind-cola\//);
+
+  // 未锁定低/中风险实验输出 HowTo；已锁定实验严禁输出 HowTo
+  const unlockedExp = read('experiments/newton-prism/index.html');
+  assert.match(unlockedExp, /"@type":"HowTo"/);
+  assert.match(unlockedExp, /"@type":"BreadcrumbList"/);
+  assert.match(unlockedExp, /class="param-pills"/);
+  assert.match(unlockedExp, /href="\/best\/optics-and-laser-experiments\/"/);
+
+  const lockedExp = read('experiments/microwave-speed-of-light/index.html');
+  assert.match(lockedExp, /class="lockbox"/);
+  assert.doesNotMatch(lockedExp, /"@type":"HowTo"/);
+
+  // 英文首页与英文实验页均具备合集入口与 ?q= 支持
+  const enHome = read('en/index.html');
+  assert.match(enHome, /href="\/en\/best\/zero-cost-experiments\/"/);
+  const enExp = read('en/experiments/index.html');
+  assert.match(enExp, /URLSearchParams\(location\.search\)\.get\('q'\)/);
+
+  // 在线视频逐帧计时工具页含 SoftwareApplication JSON-LD
+  const cam = read('camera/index.html');
+  assert.match(cam, /"@type":"SoftwareApplication"/);
+
+  const rss = read('rss.xml');
+  assert.match(rss, /<rss version="2\.0"/);
+  assert.match(rss, /<pubDate>[^<]+GMT<\/pubDate>/);
+  assert.match(rss, /\/experiments\/newton-prism\//);
+  assert.match(rss, /\/best\/zero-cost-experiments\//);
+
+  const manifest = JSON.parse(read('manifest.webmanifest'));
+  assert.equal(manifest.start_url, '/');
+
+  const llms = read('llms.txt');
+  assert.match(llms, /\/best\/zero-cost-experiments\//);
+  assert.match(llms, /\/rss\.xml/);
+});

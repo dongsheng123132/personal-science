@@ -60,7 +60,10 @@
   };
   nohit.querySelector('button').onclick = clear;
   search.oninput = update;
-  if (!home && new URLSearchParams(location.search).get('saved')==='1') filters.add('saved');
+  const params = new URLSearchParams(location.search);
+  if (!home && params.get('saved')==='1') filters.add('saved');
+  const initialQuery = params.get('q');
+  if (initialQuery) search.value = initialQuery;
   update();
   bar.hidden = search.parentElement.hidden = false;
 

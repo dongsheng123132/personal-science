@@ -1,5 +1,6 @@
 import { icon, finder } from './shell.mjs';
 import { groups } from './scenes.mjs';
+import { COLLECTIONS } from './collections.mjs';
 
 // Only editorial selections with a matching review can appear on the front page.
 const choices = {
@@ -81,6 +82,10 @@ function shortcuts(latest, esc) {
         ${icon(symbol)}${groups[id][0]}${icon('chevron-right')}</a>`).join('')}</div>
       <div class="places">${['party','home','motion','bench','desk'].map(id=>
         `<a href="/lab/${id}/">${groups[id][0]}</a>`).join('')}</div>
+    </section>
+    <section class="gear-panel collections-panel">
+      <div class="panel-head"><h2>精选合集</h2><a href="/best/">全部 ${COLLECTIONS.length} 个 ${icon('arrow-right')}</a></div>
+      <div class="best-chips">${COLLECTIONS.slice(0,6).map(c=>`<a class="best-chip" href="/best/${c.slug}/">${esc(c.zh.short)}</a>`).join('')}</div>
     </section>
     ${topics.length?`<section class="inspiration">
       <div class="panel-head"><h2>${icon('radio')}每日灵感</h2><a href="/daily/${latest.date}/">${latest.date.slice(5).replace('-',' / ')} ${icon('arrow-right')}</a></div>
