@@ -7,7 +7,16 @@ export function cameraLinks(id){
  return `<div class="camshortcuts">${route?'<small>已安装 ForAI 的 iPhone 可从 Safari 打开</small>':''}<p class="camlinks">${route?launch(route):''}<a href="/camera/${frames?'#import':''}">${frames?'用视频帧表算时间差':'相机实验台'} →</a></p></div>`;
 }
 export function cameraPage(page){
- page('camera/','ForAI 相机实验台',`<section class="fieldguide camera">
+ const desc='免费在线视频逐帧计时与物理测速工具：本地读取手机慢动作 frames.csv，精准计算两帧时间差、位移与速度，文件不上传。';
+ const appLd=[{
+  '@type':'SoftwareApplication',
+  name:'ForAI 相机实验台 · 在线视频逐帧计时工具',
+  applicationCategory:'EducationalApplication',
+  operatingSystem:'Web Browser',
+  offers:{'@type':'Offer',price:'0',priceCurrency:'CNY'},
+  description:desc,
+ }];
+ page('camera/','ForAI 相机实验台 · 在线视频逐帧计时工具',`<section class="fieldguide camera">
  <p class="breadcrumbs"><a href="/lab/">场景实验</a> / <a href="/atlas/">图解课堂</a> / 相机实验台</p>
  <h1>ForAI 相机实验台</h1>
  <p>从手机拍到的两帧，量出一段时间。没有 App 也可以<a href="#import">用样例试算</a>。</p>
@@ -40,5 +49,5 @@ export function cameraPage(page){
  <div class="camactions"><button id="camcopy">复制记录</button><button id="camsave">保存文本记录</button></div><p id="camfeedback" role="status"></p>
  <textarea id="camtext" rows="6" aria-label="手动复制记录" readonly hidden></textarea></div></section>
  <a href="/lab/speed/" class="photolesson"><img src="/plates/speed.webp" alt="玩具车过线教学插画" width="1200" height="800" loading="lazy"><span><small>图解课堂 · ChatGPT 插画</small><strong>晚选一帧，速度会差多少？</strong>看标线和前轮轴心怎么对齐 →</span></a>
- </section><script type="module" src="/camera-client.mjs"></script>`);
+ </section><script type="module" src="/camera-client.mjs"></script>`,'zh',{description:desc,extraLd:appLd});
 }

@@ -106,14 +106,21 @@ test('curated /best/ guides, multilingual sitemap hreflang, rss, manifest and sa
   assert.match(unlockedExp, /"@type":"HowTo"/);
   assert.match(unlockedExp, /"@type":"BreadcrumbList"/);
   assert.match(unlockedExp, /class="param-pills"/);
+  assert.match(unlockedExp, /href="\/best\/optics-and-laser-experiments\/"/);
 
   const lockedExp = read('experiments/microwave-speed-of-light/index.html');
   assert.match(lockedExp, /class="lockbox"/);
   assert.doesNotMatch(lockedExp, /"@type":"HowTo"/);
 
-  // 英文实验页支持 ?q= 初始查询参数
+  // 英文首页与英文实验页均具备合集入口与 ?q= 支持
+  const enHome = read('en/index.html');
+  assert.match(enHome, /href="\/en\/best\/zero-cost-experiments\/"/);
   const enExp = read('en/experiments/index.html');
   assert.match(enExp, /URLSearchParams\(location\.search\)\.get\('q'\)/);
+
+  // 在线视频逐帧计时工具页含 SoftwareApplication JSON-LD
+  const cam = read('camera/index.html');
+  assert.match(cam, /"@type":"SoftwareApplication"/);
 
   const rss = read('rss.xml');
   assert.match(rss, /<rss version="2\.0"/);
