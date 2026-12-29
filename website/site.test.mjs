@@ -82,3 +82,34 @@ test('the catalog and detail pages agree about locked steps', () => {
     assert.ok(detail.includes('class="notice riskbanner '),slug);
   }
 });
+
+test('curated /best/ guides, multilingual sitemap hreflang, rss, manifest and HowTo/FAQ schemas are built', () => {
+  const sitemap = read('sitemap.xml');
+  assert.match(sitemap, /xmlns:xhtml="http:\/\/www\.w3\.org\/1999\/xhtml"/);
+  assert.match(sitemap, /<xhtml:link rel="alternate" hreflang="zh-CN" href="https:\/\/ps\.u-claw\.org\.cn\/best\/zero-cost-experiments\/"\/>/);
+  assert.match(sitemap, /<xhtml:link rel="alternate" hreflang="en" href="https:\/\/ps\.u-claw\.org\.cn\/en\/best\/zero-cost-experiments\/"\/>/);
+  assert.match(sitemap, /<priority>1\.0<\/priority>/);
+
+  const guide = read('best/zero-cost-experiments/index.html');
+  assert.match(guide, /"@type":"ItemList"/);
+  assert.match(guide, /"@type":"FAQPage"/);
+  assert.match(guide, /"@type":"BreadcrumbList"/);
+  assert.match(guide, /class="geo-summary"/);
+
+  const exp = read('experiments/newton-prism/index.html');
+  assert.match(exp, /"@type":"HowTo"/);
+  assert.match(exp, /"@type":"BreadcrumbList"/);
+  assert.match(exp, /class="param-pills"/);
+
+  const rss = read('rss.xml');
+  assert.match(rss, /<rss version="2\.0"/);
+  assert.match(rss, /\/experiments\/newton-prism\//);
+  assert.match(rss, /\/best\/zero-cost-experiments\//);
+
+  const manifest = JSON.parse(read('manifest.webmanifest'));
+  assert.equal(manifest.start_url, '/');
+
+  const llms = read('llms.txt');
+  assert.match(llms, /\/best\/zero-cost-experiments\//);
+  assert.match(llms, /\/rss\.xml/);
+});
