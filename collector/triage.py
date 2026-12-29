@@ -109,7 +109,10 @@ def call_llm(prompt, key, base, model):
     )
     with urllib.request.urlopen(req, timeout=120) as resp:
         data = json.loads(resp.read().decode("utf-8"))
-    return data["choices"][0]["message"]["content"].strip()
+    choice = data["choices"][0]
+    if choice.get("finish_reason") == "length":
+        raise RuntimeError("LLM 输出达到 max_tokens 上限被截断 (finish_reason=length)")
+    return choice["message"]["content"].strip()
 
 
 def main():

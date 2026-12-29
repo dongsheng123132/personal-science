@@ -71,6 +71,9 @@ MODERN_TOOLS = [
 # ---------------------------------------------------------------- 工具
 
 
+FETCH_STATS = {"ok": 0, "err": 0}
+
+
 def log(msg):
     print(msg, file=sys.stderr)
 
@@ -81,10 +84,12 @@ def fetch(url, headers=None, timeout=25, retries=2):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA, **(headers or {})})
             with urllib.request.urlopen(req, timeout=timeout) as resp:
+                FETCH_STATS["ok"] += 1
                 return resp.read().decode("utf-8", "replace")
         except Exception as exc:  # noqa: BLE001
             last = exc
             time.sleep(1.2 * (i + 1))
+    FETCH_STATS["err"] += 1
     log(f"  ! 取不到 {url[:90]} ({type(last).__name__}: {last})")
     return None
 
@@ -448,7 +453,7 @@ def heuristic_why(item):
 def llm_reason(item):
     base = (os.environ.get("PS_LLM_BASE") or "https://api.deepseek.com").rstrip("/")
     key = os.environ.get("PS_LLM_KEY", "")
-    model = os.environ.get("PS_LLM_MODEL", "deepseek-chat")
+    model = os.environ.get("PS_LLM_MODEL") or "deepseek-chat"
     if not (base and key):
         return None
     prompt = (
@@ -591,19 +596,36 @@ def main():
         "arxiv": collect_arxiv,
     }
 
+    FETCH_STATS["ok"] = 0
+    FETCH_STATS["err"] = 0
+
     raw_items = []
+    enabled_sources = 0
+    failed_sources = 0
     for name, fn in collectors.items():
         cfg = config.get(name, {})
         if not cfg.get("enabled", False):
             continue
+        enabled_sources += 1
         log(f"· 扫 {name} …")
         try:
             got = fn(cfg)
         except Exception as exc:  # noqa: BLE001
+            failed_sources += 1
             log(f"  ! {name} 出错: {type(exc).__name__}: {exc}")
             got = []
         log(f"  {len(got)} 条")
         raw_items.extend(got)
+
+    all_sources_threw = enabled_sources > 0 and failed_sources == enabled_sources
+    all_fetches_failed = not raw_items and FETCH_STATS["err"] > 0 and FETCH_STATS["ok"] == 0
+    if all_sources_threw or all_fetches_failed:
+        log(
+            f"! 采集全部失败（异常源 {failed_sources}/{enabled_sources}，"
+            f"网络请求成功 {FETCH_STATS['ok']} / 失败 {FETCH_STATS['err']}），"
+            "保留上次有效产物并中止写入"
+        )
+        sys.exit(1)
 
     # 去重：URL id + 标题指纹。注意这里**不排除"见过"的**——
     # 见过的东西也要进滚动池，否则某天没新内容，AI 就没东西可筛。
@@ -626,7 +648,10 @@ def main():
     # 今天新增 = 没见过的
     fresh = [i for i in unique if i["id"] not in seen]
     wide = fresh[: max(120, args.limit * 4)]   # 宽网：全部留给人工/AI 复核
-    write_raw(wide)
+    if wide or not (INBOX_DIR / "raw.json").exists():
+        write_raw(wide)
+    else:
+        log("· 本轮无新增条目，保留上次有效 inbox/raw.json")
     log(f"· 本轮抓到 {len(unique)} 条去重后内容，其中 {len(fresh)} 条是新的")
 
     # 关键词闸门只对"撒网型"来源生效；定向搜索（WordPress 查询）自带主题，不再筛
@@ -641,8 +666,15 @@ def main():
     for item in kept:
         item["why"] = ((llm_reason(item) if not args.no_llm else None) or heuristic_why(item))
 
-    write_feed(kept)
-    write_prefilter(kept)
+    has_existing_feed = any(
+        p.exists()
+        for p in (FEED_DIR / "latest.json", FEED_DIR / "latest.js", INBOX_DIR / "prefilter.md")
+    )
+    if kept or not has_existing_feed:
+        write_feed(kept)
+        write_prefilter(kept)
+    else:
+        log("· 本轮粗筛入选 0 条，保留上次有效 feed/latest.* 与 inbox/prefilter.md")
 
     today = NOW.strftime("%Y-%m-%d")
     for item in wide:

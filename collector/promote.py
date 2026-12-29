@@ -440,11 +440,16 @@ def save_state(state):
 
 
 
-def push_to_main(paths, message):
+def push_to_main(paths, message, contents=None):
     """把记录类文件直接提交到 main（和 collect 机器人写 inbox/ 一样，属于数据不是代码）。"""
     for _ in range(3):
         run(["git", "fetch", "-q", "origin", "main"], check=False)
         run(["git", "checkout", "-q", "-B", "_review", "origin/main"], check=False)
+        if contents:
+            for rel, text in contents.items():
+                target = BASE / rel
+                target.parent.mkdir(parents=True, exist_ok=True)
+                target.write_text(text, encoding="utf-8")
         run(["git", "add", "--"] + paths, check=False)
         rc, _ = run(["git", "commit", "-m", message], check=False)
         if rc != 0:
@@ -485,9 +490,16 @@ def write_review(slug, draft, sources, curation, risk, status, pr_url, screen=No
         "auto_merge": False,
     }
     rel = "reviews/%s.json" % slug
-    (BASE / rel).write_text(json.dumps(rec, ensure_ascii=False, indent=1) + "\n", "utf-8")
-    push_to_main([rel], "review: 记录 %s 的评审结果（%s）" % (slug, status))
-    return rel
+    blob = json.dumps(rec, ensure_ascii=False, indent=1) + "\n"
+    (BASE / rel).write_text(blob, encoding="utf-8")
+    pushed = push_to_main(
+        [rel],
+        "review: 记录 %s 的评审结果（%s）" % (slug, status),
+        contents={rel: blob},
+    )
+    if not pushed:
+        log("! 评审记录推送 main 失败：%s" % rel)
+    return rel, pushed
 
 
 # ---------------------------------------------------------------- 主流程
@@ -696,11 +708,8 @@ def main():
         pr_url = out2.strip()
         log("该分支已有 PR，复用：%s" % pr_url)
     log("PR: " + pr_url)
-    write_review(slug, draft, sources, curation, risk,
-                 "published" if auto_merge else "held", pr_url,
-                 screen=screen, blocked=blocked)
 
-    # 留痕（单独一个提交推到同一分支）
+    # 留痕（单独一个提交推到同一分支）；审计推送失败时阻断自动合并
     if not AUDIT_PATH.exists():
         AUDIT_PATH.write_text("# 自动转正审计日志\n\n"
                               "| 日期 | 标题 | slug | 策展分 | 风险 | PR |\n"
@@ -711,23 +720,51 @@ def main():
             risk.get("risk_level"), pr_url))
     run(["git", "add", "--", "maintenance/audit-log.md"])
     run(["git", "commit", "-m", "audit: 记录自动转正 " + slug])
-    run(["git", "push"], check=False)
+    rc_push, out_push = run(["git", "push"], check=False)
+    audit_push_failed = rc_push != 0
+    if audit_push_failed:
+        log("! 审计提交推送失败，阻断自动合并：%s" % out_push[-500:])
+        auto_merge = False
+
+    merged = False
+    review_pushed = True
+    if args.no_merge:
+        # 生产工作流（promote.yml）使用 --no-merge，由独立 merge job 合并：
+        # 先持久化评审记录；若评审推送失败则阻断自动合并，确保 fail-closed。
+        planned_status = "published" if auto_merge else "held"
+        _, review_pushed = write_review(
+            slug, draft, sources, curation, risk,
+            planned_status, pr_url, screen=screen, blocked=blocked,
+        )
+        if not review_pushed:
+            log("! 评审记录未持久化，阻断自动合并")
+            auto_merge = False
+        final_status = planned_status if (review_pushed and auto_merge) else "held"
+    else:
+        if auto_merge:
+            merged = wait_and_merge(pr_url)
+            if merged:
+                state["publishes"].append({"date": TODAY, "slug": slug, "pr": pr_url})
+                save_state(state)
+        else:
+            log("不自动合并（verdict=%s, risk=%s, audit_push_failed=%s），PR 保留给人工" % (
+                risk.get("verdict"), risk.get("risk_level"), audit_push_failed))
+        final_status = "published" if merged else "held"
+        _, review_pushed = write_review(
+            slug, draft, sources, curation, risk,
+            final_status, pr_url, screen=screen, blocked=blocked,
+        )
 
     decision = {"slug": slug, "pr": pr_url, "auto_merge": bool(auto_merge),
+                "merged": bool(merged), "status": final_status,
+                "audit_push_failed": audit_push_failed,
+                "review_pushed": bool(review_pushed),
                 "risk_level": risk.get("risk_level"), "verdict": risk.get("verdict"),
                 "hard_block": blocked, "date": TODAY, "model_screen": os.environ.get("PS_SCREEN_MODEL"),
                 "model_final": os.environ.get("PS_RISK_MODEL")}
     pathlib.Path("/tmp/promote-decision.json").write_text(
         json.dumps(decision, ensure_ascii=False, indent=1), "utf-8")
-    if auto_merge and not args.no_merge:
-        merged = wait_and_merge(pr_url)
-        if merged:
-            state["publishes"].append({"date": TODAY, "slug": slug, "pr": pr_url})
-            save_state(state)
-    else:
-        log("不自动合并（verdict=%s, risk=%s），PR 保留给人工" % (
-            risk.get("verdict"), risk.get("risk_level")))
-    return 0
+    return 1 if (audit_push_failed or not review_pushed) else 0
 
 
 def build_pr_body(draft, sources, curation, risk, auto_merge):
