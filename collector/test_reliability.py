@@ -115,6 +115,7 @@ class CollectorReliabilityTests(unittest.TestCase):
             self.assertEqual((feed_dir / "latest.js").read_text(encoding="utf-8"), old_js)
             self.assertEqual((inbox_dir / "prefilter.md").read_text(encoding="utf-8"), old_pre)
 
+    @mock.patch.dict(os.environ, {"PS_FLASH_WALLET": "", "GITHUB_ACTIONS": ""})
     def test_triage_call_llm_raises_on_length_truncation(self):
         payload = {
             "choices": [{

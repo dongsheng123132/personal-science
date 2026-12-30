@@ -11,13 +11,17 @@ permissions:
 
 jobs:
   collect:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    env:
+      PS_FLASH_WALLET: ${{ github.workspace }}/../ps-flash-wallet.json
     concurrency:
       group: collect
-      # 同一时刻只允许一条在跑；新任务进来就取消旧的，避免两条抢着提交 JSON
-      cancel-in-progress: true
+      cancel-in-progress: false
     steps:
       - uses: actions/checkout@v5
+        with:
+          ref: main
 
       - uses: actions/setup-python@v6
         with:
@@ -26,37 +30,44 @@ jobs:
       - name: 采集
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          # 这三个是可选的：配了就用 AI 写"推荐理由"，没配就用规则生成
-          PS_LLM_BASE: ${{ vars.PS_LLM_BASE }}
-          PS_LLM_MODEL: ${{ vars.PS_LLM_MODEL }}
-          PS_LLM_KEY: ${{ secrets.PS_LLM_KEY }}
-        run: python collector/collect.py
+        run: python collector/collect.py --no-llm
 
-      # 没配 key 会自动跳过（退出码 0）；配了 key 但调用失败/解析失败会退出码 1，让这一步变红
-      - name: AI 筛选（没配 PS_LLM_KEY 会自动跳过）
+      # 先持久化当天的整笔预算。重跑、取消、网络异常都不退还。
+      - name: 预留当日 DeepSeek 预算
+        id: budget
         env:
-          PS_LLM_BASE: ${{ vars.PS_LLM_BASE }}
-          PS_LLM_MODEL: ${{ vars.PS_LLM_MODEL }}
-          PS_LLM_KEY: ${{ secrets.PS_LLM_KEY }}
-        run: python collector/triage.py
+          ENABLED: ${{ secrets.PS_FLASH_KEY != '' }}
+        run: |
+          if [ "$ENABLED" != true ]; then
+            echo "未配置独立 Flash 密钥，仅做普通采集"
+            exit 0
+          fi
+          decision=$(python collector/flash_budget.py)
+          if [ "$decision" != reserved ]; then
+            echo "今日已预留预算或在结算窗口，仅做普通采集"
+            exit 0
+          fi
+          git config user.name "ps-bot"
+          git config user.email "ps-bot@users.noreply.github.com"
+          git add -- collector/flash-day.txt
+          git commit -m "collect: reserve daily Flash budget $GITHUB_RUN_ID/$GITHUB_RUN_ATTEMPT" --only -- collector/flash-day.txt
+          git push origin main
+          echo "ready=true" >> "$GITHUB_OUTPUT"
 
-      - name: AI 设计实验方案（没配 PS_LLM_KEY 会自动跳过）
+      - name: AI 筛选、设计和翻译
+        if: steps.budget.outputs.ready == 'true'
         env:
-          PS_LLM_BASE: ${{ vars.PS_LLM_BASE }}
-          PS_LLM_MODEL: ${{ vars.PS_LLM_MODEL }}
-          PS_LLM_KEY: ${{ secrets.PS_LLM_KEY }}
-        run: python collector/design.py --top 2
-
-      # 无论 AI 是否失败，都提交采集到的数据；AI 失败时上一步会变红，这里照样把 raw/feed 存下来
-      - name: 翻译标题（没配 key 会跳过）
-        env:
-          PS_LLM_BASE: ${{ vars.PS_LLM_BASE }}
-          PS_LLM_MODEL: ${{ vars.PS_LLM_MODEL }}
-          PS_LLM_KEY: ${{ secrets.PS_LLM_KEY }}
-        run: python collector/translate.py || echo "翻译失败不影响采集"
+          PS_LLM_BASE: https://api.deepseek.com
+          PS_LLM_MODEL: deepseek-flash
+          PS_LLM_KEY: ${{ secrets.PS_FLASH_KEY }}
+        run: |
+          python collector/triage.py
+          python collector/design.py --top 2
+          python collector/translate.py
 
       - name: 提交
-        if: ${{ !cancelled() }}
+        # 预留推送失败时绝不能把本地预留提交随普通数据 rebase 到远端。
+        if: ${{ !cancelled() && steps.budget.outcome != 'failure' }}
         run: |
           git config user.name "ps-bot"
           git config user.email "ps-bot@users.noreply.github.com"
