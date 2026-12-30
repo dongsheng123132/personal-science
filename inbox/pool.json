@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T04:13:22+00:00",
+ "updated_at": "2026-12-30T02:19:12+00:00",
  "count": 150,
  "items": [
   {
@@ -520,6 +520,32 @@
    "title_signal": true
   },
   {
+   "id": "de17e1c09b3f",
+   "source": "hackaday",
+   "title": "Software Upgrades for DIY GOES Stations",
+   "url": "https://hackaday.com/2026/12/29/software-upgrades-for-diy-goes-stations",
+   "published": "2026-12-29",
+   "summary": "The GOES satellites sit in geostationary orbits and continuously send weather imagery down to anyone with an antenna that can listen to it, without complicated tracking or specialized and expensive …read more",
+   "meta": {
+    "query": "weather station"
+   },
+   "targeted": true,
+   "score": 88,
+   "why": "",
+   "obj_hits": [
+    "weather"
+   ],
+   "per_hits": [
+    "diy"
+   ],
+   "modern_hits": [],
+   "hits": [
+    "weather",
+    "diy"
+   ],
+   "title_signal": true
+  },
+  {
    "id": "88ad444731e3",
    "source": "hackaday",
    "title": "Hidden in the Noise: DIY Motorcycle IMU Learnings",
@@ -913,29 +939,6 @@
    "title_signal": true
   },
   {
-   "id": "7596ae38ca72",
-   "source": "hackaday",
-   "title": "How to Safely Add a Charge Port to Your Human",
-   "url": "https://hackaday.com/2026/11/29/how-to-safely-add-a-charge-port-to-your-human",
-   "published": "2026-11-29",
-   "summary": "Over the decades, the number of electronic devices that are being implanted in human bodies has rapidly increased. Along with the transition away from nuclear battery-powered pacemakers and similar devices, …read more",
-   "meta": {
-    "query": "sensor"
-   },
-   "targeted": true,
-   "score": 84,
-   "why": "",
-   "obj_hits": [
-    "plant"
-   ],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [
-    "plant"
-   ],
-   "title_signal": false
-  },
-  {
    "id": "db6c61486dcf",
    "source": "classic",
    "title": "单光子双缝（1989）",
@@ -1110,6 +1113,31 @@
    "title_signal": false
   },
   {
+   "id": "3488fabecacd",
+   "source": "hackaday",
+   "title": "DIY Drone Blaster from Microwave Oven Parts",
+   "url": "https://hackaday.com/2026/12/28/diy-drone-blaster-from-microwave-oven-parts",
+   "published": "2026-12-28",
+   "summary": "This microwave drone weapon is firmly in the “Don’t Try This At Home” category, however it is very educational. It’s not [Tech Ingredients] first venture into directive energy devices. This …read more",
+   "meta": {
+    "query": "DIY lab"
+   },
+   "targeted": true,
+   "score": 82,
+   "why": "",
+   "obj_hits": [],
+   "per_hits": [
+    "diy",
+    "home"
+   ],
+   "modern_hits": [],
+   "hits": [
+    "diy",
+    "home"
+   ],
+   "title_signal": true
+  },
+  {
    "id": "f501286a5c58",
    "source": "hackaday",
    "title": "Building a Self-Contained Paperclip-Weight Flying Robot",
@@ -1131,32 +1159,6 @@
    "hits": [
     "build",
     "self"
-   ],
-   "title_signal": true
-  },
-  {
-   "id": "d72ba6778272",
-   "source": "hackaday",
-   "title": "3D Printing a Proper Train",
-   "url": "https://hackaday.com/2026/12/22/3d-printing-a-proper-train",
-   "published": "2026-12-22",
-   "summary": "3D printing has revolutionised the hobby of model railways, with a resin printer being capable of turning out beautiful miniature rolling stock shells for exquisite models. But of course, model …read more",
-   "meta": {
-    "query": "air quality"
-   },
-   "targeted": true,
-   "score": 81,
-   "why": "",
-   "obj_hits": [],
-   "per_hits": [
-    "3d print"
-   ],
-   "modern_hits": [
-    "3d print"
-   ],
-   "hits": [
-    "3d print",
-    "3d print"
    ],
    "title_signal": true
   },
@@ -1686,29 +1688,6 @@
    "title_signal": false
   },
   {
-   "id": "7ccd072959af",
-   "source": "hackaday",
-   "title": "The NES Was Almost A Home Gambling System",
-   "url": "https://hackaday.com/2026/12/22/the-nes-was-almost-a-home-gambling-system",
-   "published": "2026-12-22",
-   "summary": "Gambling on a games console sounds like a thoroughly modern problem, what with the modern obsession with loot boxes and tradeable skins and all that. Yet back in 1991, an …read more",
-   "meta": {
-    "query": "weather station"
-   },
-   "targeted": true,
-   "score": 78,
-   "why": "",
-   "obj_hits": [],
-   "per_hits": [
-    "home"
-   ],
-   "modern_hits": [],
-   "hits": [
-    "home"
-   ],
-   "title_signal": true
-  },
-  {
    "id": "4abd3fe40c20",
    "source": "hackaday",
    "title": "Building the Smallest 3D-Printed Seven-Segment Display",
@@ -1849,12 +1828,38 @@
    "title_signal": true
   },
   {
-   "id": "1620e8759dfa",
+   "id": "d72ba6778272",
+   "source": "hackaday",
+   "title": "3D Printing a Proper Train",
+   "url": "https://hackaday.com/2026/12/22/3d-printing-a-proper-train",
+   "published": "2026-12-22",
+   "summary": "3D printing has revolutionised the hobby of model railways, with a resin printer being capable of turning out beautiful miniature rolling stock shells for exquisite models. But of course, model …read more",
+   "meta": {
+    "query": "air quality"
+   },
+   "targeted": true,
+   "score": 77,
+   "why": "",
+   "obj_hits": [],
+   "per_hits": [
+    "3d print"
+   ],
+   "modern_hits": [
+    "3d print"
+   ],
+   "hits": [
+    "3d print",
+    "3d print"
+   ],
+   "title_signal": true
+  },
+  {
+   "id": "6597a7733b86",
    "source": "wikipedia",
-   "title": "光子",
-   "url": "https://zh.wikipedia.org/wiki/%E5%85%89%E5%AD%90",
+   "title": "物理哲学",
+   "url": "https://zh.wikipedia.org/wiki/%E7%89%A9%E7%90%86%E5%93%B2%E5%AD%A6",
    "published": "",
-   "summary": "光子（英語：Photon）是一種基本粒子，是電磁輻射（如光、無線電波）的量子，在量子場論裏是負責傳遞電磁力的載力子。這種作用力的效應在微觀或宏觀層次都可很輕易觀察到，因為光子的靜止質量為零，它在真空中的传播速度是光速。如同其它微觀粒子，光子具有波粒二象性，能夠同時展現出波動性與粒子性；如在雙縫實驗裡展示出波動性，在光電效應實驗裏展示出粒子性。 阿尔伯特·爱因斯坦在1905年至1917年间發展出光子的現代概念，這是為了解釋一些與光的古典波動模型不相符合的實驗結果。当时被普遍接受的经典电磁理论，尽管能夠論述關於光是电磁波的概念，但是无法正確解释黑體輻射與光电效应等实验现象。半古典理論在麦克斯韦方程组的框架下将物质吸收光和发射光所涉及的能量量子化，而行進的光波仍採古典方法處理；如此可對黑體輻射的實驗結果做出合理解釋。爱因斯坦的主張與普朗克的半古典理論明顯不同，他提出光本身就是量子化的概念，當時愛",
+   "summary": "在哲学中，物理哲学是关于当代物理中的概念性与解释性的问题。其中许多问题与理论物理学家的研究领域重叠。物理哲学可大致分为以下三个领域： 对量子力学的解释：主要关于如何形式化地看待量子测量以及该理论对现实的描述。 空间与时间的本质：时空是物质，或仅仅是一种关系？同时性是常规的或者相对的？暂时的不对称性是否可以单纯还原为热力学不对称性？ 理论间的关系：不同物理理论之间的关系，如热力学与统计力学。这领域与科学还原论重叠。",
    "meta": {
     "site": "zh.wikipedia.org"
    },
@@ -1863,12 +1868,12 @@
    "why": "",
    "timeless": true,
    "obj_hits": [
-    "实验"
+    "测量"
    ],
    "per_hits": [],
    "modern_hits": [],
    "hits": [
-    "实验"
+    "测量"
    ],
    "title_signal": false
   },
@@ -2257,12 +2262,12 @@
    "title_signal": false
   },
   {
-   "id": "6597a7733b86",
+   "id": "1620e8759dfa",
    "source": "wikipedia",
-   "title": "物理哲学",
-   "url": "https://zh.wikipedia.org/wiki/%E7%89%A9%E7%90%86%E5%93%B2%E5%AD%A6",
+   "title": "光子",
+   "url": "https://zh.wikipedia.org/wiki/%E5%85%89%E5%AD%90",
    "published": "",
-   "summary": "在哲学中，物理哲学是关于当代物理中的概念性与解释性的问题。其中许多问题与理论物理学家的研究领域重叠。物理哲学可大致分为以下三个领域： 对量子力学的解释：主要关于如何形式化地看待量子测量以及该理论对现实的描述。 空间与时间的本质：时空是物质，或仅仅是一种关系？同时性是常规的或者相对的？暂时的不对称性是否可以单纯还原为热力学不对称性？ 理论间的关系：不同物理理论之间的关系，如热力学与统计力学。这领域与科学还原论重叠。",
+   "summary": "光子（英語：Photon）是一種基本粒子，是電磁輻射（如光、無線電波）的量子，在量子場論裏是負責傳遞電磁力的載力子。這種作用力的效應在微觀或宏觀層次都可很輕易觀察到，因為光子的靜止質量為零，它在真空中的传播速度是光速。如同其它微觀粒子，光子具有波粒二象性，能夠同時展現出波動性與粒子性；如在雙縫實驗裡展示出波動性，在光電效應實驗裏展示出粒子性。 阿尔伯特·爱因斯坦在1905年至1917年间發展出光子的現代概念，這是為了解釋一些與光的古典波動模型不相符合的實驗結果。当时被普遍接受的经典电磁理论，尽管能夠論述關於光是电磁波的概念，但是无法正確解释黑體輻射與光电效应等实验现象。半古典理論在麦克斯韦方程组的框架下将物质吸收光和发射光所涉及的能量量子化，而行進的光波仍採古典方法處理；如此可對黑體輻射的實驗結果做出合理解釋。爱因斯坦的主張與普朗克的半古典理論明顯不同，他提出光本身就是量子化的概念，當時愛",
    "meta": {
     "site": "zh.wikipedia.org"
    },
@@ -2271,12 +2276,12 @@
    "why": "",
    "timeless": true,
    "obj_hits": [
-    "测量"
+    "实验"
    ],
    "per_hits": [],
    "modern_hits": [],
    "hits": [
-    "测量"
+    "实验"
    ],
    "title_signal": false
   },
@@ -2689,6 +2694,25 @@
    "title_signal": false
   },
   {
+   "id": "d8cb2c891825",
+   "source": "hackaday",
+   "title": "A Muon was Detected to Ring This Bell",
+   "url": "https://hackaday.com/2026/12/29/a-muon-was-detected-to-ring-this-bell",
+   "published": "2026-12-29",
+   "summary": "Partaking in the awe of the enormity of the universe, this year [Sean Hodgins] wanted to decorate the Christmas tree with as close to real stars as possible. Detecting particles …read more",
+   "meta": {
+    "query": "sensor"
+   },
+   "targeted": true,
+   "score": 74,
+   "why": "",
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
    "id": "66924267f77c",
    "source": "hackaday",
    "title": "The Cube Collective Is Listening",
@@ -2765,23 +2789,27 @@
    "title_signal": false
   },
   {
-   "id": "121db10d98d5",
+   "id": "7ccd072959af",
    "source": "hackaday",
-   "title": "Chemical Identification by ATR-FTIR",
-   "url": "https://hackaday.com/2026/12/22/chemical-identification-by-atr-ftir",
+   "title": "The NES Was Almost A Home Gambling System",
+   "url": "https://hackaday.com/2026/12/22/the-nes-was-almost-a-home-gambling-system",
    "published": "2026-12-22",
-   "summary": "[The Signal Path] showcases an unassuming device that provides both Raman spectroscopy and ATR-FTIR (attenuated total reflectance–Fourier transform infrared) spectroscopy. It isn’t inexpensive, but these devices may be as close …read more",
+   "summary": "Gambling on a games console sounds like a thoroughly modern problem, what with the modern obsession with loot boxes and tradeable skins and all that. Yet back in 1991, an …read more",
    "meta": {
-    "query": "spectrometer"
+    "query": "weather station"
    },
    "targeted": true,
    "score": 74,
    "why": "",
    "obj_hits": [],
-   "per_hits": [],
+   "per_hits": [
+    "home"
+   ],
    "modern_hits": [],
-   "hits": [],
-   "title_signal": false
+   "hits": [
+    "home"
+   ],
+   "title_signal": true
   },
   {
    "id": "bf19f30be5a1",
@@ -3077,6 +3105,25 @@
    "title_signal": false
   },
   {
+   "id": "121db10d98d5",
+   "source": "hackaday",
+   "title": "Chemical Identification by ATR-FTIR",
+   "url": "https://hackaday.com/2026/12/22/chemical-identification-by-atr-ftir",
+   "published": "2026-12-22",
+   "summary": "[The Signal Path] showcases an unassuming device that provides both Raman spectroscopy and ATR-FTIR (attenuated total reflectance–Fourier transform infrared) spectroscopy. It isn’t inexpensive, but these devices may be as close …read more",
+   "meta": {
+    "query": "spectrometer"
+   },
+   "targeted": true,
+   "score": 70,
+   "why": "",
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
    "id": "9c0b764686eb",
    "source": "hackaday",
    "title": "Hackaday Links: December 20, 2026",
@@ -3210,25 +3257,6 @@
    "title_signal": false
   },
   {
-   "id": "e72f86688f17",
-   "source": "hackaday",
-   "title": "Hackaday Links: November 29, 2026",
-   "url": "https://hackaday.com/2026/11/29/hackaday-links-november-29-2026",
-   "published": "2026-11-29",
-   "summary": "Back in 2022, NASA put the Double Asteroid Redirection Test (DART) spacecraft on a collision course with Dimorphos to determine if humanity had the ability to redirect the trajectory of …read more",
-   "meta": {
-    "query": "calibration"
-   },
-   "targeted": true,
-   "score": 70,
-   "why": "",
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
    "id": "afdcf27e39ca",
    "source": "wikipedia",
    "title": "沙丘 (2021年電影)",
@@ -3308,7 +3336,7 @@
    "published": "2026-12-25",
    "summary": "",
    "meta": {
-    "points": 63,
+    "points": 64,
     "comments": 23
    },
    "targeted": false,
@@ -3573,26 +3601,6 @@
    "url": "https://zh.wikipedia.org/wiki/%E4%BB%BB%E6%99%93%E5%B9%B3",
    "published": "",
    "summary": "任晓平（1961年—），中国外科医生，哈尔滨医科大学附属第二医院教授。",
-   "meta": {
-    "site": "zh.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 66,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
-   "id": "1b17bfdbe05c",
-   "source": "wikipedia",
-   "title": "實驗哲學",
-   "url": "https://zh.wikipedia.org/wiki/%E5%AF%A6%E9%A9%97%E5%93%B2%E5%AD%B8",
-   "published": "",
-   "summary": "實驗哲學（Experimental Philosophy）是一種新的哲學流派，旨在結合實證研究與傳統的哲學研究方法。 實驗哲學家利用認知科學的方法來了解普通人對於一些基礎哲學問題的想法。 實驗哲學家認為，經由瞭解哲學直覺（philosophical intuitions）的心智背景，他們的實驗結果可以間接影響哲學研究。 這對於實驗結果的依靠被廣泛的認為是反對於一種只依靠於先驗証明的哲學研究方法，有時被稱為\"扶手椅\"哲学（\"armchair\" philosophy）。 哲學家對於實驗哲學的影響有不同的認見，而也有一些哲學家提出對於實驗哲學的批評。 最早的實驗哲學是專注於關於跨文化差異（cross-cultural difference） ，自由意志 ，與行動理論 的問題。現在，實驗哲學已被擴大到新的領域。",
    "meta": {
     "site": "zh.wikipedia.org"
    },
