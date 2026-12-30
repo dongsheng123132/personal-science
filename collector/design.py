@@ -16,6 +16,11 @@ import pathlib
 import re
 import sys
 import urllib.request
+
+if __package__:
+    from .flash_budget import send
+else:
+    from flash_budget import send
 from datetime import datetime, timezone
 
 BASE = pathlib.Path(__file__).resolve().parent.parent
@@ -90,8 +95,7 @@ def call_llm(prompt, key, base, model):
         data=body,
         headers={"Content-Type": "application/json", "Authorization": f"Bearer {key}"},
     )
-    with urllib.request.urlopen(req, timeout=180) as resp:
-        data = json.loads(resp.read().decode("utf-8"))
+    data = send(req, 180, urllib.request.urlopen)
     return data["choices"][0]["message"]["content"].strip()
 
 
