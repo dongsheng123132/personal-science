@@ -1,63 +1,84 @@
 {
- "generated_at": "2026-12-11T11:35:09+00:00",
+ "generated_at": "2026-12-30T08:28:22+00:00",
  "count": 3,
  "items": [
   {
-   "id": "a434d76d57c7",
+   "id": "8933437361e2",
    "source": "hackaday",
-   "title": "Drone Tracks Scents With Silk Moth Antenna Detector",
-   "url": "https://hackaday.com/2026/12/08/drone-tracks-scents-with-silk-moth-antenna-detector",
-   "published": "2026-12-08",
-   "summary": "Although insects do not have noses, they still possess a sense of smell using their antennae. A good example of this is found with everyone’s favorite flying insect: the humble …read more",
+   "title": "Measuring 20-Nanometer Displacements with an Opto-Interrupter",
+   "url": "https://hackaday.com/2026/12/28/measuring-20-nanometer-displacements-with-an-opto-interrupter",
+   "published": "2026-12-28",
+   "summary": "The hardest part of making a highly precise displacement sensor isn’t getting the raw precision – a sensitive ADC makes that easy – but eliminating enough error to make that …read more",
    "meta": {
     "query": "sensor"
    },
    "targeted": true,
-   "score": 74,
+   "score": 87,
    "why": "",
-   "obj_hits": [],
+   "obj_hits": [
+    "sensor"
+   ],
    "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
+   "modern_hits": [
+    "sensor"
+   ],
+   "hits": [
+    "sensor",
+    "sensor"
+   ],
    "title_signal": false
   },
   {
-   "id": "c9929c1c740c",
+   "id": "308731dfa5fb",
    "source": "hackaday",
-   "title": "Taming An Aircon, Without Touching It",
-   "url": "https://hackaday.com/2026/12/09/taming-an-aircon-without-touching-it",
-   "published": "2026-12-09",
-   "summary": "Air conditioners are one of the miracles of modern technology, but for all their convenience they can still harbour annoyances. [Setownley] has a Midea portable air conditioner that does the …read more",
+   "title": "ESP32 Helps Keep IKEA Air Quality Monitor on Track",
+   "url": "https://hackaday.com/2026/12/13/esp32-helps-keep-ikea-air-quality-monitor-on-track",
+   "published": "2026-12-13",
+   "summary": "The IKEA ALPSTUGA is an affordable environmental monitor that can detect the current temperature, humidity, and carbon dioxide levels in the room. It can even count particles in the air, …read more",
    "meta": {
-    "query": "sensor"
+    "query": "air quality"
    },
    "targeted": true,
-   "score": 74,
+   "score": 93,
    "why": "",
-   "obj_hits": [],
+   "obj_hits": [
+    "air quality",
+    "temperature",
+    "humidity"
+   ],
    "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
+   "modern_hits": [
+    "esp32"
+   ],
+   "hits": [
+    "air quality",
+    "temperature",
+    "humidity"
+   ],
+   "title_signal": true
   },
   {
-   "id": "9c47a1979170",
+   "id": "cf2a2bda4f81",
    "source": "hackaday",
-   "title": "Running a Clock Alphabetically",
-   "url": "https://hackaday.com/2026/12/06/running-a-clock-alphabetically",
-   "published": "2026-12-06",
-   "summary": "The internet’s great collection of memes can be a great place for finding inspiration. When [Torsten Martinsen] came across an edited image of an analog clock with the numbers ordered …read more",
+   "title": "Watching the Geminids By Radio",
+   "url": "https://hackaday.com/2026/12/27/watching-the-geminids-by-radio",
+   "published": "2026-12-27",
+   "summary": "Radio waves reflect off of a lot of things. Sometimes that’s to our detriment, like trying to get good WiFi coverage in a big house or receive accurate GPS signals …read more",
    "meta": {
-    "query": "sensor"
+    "query": "telescope"
    },
    "targeted": true,
-   "score": 74,
+   "score": 84,
    "why": "",
-   "obj_hits": [],
+   "obj_hits": [
+    "radio"
+   ],
    "per_hits": [],
    "modern_hits": [],
-   "hits": [],
-   "title_signal": false
+   "hits": [
+    "radio"
+   ],
+   "title_signal": true
   }
  ]
 }
