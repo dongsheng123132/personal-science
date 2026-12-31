@@ -1,82 +1,84 @@
 {
- "generated_at": "2026-12-30T08:28:22+00:00",
+ "generated_at": "2026-12-31T02:42:05+00:00",
  "count": 3,
  "items": [
   {
-   "id": "8933437361e2",
+   "id": "b9e6437034ab",
    "source": "hackaday",
-   "title": "Measuring 20-Nanometer Displacements with an Opto-Interrupter",
-   "url": "https://hackaday.com/2026/12/28/measuring-20-nanometer-displacements-with-an-opto-interrupter",
-   "published": "2026-12-28",
-   "summary": "The hardest part of making a highly precise displacement sensor isn’t getting the raw precision – a sensitive ADC makes that easy – but eliminating enough error to make that …read more",
-   "meta": {
-    "query": "sensor"
-   },
-   "targeted": true,
-   "score": 87,
-   "why": "",
-   "obj_hits": [
-    "sensor"
-   ],
-   "per_hits": [],
-   "modern_hits": [
-    "sensor"
-   ],
-   "hits": [
-    "sensor",
-    "sensor"
-   ],
-   "title_signal": false
-  },
-  {
-   "id": "308731dfa5fb",
-   "source": "hackaday",
-   "title": "ESP32 Helps Keep IKEA Air Quality Monitor on Track",
-   "url": "https://hackaday.com/2026/12/13/esp32-helps-keep-ikea-air-quality-monitor-on-track",
-   "published": "2026-12-13",
-   "summary": "The IKEA ALPSTUGA is an affordable environmental monitor that can detect the current temperature, humidity, and carbon dioxide levels in the room. It can even count particles in the air, …read more",
-   "meta": {
-    "query": "air quality"
-   },
-   "targeted": true,
-   "score": 93,
-   "why": "",
-   "obj_hits": [
-    "air quality",
-    "temperature",
-    "humidity"
-   ],
-   "per_hits": [],
-   "modern_hits": [
-    "esp32"
-   ],
-   "hits": [
-    "air quality",
-    "temperature",
-    "humidity"
-   ],
-   "title_signal": true
-  },
-  {
-   "id": "cf2a2bda4f81",
-   "source": "hackaday",
-   "title": "Watching the Geminids By Radio",
-   "url": "https://hackaday.com/2026/12/27/watching-the-geminids-by-radio",
-   "published": "2026-12-27",
-   "summary": "Radio waves reflect off of a lot of things. Sometimes that’s to our detriment, like trying to get good WiFi coverage in a big house or receive accurate GPS signals …read more",
+   "title": "Three Years of Looking Up, Visualized",
+   "url": "https://hackaday.com/2026/12/30/three-years-of-looking-up-visualized",
+   "published": "2026-12-30",
+   "summary": "Telescopes bring the night sky it closer, and cameras capture it. But to get a really good look takes time. We usually think of that in terms of longer exposures, …read more",
    "meta": {
     "query": "telescope"
    },
    "targeted": true,
-   "score": 84,
+   "score": 97,
    "why": "",
    "obj_hits": [
-    "radio"
+    "telescope",
+    "camera"
    ],
    "per_hits": [],
+   "modern_hits": [
+    "camera"
+   ],
+   "hits": [
+    "telescope",
+    "camera",
+    "camera"
+   ],
+   "title_signal": false
+  },
+  {
+   "id": "de17e1c09b3f",
+   "source": "hackaday",
+   "title": "Software Upgrades for DIY GOES Stations",
+   "url": "https://hackaday.com/2026/12/29/software-upgrades-for-diy-goes-stations",
+   "published": "2026-12-29",
+   "summary": "The GOES satellites sit in geostationary orbits and continuously send weather imagery down to anyone with an antenna that can listen to it, without complicated tracking or specialized and expensive …read more",
+   "meta": {
+    "query": "weather station"
+   },
+   "targeted": true,
+   "score": 88,
+   "why": "",
+   "obj_hits": [
+    "weather"
+   ],
+   "per_hits": [
+    "diy"
+   ],
    "modern_hits": [],
    "hits": [
-    "radio"
+    "weather",
+    "diy"
+   ],
+   "title_signal": true
+  },
+  {
+   "id": "88ad444731e3",
+   "source": "hackaday",
+   "title": "Hidden in the Noise: DIY Motorcycle IMU Learnings",
+   "url": "https://hackaday.com/2026/12/27/hidden-in-the-noise-diy-motorcycle-imu-learnings",
+   "published": "2026-12-27",
+   "summary": "It’s well known that modern cars and motorcycles incorporate inertial measurement units (IMUs) — these precise near real-time measurements allow the vehicles computer to assist with traction control, braking, power …read more",
+   "meta": {
+    "query": "sensor"
+   },
+   "targeted": true,
+   "score": 88,
+   "why": "",
+   "obj_hits": [
+    "measurement"
+   ],
+   "per_hits": [
+    "diy"
+   ],
+   "modern_hits": [],
+   "hits": [
+    "measurement",
+    "diy"
    ],
    "title_signal": true
   }
