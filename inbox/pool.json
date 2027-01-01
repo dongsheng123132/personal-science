@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T02:41:07+00:00",
+ "updated_at": "2027-01-01T02:43:58+00:00",
  "count": 150,
  "items": [
   {
@@ -765,32 +765,6 @@
    "title_signal": false
   },
   {
-   "id": "dbbec9f781a8",
-   "source": "wikipedia",
-   "title": "任宁格实验",
-   "url": "https://zh.wikipedia.org/wiki/%E4%BB%BB%E5%AE%81%E6%A0%BC%E5%AE%9E%E9%AA%8C",
-   "published": "",
-   "summary": "在量子力学中，任宁格实验 （Renninger negative-result experiment） 是一个思想实验，它阐述了理解波函数坍缩与量子测量的一些困难。它描述了一个粒子并不需要为使一次测量发生而被侦测到，粒子未被侦测到也构成一次测量。这思想实验在1953年由毛里求斯·任宁格提出。它可以被理解为莫特问题所展示的佯谬的升级版。",
-   "meta": {
-    "site": "zh.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 86,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [
-    "实验",
-    "测量"
-   ],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [
-    "实验",
-    "测量"
-   ],
-   "title_signal": true
-  },
-  {
    "id": "1e800ac3d6c6",
    "source": "wikipedia",
    "title": "计算物理学",
@@ -815,6 +789,32 @@
     "实验"
    ],
    "title_signal": false
+  },
+  {
+   "id": "dbbec9f781a8",
+   "source": "wikipedia",
+   "title": "任宁格实验",
+   "url": "https://zh.wikipedia.org/wiki/%E4%BB%BB%E5%AE%81%E6%A0%BC%E5%AE%9E%E9%AA%8C",
+   "published": "",
+   "summary": "在量子力学中，任宁格实验 （Renninger negative-result experiment） 是一个思想实验，它阐述了理解波函数坍缩与量子测量的一些困难。它描述了一个粒子并不需要为使一次测量发生而被侦测到，粒子未被侦测到也构成一次测量。这思想实验在1953年由毛里求斯·任宁格提出。它可以被理解为莫特问题所展示的佯谬的升级版。",
+   "meta": {
+    "site": "zh.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 86,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [
+    "实验",
+    "测量"
+   ],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [
+    "实验",
+    "测量"
+   ],
+   "title_signal": true
   },
   {
    "id": "3db785c262e7",
@@ -1380,52 +1380,6 @@
    "title_signal": false
   },
   {
-   "id": "6638ce246903",
-   "source": "hackaday",
-   "title": "Weather Dashboard Shows Off Satellite Data",
-   "url": "https://hackaday.com/2026/12/01/weather-dashboard-shows-off-satellite-data",
-   "published": "2026-12-01",
-   "summary": "Once upon a time, if you wanted to check out some satellite maps and learn about the weather, you’d switch on cable TV. These days, though, you can get the …read more",
-   "meta": {
-    "query": "weather station"
-   },
-   "targeted": true,
-   "score": 80,
-   "why": "",
-   "obj_hits": [
-    "weather"
-   ],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [
-    "weather"
-   ],
-   "title_signal": true
-  },
-  {
-   "id": "efd10931d11a",
-   "source": "hackaday",
-   "title": "Air Quality Monitor Runs For Months On Batteries",
-   "url": "https://hackaday.com/2026/12/01/air-quality-monitor-runs-for-months-on-batteries",
-   "published": "2026-12-01",
-   "summary": "Air quality can be poor without us even realizing it, particularly when it comes to things like CO2 levels that don’t create any detectable visual change. If you’re interested in …read more",
-   "meta": {
-    "query": "air quality"
-   },
-   "targeted": true,
-   "score": 80,
-   "why": "",
-   "obj_hits": [
-    "air quality"
-   ],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [
-    "air quality"
-   ],
-   "title_signal": true
-  },
-  {
    "id": "9094207ea8eb",
    "source": "classic",
    "title": "埃拉托色尼用影子测地球半径（-240）",
@@ -1631,33 +1585,6 @@
    "hits": [
     "实验",
     "自己"
-   ],
-   "title_signal": true
-  },
-  {
-   "id": "bf0960aaaf35",
-   "source": "hackaday",
-   "title": "A 3D Printed Microscope Stage For Accurate Motion",
-   "url": "https://hackaday.com/2026/12/01/a-3d-printed-microscope-stage-for-accurate-motion",
-   "published": "2026-12-01",
-   "summary": "Let’s say you’re looking at something through a microscope. You might want to move it to look at a different part of the sample, but it can be tough to …read more",
-   "meta": {},
-   "targeted": false,
-   "score": 79,
-   "why": "",
-   "obj_hits": [
-    "microscope"
-   ],
-   "per_hits": [
-    "3d print"
-   ],
-   "modern_hits": [
-    "3d print"
-   ],
-   "hits": [
-    "microscope",
-    "3d print",
-    "3d print"
    ],
    "title_signal": true
   },
@@ -2074,6 +2001,54 @@
    "title_signal": false
   },
   {
+   "id": "9bb8bebc8f58",
+   "source": "wikipedia",
+   "title": "物理学史",
+   "url": "https://zh.wikipedia.org/wiki/%E7%89%A9%E7%90%86%E5%AD%A6%E5%8F%B2",
+   "published": "",
+   "summary": "物理学主要是研究物质、能量及它們彼此之間的關係。它是最早形成的自然科学学科之一，如果把天文学包括在内则有可能是名副其实历史最悠久的自然科学。最早的物理学著作是古希腊科学家亚里士多德的《物理學》。形成物理学的元素主要来自对天文学、光学和力学的研究，而这些研究通过几何学的方法统合在一起形成了物理学。这些方法形成于古巴比伦和古希腊时期，当时的代表人物如数学家阿基米德和天文学家托勒密；随后这些学说被传入阿拉伯世界，并被当时的阿拉伯科学家海什木等人发展为更具有物理性和实验性的传统学说；最终这些学说传入了西欧，首先研究这些内容的学者代表人物是罗吉尔·培根。然而在当时的西方世界，哲学家们普遍认为这些学说在本质上是技术性的，从而一般没有察觉到它们所描述的内容反映着自然界中重要的哲学意义。而在古代中国和印度的科学史上，类似的研究数学的方法也在发展中。 在这一时代，包含着所谓“自然哲学”（即物理学）的哲学所集",
+   "meta": {
+    "site": "zh.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 76,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [
+    "实验"
+   ],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [
+    "实验"
+   ],
+   "title_signal": false
+  },
+  {
+   "id": "43a3935e4604",
+   "source": "wikipedia",
+   "title": "物理学的进化",
+   "url": "https://zh.wikipedia.org/wiki/%E7%89%A9%E7%90%86%E5%AD%A6%E7%9A%84%E8%BF%9B%E5%8C%96",
+   "published": "",
+   "summary": "《物理学的进化》（英文版原名：The Evolution of Physics或The Evolution of Physics: From Early Concept to Relativity and Quanta，根据版本不同书名有上述的文字差别。中文版译名来自周肇威的译本）是由物理学家阿尔伯特·爱因斯坦和利奥波德·英费尔德合著出版的物理学科普读物，内容介绍了物理学从伽利略、牛顿时代的经典理论到现代场论、相对论和量子力学的发展演化历程。该书最初由剑桥大学出版社在1938年出版并获得了大众的广泛好评，《时代》杂志还特别为此书刊载了一篇头条报道。",
+   "meta": {
+    "site": "zh.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 76,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [
+    "physics"
+   ],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [
+    "physics"
+   ],
+   "title_signal": false
+  },
+  {
    "id": "889dbcaae6cd",
    "source": "wikipedia",
    "title": "弗朗西斯·培根",
@@ -2190,54 +2165,6 @@
    "modern_hits": [],
    "hits": [
     "biology"
-   ],
-   "title_signal": false
-  },
-  {
-   "id": "9bb8bebc8f58",
-   "source": "wikipedia",
-   "title": "物理学史",
-   "url": "https://zh.wikipedia.org/wiki/%E7%89%A9%E7%90%86%E5%AD%A6%E5%8F%B2",
-   "published": "",
-   "summary": "物理学主要是研究物质、能量及它們彼此之間的關係。它是最早形成的自然科学学科之一，如果把天文学包括在内则有可能是名副其实历史最悠久的自然科学。最早的物理学著作是古希腊科学家亚里士多德的《物理學》。形成物理学的元素主要来自对天文学、光学和力学的研究，而这些研究通过几何学的方法统合在一起形成了物理学。这些方法形成于古巴比伦和古希腊时期，当时的代表人物如数学家阿基米德和天文学家托勒密；随后这些学说被传入阿拉伯世界，并被当时的阿拉伯科学家海什木等人发展为更具有物理性和实验性的传统学说；最终这些学说传入了西欧，首先研究这些内容的学者代表人物是罗吉尔·培根。然而在当时的西方世界，哲学家们普遍认为这些学说在本质上是技术性的，从而一般没有察觉到它们所描述的内容反映着自然界中重要的哲学意义。而在古代中国和印度的科学史上，类似的研究数学的方法也在发展中。 在这一时代，包含着所谓“自然哲学”（即物理学）的哲学所集",
-   "meta": {
-    "site": "zh.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 76,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [
-    "实验"
-   ],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [
-    "实验"
-   ],
-   "title_signal": false
-  },
-  {
-   "id": "43a3935e4604",
-   "source": "wikipedia",
-   "title": "物理学的进化",
-   "url": "https://zh.wikipedia.org/wiki/%E7%89%A9%E7%90%86%E5%AD%A6%E7%9A%84%E8%BF%9B%E5%8C%96",
-   "published": "",
-   "summary": "《物理学的进化》（英文版原名：The Evolution of Physics或The Evolution of Physics: From Early Concept to Relativity and Quanta，根据版本不同书名有上述的文字差别。中文版译名来自周肇威的译本）是由物理学家阿尔伯特·爱因斯坦和利奥波德·英费尔德合著出版的物理学科普读物，内容介绍了物理学从伽利略、牛顿时代的经典理论到现代场论、相对论和量子力学的发展演化历程。该书最初由剑桥大学出版社在1938年出版并获得了大众的广泛好评，《时代》杂志还特别为此书刊载了一篇头条报道。",
-   "meta": {
-    "site": "zh.wikipedia.org"
-   },
-   "targeted": true,
-   "score": 76,
-   "why": "",
-   "timeless": true,
-   "obj_hits": [
-    "physics"
-   ],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [
-    "physics"
    ],
    "title_signal": false
   },
@@ -3209,25 +3136,6 @@
    "title_signal": false
   },
   {
-   "id": "de81b073e9a4",
-   "source": "hackaday",
-   "title": "Water Monitoring With Edge AI",
-   "url": "https://hackaday.com/2026/12/01/water-monitoring-with-edge-ai",
-   "published": "2026-12-01",
-   "summary": "Water! If you’re drinking it, bathing in it, or putting it on your crops, you probably want to make sure it is of acceptable quality. WaterLens from [Thomas Vikström] is …read more",
-   "meta": {
-    "query": "water quality"
-   },
-   "targeted": true,
-   "score": 70,
-   "why": "",
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
    "id": "afdcf27e39ca",
    "source": "wikipedia",
    "title": "沙丘 (2021年電影)",
@@ -3372,6 +3280,46 @@
    "url": "https://zh.wikipedia.org/wiki/%E7%BB%8F%E5%85%B8%E5%9C%BA%E8%AE%BA",
    "published": "",
    "summary": "经典场论（英語：Classical Field Theory）是通過場方程式描述物理场和物质相互作用的物理理论。经典场论不考慮量子效應，對應地，包含量子效應的場理論稱為量子場論。大多數情況下，经典场论一词代指表述电磁力和重力這两类基本自然力的物理理论。 一个物理场可以视为在空间和时间的某一点赋予一个物理量（通常是以一种连续的方式）。例如，在气象预报中，某一天一个国家的风速可以用在空间的每一点赋予一个向量来表述該處風向及風速，在該空間中所有風的向量構成了一個向量場。這些向量亦將隨著當天風速及風向的變化而變化。 最早期的場理論，如分別研究重力場與電磁場的萬有引力定律以及麥克斯韋方程組都在相对论之前就给出了，它們在相对论之下作了相应的改动。因此，经典理论可以归类为非相对论性（non-relativistic）和相对论性（relativistic）的。",
+   "meta": {
+    "site": "zh.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 66,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
+   "id": "b0667e96d7f8",
+   "source": "wikipedia",
+   "title": "史蒂文·温伯格",
+   "url": "https://zh.wikipedia.org/wiki/%E5%8F%B2%E8%92%82%E6%96%87%C2%B7%E6%B8%A9%E4%BC%AF%E6%A0%BC",
+   "published": "",
+   "summary": "史蒂文·温伯格（英語：Steven Weinberg，1933年5月3日—2021年7月23日），生于纽约，美国物理学家，1979年获诺贝尔物理学奖。",
+   "meta": {
+    "site": "zh.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 66,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
+   "id": "cb182d8517f7",
+   "source": "wikipedia",
+   "title": "物理学词汇表",
+   "url": "https://zh.wikipedia.org/wiki/%E7%89%A9%E7%90%86%E5%AD%A6%E8%AF%8D%E6%B1%87%E8%A1%A8",
+   "published": "",
+   "summary": "本物理学词汇表列出了与物理学、其分支学科和相关领域（包括力学、材料科学、核物理学、粒子物理学和热力学）相关的术语和概念的定义。有关科学和技术相关领域的更具包容性的词汇表，请参阅化学词汇表、天文学辞汇、数学领域词汇表和工程学词汇表。 本词汇表按照汉语拼音字母排列。",
    "meta": {
     "site": "zh.wikipedia.org"
    },
@@ -3612,6 +3560,46 @@
    "url": "https://zh.wikipedia.org/wiki/%E9%9D%9E%E7%81%AB%E7%AE%AD%E8%88%AA%E5%A4%A9%E5%8F%91%E5%B0%84",
    "published": "",
    "summary": "非火箭航天发射是一种部分或全部的采用火箭发动机外的其他推进方式的航天发射方式。如在火箭橇发射或空中发射中，在通过其他手段获得初始速度或高度后，火箭才被应用。",
+   "meta": {
+    "site": "zh.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 66,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
+   "id": "6a392e8abd30",
+   "source": "wikipedia",
+   "title": "伽利略·伽利莱",
+   "url": "https://zh.wikipedia.org/wiki/%E4%BC%BD%E5%88%A9%E7%95%A5%C2%B7%E4%BC%BD%E5%88%A9%E8%8E%B1",
+   "published": "",
+   "summary": "伽利略·伽利莱（義大利語：Galileo Galilei ；1564年2月15日—1642年1月8日），義大利物理學家、數學家、天文學家及哲學家，科學革命中的重要人物。伽利略被譽為“現代觀測天文學之父”、“現代物理學之父”、科学方法之父及“現代科學之父”。 伽利略曾研究速率與速度、引力與自由落體、相对性原理、慣性與抛体运动，並在應用科學與技術領域有所建樹，描述鐘擺特性與流体静力平衡。他亦是最早發展熱成像儀的學者之一，並發明多種軍用比例規與測量儀器。透過自行改良的望远镜，伽利略觀測到银河系中的繁星、金星相位、木星最大的四顆衛星、土星環、月球陨石坑與太陽黑子等現象；此外，他亦製造出早期形式的顯微鏡。 伽利略對哥白尼日心說的支持，招致天主教會內部及部分天文學家的反對。1615年，羅馬宗教裁判所開始調查此事，並認定其觀點與當時被接受的《聖經》詮釋相牴觸。 其後，伽利略於《关于托勒密和哥白尼两大世界",
+   "meta": {
+    "site": "zh.wikipedia.org"
+   },
+   "targeted": true,
+   "score": 66,
+   "why": "",
+   "timeless": true,
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
+   "id": "2b88d40ab609",
+   "source": "wikipedia",
+   "title": "强纲领",
+   "url": "https://zh.wikipedia.org/wiki/%E5%BC%BA%E7%BA%B2%E9%A2%86",
+   "published": "",
+   "summary": "强纲领（英語：Strong programme），是科学知识社会学（SSK）的一支，它尤其与大衛·布魯爾、巴里·巴恩斯、哈里·柯林斯、Donald A. MacKenzie和 John Henry 的研究联系密切。强纲领被社会学家布鲁诺·拉图尔认为对于科学技术论有着无可比拟的的影响。主要以爱丁堡大学的学者为基础的学派阐释了，科学共同体（通过对共享范式的忠诚）紧密联结的方式，是标准科学活动的先决条件。 强纲领是对“弱”科学社会学的一种反应，弱纲领将社会学的应用限制在了“失败”或“错误”的理论，例如颅相学。 失败的理论可以用其研究者出现的偏差来解释，例如隐蔽的政治或经济利益。社会学与成功理论的相关性很小，这些理论之所以成功，是因为它们揭示了一个自然事实。 强纲领提出，对“真”和“假”的科学理论的研究都应该一视同仁，两者都是由社会因素或条件引起的，例如文化背景和自身利益。人类的一切知识，存在于于",
    "meta": {
     "site": "zh.wikipedia.org"
    },

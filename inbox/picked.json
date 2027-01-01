@@ -1,84 +1,30 @@
 {
- "generated_at": "2026-12-31T02:42:05+00:00",
- "count": 3,
+ "generated_at": "2027-01-01T02:44:57+00:00",
+ "count": 1,
  "items": [
   {
-   "id": "b9e6437034ab",
+   "id": "a5c195573cb4",
    "source": "hackaday",
-   "title": "Three Years of Looking Up, Visualized",
-   "url": "https://hackaday.com/2026/12/30/three-years-of-looking-up-visualized",
-   "published": "2026-12-30",
-   "summary": "Telescopes bring the night sky it closer, and cameras capture it. But to get a really good look takes time. We usually think of that in terms of longer exposures, …read more",
+   "title": "Teardown of a TDS Water Quality Meter",
+   "url": "https://hackaday.com/2026/12/20/teardown-of-a-tds-water-quality-meter",
+   "published": "2026-12-20",
+   "summary": "Recently [electronupdate] came across a delightfully cheap water quality meter on a popular online retailer’s website and figured that it’d make for a nice teardown and analysis video. Total Dissolved …read more",
    "meta": {
-    "query": "telescope"
+    "query": "water quality"
    },
    "targeted": true,
-   "score": 97,
+   "score": 84,
    "why": "",
    "obj_hits": [
-    "telescope",
-    "camera"
-   ],
-   "per_hits": [],
-   "modern_hits": [
-    "camera"
-   ],
-   "hits": [
-    "telescope",
-    "camera",
-    "camera"
-   ],
-   "title_signal": false
-  },
-  {
-   "id": "de17e1c09b3f",
-   "source": "hackaday",
-   "title": "Software Upgrades for DIY GOES Stations",
-   "url": "https://hackaday.com/2026/12/29/software-upgrades-for-diy-goes-stations",
-   "published": "2026-12-29",
-   "summary": "The GOES satellites sit in geostationary orbits and continuously send weather imagery down to anyone with an antenna that can listen to it, without complicated tracking or specialized and expensive …read more",
-   "meta": {
-    "query": "weather station"
-   },
-   "targeted": true,
-   "score": 88,
-   "why": "",
-   "obj_hits": [
-    "weather"
+    "water quality"
    ],
    "per_hits": [
-    "diy"
+    "cheap"
    ],
    "modern_hits": [],
    "hits": [
-    "weather",
-    "diy"
-   ],
-   "title_signal": true
-  },
-  {
-   "id": "88ad444731e3",
-   "source": "hackaday",
-   "title": "Hidden in the Noise: DIY Motorcycle IMU Learnings",
-   "url": "https://hackaday.com/2026/12/27/hidden-in-the-noise-diy-motorcycle-imu-learnings",
-   "published": "2026-12-27",
-   "summary": "It’s well known that modern cars and motorcycles incorporate inertial measurement units (IMUs) — these precise near real-time measurements allow the vehicles computer to assist with traction control, braking, power …read more",
-   "meta": {
-    "query": "sensor"
-   },
-   "targeted": true,
-   "score": 88,
-   "why": "",
-   "obj_hits": [
-    "measurement"
-   ],
-   "per_hits": [
-    "diy"
-   ],
-   "modern_hits": [],
-   "hits": [
-    "measurement",
-    "diy"
+    "water quality",
+    "cheap"
    ],
    "title_signal": true
   }

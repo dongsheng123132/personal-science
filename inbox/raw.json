@@ -1,46 +1,18 @@
 {
- "generated_at": "2026-12-31T02:41:07+00:00",
- "date": "2026-12-31",
- "count": 2,
+ "generated_at": "2027-01-01T02:43:58+00:00",
+ "date": "2027-01-01",
+ "count": 1,
  "items": [
   {
-   "id": "b9e6437034ab",
-   "source": "hackaday",
-   "title": "Three Years of Looking Up, Visualized",
-   "url": "https://hackaday.com/2026/12/30/three-years-of-looking-up-visualized",
-   "published": "2026-12-30",
-   "summary": "Telescopes bring the night sky it closer, and cameras capture it. But to get a really good look takes time. We usually think of that in terms of longer exposures, …read more",
-   "meta": {
-    "query": "telescope"
-   },
-   "targeted": true,
-   "score": 97,
-   "why": "",
-   "obj_hits": [
-    "telescope",
-    "camera"
-   ],
-   "per_hits": [],
-   "modern_hits": [
-    "camera"
-   ],
-   "hits": [
-    "telescope",
-    "camera",
-    "camera"
-   ],
-   "title_signal": false
-  },
-  {
-   "id": "54f8bce03997",
+   "id": "f60a4bdfa44c",
    "source": "hn",
-   "title": "Ask HN: Any real evidence that ANT cares about \"safety?\"",
-   "url": "https://news.ycombinator.com/item?id=51120462",
-   "published": "2026-12-30",
-   "summary": "If one focuses on what ANT is doing, and not on what ANT is saying, the pattern becomes clear enough, and the picture isn't pretty: ・quietly sabotaging scientific experiments (instead of failing loudly) ・banning use of their products for anything related to AI/ML, Math, Bio, and so on (any domain ANT themselves are invested in) ・explicitly providing incorrect information to clients/customers (Clau",
+   "title": "Show HN: Ixway – OSS AI gateway for coding agents, apps and teams in Elixir",
+   "url": "https://github.com/Ixway-Labs/ixway",
+   "published": "2026-12-29",
+   "summary": "Hey Hacker News! We wanted to share a project we've been working on for the past few months that we recently officially open-sourced (AGPL-3.0). My colleague and I kept finding ourselves in the same couple of conversations regarding AI visibility, governance and cost-control: so we started playing around with some of the existing solutions out there (LiteLLM, Bifrost, OpenRouter, etc.), but none o",
    "meta": {
-    "points": 5,
-    "comments": 2
+    "points": 6,
+    "comments": 1
    },
    "targeted": false,
    "score": 43,
