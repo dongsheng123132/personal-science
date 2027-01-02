@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T02:43:58+00:00",
+ "updated_at": "2027-01-02T02:41:22+00:00",
  "count": 150,
  "items": [
   {
@@ -8,7 +8,7 @@
    "title": "Three Years of Looking Up, Visualized",
    "url": "https://hackaday.com/2026/12/30/three-years-of-looking-up-visualized",
    "published": "2026-12-30",
-   "summary": "Telescopes bring the night sky it closer, and cameras capture it. But to get a really good look takes time. We usually think of that in terms of longer exposures, …read more",
+   "summary": "Telescopes bring the night sky closer, and cameras capture it. But to get a really good look takes time. We usually think of that in terms of longer exposures, but …read more",
    "meta": {
     "query": "telescope"
    },
@@ -427,6 +427,36 @@
     "camera"
    ],
    "title_signal": false
+  },
+  {
+   "id": "6f53e8e02748",
+   "source": "hackaday",
+   "title": "DIY E-Paper Clamshell Typer",
+   "url": "https://hackaday.com/2026/12/31/diy-e-paper-clamshell-typer",
+   "published": "2026-12-31",
+   "summary": "What has a 4.26 inch e-paper display, ESP32-S3 brain, 40 key mechanical keyboard and a 3D printed clamshell design? This Tiny E-Ink Typer that [HVT Lab] designed and built. What …read more",
+   "meta": {
+    "query": "DIY lab"
+   },
+   "targeted": true,
+   "score": 90,
+   "why": "",
+   "obj_hits": [],
+   "per_hits": [
+    "built",
+    "diy",
+    "3d print"
+   ],
+   "modern_hits": [
+    "esp32",
+    "3d print"
+   ],
+   "hits": [
+    "built",
+    "diy",
+    "3d print"
+   ],
+   "title_signal": true
   },
   {
    "id": "fc201e2e94a3",
@@ -865,6 +895,29 @@
    "hits": [
     "ph ",
     "实验"
+   ],
+   "title_signal": false
+  },
+  {
+   "id": "9dc7ccbde3f2",
+   "source": "hackaday",
+   "title": "[Usagi Electric] Explains How SCISAT-1 Does Spectroscopy in Space",
+   "url": "https://hackaday.com/2027/01/01/usagi-electric-explains-how-scisat-1-does-spectroscopy-in-space",
+   "published": "2027-01-01",
+   "summary": "[Dave] over at Usagi Electric has been bitten hard by the physics bug. Specifically, spectroscopy. Even more specifically, FTIR, or Fourier transform infrared spectroscopy. He takes us from first principles …read more",
+   "meta": {
+    "query": "spectrometer"
+   },
+   "targeted": true,
+   "score": 84,
+   "why": "",
+   "obj_hits": [
+    "physics"
+   ],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [
+    "physics"
    ],
    "title_signal": false
   },
@@ -1318,7 +1371,7 @@
    "published": "2026-12-10",
    "summary": "On Monday NASA released the first images taken by the Nancy Grace Roman Space Telescope, the space agency’s latest deep-space observatory. Even though the telescope technically hasn’t finished its commissioning …read more",
    "meta": {
-    "query": "telescope"
+    "query": "calibration"
    },
    "targeted": true,
    "score": 80,
@@ -1758,29 +1811,6 @@
     "made"
    ],
    "title_signal": false
-  },
-  {
-   "id": "a89fcf888eb3",
-   "source": "hackaday",
-   "title": "Budget Synth Build Simplifies Sound Theory",
-   "url": "https://hackaday.com/2026/12/02/budget-synth-build-simplifies-sound-theory",
-   "published": "2026-12-02",
-   "summary": "Many a hacker has picked up a musical instrument, and the crossover between Music and Geekdom is well known. Still, a Peek or a Poke into music theory has the …read more",
-   "meta": {
-    "query": "sensor"
-   },
-   "targeted": true,
-   "score": 78,
-   "why": "",
-   "obj_hits": [],
-   "per_hits": [
-    "build"
-   ],
-   "modern_hits": [],
-   "hits": [
-    "build"
-   ],
-   "title_signal": true
   },
   {
    "id": "d72ba6778272",
@@ -2649,6 +2679,25 @@
    "title_signal": false
   },
   {
+   "id": "725ffbe02926",
+   "source": "hackaday",
+   "title": "HENON – A CubeSat In Harm’s Way",
+   "url": "https://hackaday.com/2027/01/01/henon-a-cubesat-in-harms-way",
+   "published": "2027-01-01",
+   "summary": "We usually see CubeSats as minimalist satellites that get taken along for a ride, but the European Space Agency’s HENON is one that will strike out on its own. A …read more",
+   "meta": {
+    "query": "telescope"
+   },
+   "targeted": true,
+   "score": 74,
+   "why": "",
+   "obj_hits": [],
+   "per_hits": [],
+   "modern_hits": [],
+   "hits": [],
+   "title_signal": false
+  },
+  {
    "id": "d8cb2c891825",
    "source": "hackaday",
    "title": "A Muon was Detected to Ring This Bell",
@@ -2984,25 +3033,6 @@
    "title_signal": false
   },
   {
-   "id": "37398c0a2ff4",
-   "source": "hackaday",
-   "title": "MIDI Glove Makes Gestures Into Music",
-   "url": "https://hackaday.com/2026/12/02/midi-glove-makes-gestures-into-music",
-   "published": "2026-12-02",
-   "summary": "Musical instruments come in all shapes and sizes but [sneak-thief]’s Sneaky Gestures V2 has got to be one of the most unobtrusive, least imposing and– dare we say it?– sneakiest …read more",
-   "meta": {
-    "query": "sensor"
-   },
-   "targeted": true,
-   "score": 74,
-   "why": "",
-   "obj_hits": [],
-   "per_hits": [],
-   "modern_hits": [],
-   "hits": [],
-   "title_signal": false
-  },
-  {
    "id": "74a07e08b271",
    "source": "hackaday",
    "title": "2026 Supercon Talks: Thin Films for Science",
@@ -3206,32 +3236,6 @@
     "开源"
    ],
    "title_signal": false
-  },
-  {
-   "id": "614c26e40230",
-   "source": "hn",
-   "title": "Building a Private AI Homelab",
-   "url": "https://www.warman.life/blog/2026-12-25-private-ai-homelab",
-   "published": "2026-12-25",
-   "summary": "",
-   "meta": {
-    "points": 64,
-    "comments": 23
-   },
-   "targeted": false,
-   "score": 68,
-   "why": "",
-   "obj_hits": [],
-   "per_hits": [
-    "build",
-    "home"
-   ],
-   "modern_hits": [],
-   "hits": [
-    "build",
-    "home"
-   ],
-   "title_signal": true
   },
   {
    "id": "8209714e5c07",

@@ -1,32 +1,58 @@
 {
- "generated_at": "2027-01-01T02:44:57+00:00",
- "count": 1,
+ "generated_at": "2027-01-02T02:42:23+00:00",
+ "count": 2,
  "items": [
   {
-   "id": "a5c195573cb4",
+   "id": "350c03930595",
    "source": "hackaday",
-   "title": "Teardown of a TDS Water Quality Meter",
-   "url": "https://hackaday.com/2026/12/20/teardown-of-a-tds-water-quality-meter",
-   "published": "2026-12-20",
-   "summary": "Recently [electronupdate] came across a delightfully cheap water quality meter on a popular online retailer’s website and figured that it’d make for a nice teardown and analysis video. Total Dissolved …read more",
+   "title": "3D Printing the FDM Version of Wax Audio Cylinders",
+   "url": "https://hackaday.com/2026/12/21/3d-printing-the-fdm-version-of-wax-audio-cylinders",
+   "published": "2026-12-21",
+   "summary": "Before the era of flat disc shellac and vinyl records, the go-to format for audio recording and playback involved phonograph cylinders, as invented by [Thomas Edison] in the late 19th …read more",
    "meta": {
-    "query": "water quality"
+    "query": "air quality"
    },
    "targeted": true,
-   "score": 84,
+   "score": 87,
    "why": "",
    "obj_hits": [
-    "water quality"
+    "ph "
    ],
    "per_hits": [
-    "cheap"
+    "3d print"
+   ],
+   "modern_hits": [
+    "3d print"
+   ],
+   "hits": [
+    "ph ",
+    "3d print",
+    "3d print"
+   ],
+   "title_signal": true
+  },
+  {
+   "id": "1c4de4fa9ef6",
+   "source": "hackaday",
+   "title": "Line Follower Uses Reinforcement Learning",
+   "url": "https://hackaday.com/2026/12/18/line-follower-uses-reinforcement-learning",
+   "published": "2026-12-18",
+   "summary": "Line followers have been a popular project since the analog electronics days, through now in the digital era microcontrollers have largely taken the job over. Recently, [PeithonKing] set about building …read more",
+   "meta": {
+    "query": "sensor"
+   },
+   "targeted": true,
+   "score": 78,
+   "why": "",
+   "obj_hits": [],
+   "per_hits": [
+    "build"
    ],
    "modern_hits": [],
    "hits": [
-    "water quality",
-    "cheap"
+    "build"
    ],
-   "title_signal": true
+   "title_signal": false
   }
  ]
 }
